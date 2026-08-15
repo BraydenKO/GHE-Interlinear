@@ -22,6 +22,8 @@ const AVAILABLE = new Set([
   ...Array.from({ length: 36 }, (_, index) => `numbers/${index + 1}`),
   ...Array.from({ length: 34 }, (_, index) => `deuteronomy/${index + 1}`)
 ]);
+const APP_ROOT = new URL(document.querySelector('meta[name="app-root"]')?.content || "./", document.baseURI);
+const STATIC_PASSAGE = Boolean(document.querySelector('meta[name="passage-book"]'));
 const elements = {
   book: document.querySelector("#book-select"), chapter: document.querySelector("#chapter-select"),
   verse: document.querySelector("#verse-select"), display: document.querySelector("#display-select"),
@@ -41,6 +43,10 @@ const hebrewEnglishVerses = new Set();
 
 function bookById(id) { return BOOKS.find((book) => book.id === id); }
 function option(value, label) { return new Option(label, value); }
+function passageUrl(book, chapter, verse = null) {
+  const suffix = verse && verse !== "all" ? `${book}/${chapter}/${verse}/` : `${book}/${chapter}/`;
+  return new URL(suffix, APP_ROOT).href;
+}
 function escapeHtml(value) {
   return String(value).replace(/[&<>\"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[character]);
 }
@@ -281,7 +287,7 @@ function verseMarkup(verse) {
   });
   return `<article class="verse" id="verse-${verse.verse}">
     <div class="verse-rail">
-      <a class="verse-number" href="#verse-${verse.verse}" aria-label="${escapeHtml(bookById(elements.book.value)?.name || verse.book)} chapter ${verse.chapter}, verse ${verse.verse}">${verse.verse}</a>
+      <a class="verse-number" href="${passageUrl(elements.book.value, verse.chapter, verse.verse)}" aria-label="${escapeHtml(bookById(elements.book.value)?.name || verse.book)} chapter ${verse.chapter}, verse ${verse.verse}">${verse.verse}</a>
       <div class="verse-action-row">
         <button class="verse-notes-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${notesOn}" aria-label="Show CATSS notes for verse ${verse.verse}">Show notes</button>
         <button class="verse-greek-english-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${greekEnglishOn}" aria-label="Show Greek to English glosses for verse ${verse.verse}">Show Greek to English</button>
@@ -361,7 +367,7 @@ async function loadPassage() {
 
   elements.status.textContent = `Loading ${book.name} ${chapter}…`;
   try {
-    const response = await fetch(`data/${book.id}/${chapter}.json`);
+    const response = await fetch(new URL(`data/${book.id}/${chapter}.json`, APP_ROOT));
     if (!response.ok) throw new Error("Chapter data unavailable");
     chapterData = await response.json();
     elements.status.textContent = "";
@@ -376,7 +382,11 @@ async function loadPassage() {
 function updateUrl() {
   const params = new URLSearchParams({ book: elements.book.value, chapter: elements.chapter.value });
   if (elements.verse.value !== "all") params.set("verse", elements.verse.value);
-  history.replaceState(null, "", `?${params}`);
+  if (location.protocol === "file:" && !STATIC_PASSAGE) {
+    history.replaceState(null, "", `?${params}`);
+    return;
+  }
+  history.replaceState(null, "", passageUrl(elements.book.value, elements.chapter.value, elements.verse.value));
 }
 
 function chapterTarget(direction) {
@@ -645,12 +655,17 @@ if (document.fonts?.ready) document.fonts.ready.then(layoutHebrewEnglishSpans);
 
 populateBooks();
 const params = new URLSearchParams(location.search);
-if (bookById(params.get("book"))) elements.book.value = params.get("book");
-populateChapters(Number(params.get("chapter")) || 1);
+const pageBook = document.querySelector('meta[name="passage-book"]')?.content;
+const pageChapter = document.querySelector('meta[name="passage-chapter"]')?.content;
+const pageVerse = document.querySelector('meta[name="passage-verse"]')?.content;
+const requestedBook = pageBook || params.get("book");
+if (bookById(requestedBook)) elements.book.value = requestedBook;
+populateChapters(Number(pageChapter || params.get("chapter")) || 1);
 loadPassage().then(() => {
-  const requestedVerse = params.get("verse");
+  const requestedVerse = pageVerse || params.get("verse");
   if (requestedVerse && [...elements.verse.options].some((item) => item.value === requestedVerse)) {
     elements.verse.value = requestedVerse;
     renderVerses();
+    updateUrl();
   }
 });

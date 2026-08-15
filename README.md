@@ -54,3 +54,21 @@ Source attribution and data-license details are recorded in
 Literal Text alignment data is subject to CC BY-SA 4.0, and embedded
 LXX-Rahlfs-1935 gloss data is subject to CC BY-NC-SA 4.0. The repository's MIT
 license applies to the parser and reader software, not third-party source data.
+
+## Search-indexable pages
+
+After regenerating passage JSON, rebuild the static chapter and verse pages:
+
+```console
+python build_pages.py
+```
+
+This creates permanent paths such as `/genesis/1/` and `/genesis/1/1/`, along
+with `passages.html`, `sitemap.xml`, `robots.txt`, and `.nojekyll`. The generated
+HTML includes the passage text, unique metadata, canonical links, structured
+breadcrumbs, and crawlable neighboring-passage links. To publish under another
+domain, pass its absolute base URL:
+
+```console
+python build_pages.py --site-url https://example.org/
+```
