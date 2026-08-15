@@ -207,6 +207,8 @@ footer a { color: white; }
 .passage-grid li { display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; }
 .passage-grid a { color: var(--accent); font-weight: 700; text-decoration: none; }
 .passage-grid span { color: var(--muted); font-size: 10px; white-space: nowrap; }
+.passage-grid .passage-stats { display: grid; gap: 2px; text-align: right; }
+.passage-grid .passage-stats b { font-weight: 400; }
 
 @media (max-width: 760px) {
   .header-links .source-badge:last-child { display: none; }

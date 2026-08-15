@@ -130,10 +130,24 @@ def render_page(
 
 
 def index_page(chapters: list[tuple[str, int, list[dict]]], site_url: str) -> str:
+    def alignment_percentage(verses: list[dict]) -> int:
+        cells = [
+            chunk
+            for verse in verses
+            for chunk in verse["chunks"]
+            if chunk.get("greek") or chunk.get("hebrew")
+        ]
+        aligned = sum(bool(chunk.get("greek") and chunk.get("hebrew")) for chunk in cells)
+        return round(100 * aligned / len(cells)) if cells else 0
+
     sections: list[str] = []
     for book, book_name in BOOK_NAMES.items():
         rows = [(chapter, verses) for current, chapter, verses in chapters if current == book]
-        links = "".join(f'<li><a href="{book}/{chapter}/">{book_name} {chapter}</a> <span>{len(verses)} verses</span></li>' for chapter, verses in rows)
+        links = "".join(
+            f'<li><a href="{book}/{chapter}/">{book_name} {chapter}</a>'
+            f'<span class="passage-stats"><b>{len(verses)} verses</b><b>{alignment_percentage(verses)}% Alignment</b></span></li>'
+            for chapter, verses in rows
+        )
         sections.append(f'<section class="guide-section" id="{book}"><h2>{book_name}</h2><ul class="passage-grid">{links}</ul></section>')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
