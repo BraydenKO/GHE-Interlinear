@@ -54,15 +54,3 @@ Source attribution and data-license details are recorded in
 Literal Text alignment data is subject to CC BY-SA 4.0, and embedded
 LXX-Rahlfs-1935 gloss data is subject to CC BY-NC-SA 4.0. The repository's MIT
 license applies to the parser and reader software, not third-party source data.
-
-## Website
-
-The static reader is ready for GitHub Pages. Because browsers block `fetch`
-from `file://` pages, preview it through a local HTTP server:
-
-```console
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`. All 50 chapters of Genesis are available;
-other book selections intentionally display a work-in-progress message.
