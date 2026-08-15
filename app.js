@@ -24,6 +24,9 @@ const AVAILABLE = new Set([
 ]);
 const APP_ROOT = new URL(document.querySelector('meta[name="app-root"]')?.content || "./", document.baseURI);
 const STATIC_PASSAGE = Boolean(document.querySelector('meta[name="passage-book"]'));
+document.querySelector(".brand")?.setAttribute("href", APP_ROOT.href);
+document.querySelector('a[href="passages.html"]')?.setAttribute("href", new URL("passages.html", APP_ROOT).href);
+document.querySelector('a[href="notes.html"]')?.setAttribute("href", new URL("notes.html", APP_ROOT).href);
 const elements = {
   book: document.querySelector("#book-select"), chapter: document.querySelector("#chapter-select"),
   verse: document.querySelector("#verse-select"), display: document.querySelector("#display-select"),
