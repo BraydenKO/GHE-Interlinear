@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A guide to the CATSS alignment notes used by GHE Interlinear." />
+    <title>CATSS Notes Guide — GHE Interlinear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Return to GHE Interlinear">
+        <span class="brand-mark">G·H</span>
+        <span><strong>GHE Interlinear</strong><small>Septuagint · Masoretic Text</small></span>
+      </a>
+      <nav class="header-links" aria-label="Site links">
+        <a class="source-badge" href="index.html">Reader</a>
+        <a class="source-badge" href="https://ccat.sas.upenn.edu/gopher/text/religion/biblical/parallel/" target="_blank" rel="noreferrer">CATSS source ↗</a>
+      </nav>
+    </header>
+
+    <main class="guide-main">
+      <section class="guide-intro">
+        <p class="guide-eyebrow">Reference guide</p>
+        <h1>How to read the CATSS notes</h1>
+        <p class="guide-lede">CATSS aligns the Masoretic Text with the Septuagint. Its symbols describe additions, omissions, reordered equivalents, proposed Hebrew readings behind the Greek, and support from other ancient witnesses. They are editorial analysis—not part of the biblical text itself.</p>
+      </section>
+
+      <section class="guide-section">
+        <h2>Additions, omissions, and sequence</h2>
+        <table class="note-guide"><tbody>
+          <tr><th>--+</th><td>A Greek element has no counterpart in the Masoretic Text: a plus in the LXX.</td></tr>
+          <tr><th>---</th><td>A Hebrew element has no counterpart in the Greek: a minus in the LXX.</td></tr>
+          <tr><th>''</th><td>A long plus or minus continuing for at least four alignment rows.</td></tr>
+          <tr><th>^ / ^^^ / ~ / ~~~</th><td>Placement, sequence, or transposition controls. Paired boundaries identify material represented in another position.</td></tr>
+          <tr><th>{...word}</th><td>The named equivalent is represented elsewhere and is disregarded at this position for indexing. A bare <strong>{...}</strong> does not name the equivalent.</td></tr>
+          <tr><th>{x}</th><td>An apparent plus or minus caused by a lack of one-to-one equivalence across a longer stretch.</td></tr>
+        </tbody></table>
+      </section>
+
+      <section class="guide-section">
+        <h2>Retroversions and translation technique</h2>
+        <p>A retroversion is CATSS’s proposed Hebrew wording behind a Greek reading. It is a scholarly reconstruction, not Hebrew displayed in the MT column.</p>
+        <table class="note-guide"><tbody>
+          <tr><th>Retroversion: …</th><td>A direct column-b reconstruction introduced by a plain equals sign in CATSS.</td></tr>
+          <tr><th>=; word</th><td>A retroversion inferred from an equivalent occurring elsewhere in the immediate or remote context.</td></tr>
+          <tr><th>=+</th><td>A difference in grammatical number between the MT and LXX.</td></tr>
+          <tr><th>=% / =%p</th><td>A translation-technique annotation; <strong>=%p</strong> identifies a difference in preposition or particle.</td></tr>
+          <tr><th>=%vap / =%vpa</th><td>A change from active to passive, or passive to active, in the Greek.</td></tr>
+          <tr><th>=%p+ / =p%-</th><td>A preposition or particle added or omitted in Greek.</td></tr>
+          <tr><th>=@ / =: / =v / =r</th><td>Etymological interpretation, reconstructed proper noun, different vocalization, or incomplete retroversion.</td></tr>
+        </tbody></table>
+      </section>
+
+      <section class="guide-section">
+        <h2>Other alignment observations</h2>
+        <table class="note-guide"><tbody>
+          <tr><th>{d} / {d?}</th><td>A doublet, or a questionable doublet.</td></tr>
+          <tr><th>{..d}</th><td>One translated element is distributed across more than one Hebrew word.</td></tr>
+          <tr><th>{..r}</th><td>A Hebrew element is repeated in the Greek translation.</td></tr>
+          <tr><th>{p} / {..p}</th><td>A Greek preverb represents a Hebrew preposition, or a preposition is supplied according to Greek grammar or translation habits.</td></tr>
+          <tr><th>{s} / {t}</th><td>A comparative or superlative relationship, or a transliterated Hebrew word.</td></tr>
+          <tr><th>{!}</th><td>A Hebrew infinitive absolute.</td></tr>
+          <tr><th>{v}</th><td>The main Greek reading appears secondary; a variant may preserve the earlier reading.</td></tr>
+          <tr><th>? </th><td>CATSS regards the notation or proposed equivalence as questionable.</td></tr>
+        </tbody></table>
+      </section>
+
+      <section class="guide-section">
+        <h2>Ancient textual witnesses</h2>
+        <table class="note-guide"><tbody>
+          <tr><th>&lt;sp&gt;</th><td>Samaritan Pentateuch support: the Greek reading agrees with the Samaritan Pentateuch against the Masoretic Text.</td></tr>
+          <tr><th>&lt;q…&gt;</th><td>A Qumran/Judean Desert biblical manuscript supports the reading attached to the note. The number is the cave; the following letters are the scholarly manuscript siglum and identify the copy rather than a grammatical feature. Thus <strong>&lt;q4q&gt;</strong> in Deuteronomy 32:8 means Cave 4, copy “q” (4QDeuteronomy<sup>q</sup>), while <strong>&lt;q2a&gt;</strong> means Cave 2, copy “a” in the context of the current biblical book. A <strong>p-</strong> prefix identifies paleo-Hebrew script, <strong>?</strong> marks uncertain identification, reading, or support, and <strong>^</strong> associates the witness with a transposition or different word order.</td></tr>
+          <tr><th>[verse] / [[verse]]</th><td>A verse-number or placement reference where the LXX and MT divisions differ.</td></tr>
+          <tr><th>*word / **word</th><td>Ketib and qere forms retained visibly in the Hebrew line. CATSS also uses <strong>{*}</strong> and <strong>{**}</strong> for Greek agreement with the ketib or qere.</td></tr>
+          <tr><th>{g}</th><td>A difference between the Rahlfs text and the relevant Göttingen edition.</td></tr>
+          <tr><th>{#}</th><td>An asterisked passage, principally documented for Job.</td></tr>
+        </tbody></table>
+      </section>
+
+      <section class="guide-section">
+        <h2>Current limitations</h2>
+        <div class="guide-callout">CATSS dot-codes such as <strong>.rd</strong>, <strong>.m</strong>, <strong>.s</strong>, <strong>.j</strong>, and <strong>.w</strong> describe consonantal interchange, metathesis, or word division in the presumed Hebrew parent text. The reader does not yet expose this extended family because many compound forms require additional decoding.</div>
+      </section>
+    </main>
+
+    <footer><span>GHE Interlinear</span><p>Guide based on the CATSS Parallel Aligned Text documentation.</p></footer>
+  </body>
+</html>

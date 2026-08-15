@@ -1,0 +1,166 @@
+{
+  "format": "ghe-interlinear-manual-overrides-v1",
+  "description": "Conservative corrections for source alignments that cannot be resolved automatically. These are applied after normal parsing and survive chapter regeneration.",
+  "hebrew_english": [
+    {
+      "book": "Gen",
+      "chapter": 14,
+      "verse": 2,
+      "english": "Zeboiim",
+      "hebrew_sources": ["צְבוֹיִ֔ים"],
+      "target": {
+        "hebrew": "*צביים **צבוים",
+        "occurrence": 1
+      },
+      "reason": "ULT and CATSS represent the place name with different spelling and ketiv/qere notation."
+    },
+    {
+      "book": "Exod", "chapter": 36, "verse": 19, "english": "rams",
+      "target": {"chunk": 4},
+      "reason": "ULT אלים corresponds to CATSS אילם.",
+      "note": "Reviewed alignment: ULT אלים is attached to CATSS אילם; CATSS spelling is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 37, "verse": 19, "english": "for the six",
+      "target": {"chunk": 15},
+      "reason": "ULT לששת corresponds to CATSS לששה.",
+      "note": "Reviewed alignment: ULT לששת is attached to CATSS לששה; CATSS wording is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 37, "verse": 22, "english": "hammered work of",
+      "target": {"chunk": 23},
+      "reason": "ULT מקשה corresponds to CATSS מקסה.",
+      "note": "Reviewed alignment: ULT מקשה is attached to CATSS מקסה; CATSS spelling is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 37, "verse": 25, "english": "Its horns",
+      "target": {"chunk": 14},
+      "reason": "Reviewed occurrence target for the final CATSS horn phrase.",
+      "note": "Reviewed alignment: “Its horns” is attached to the final CATSS phrase קרנתיו."
+    },
+    {
+      "book": "Exod", "chapter": 38, "verse": 10, "english": "the pillars",
+      "target": {"chunk": 6},
+      "reason": "Reviewed occurrence target selects the later definite CATSS form.",
+      "note": "Reviewed alignment: “the pillars” is attached to the later CATSS form העמודים."
+    },
+    {
+      "book": "Exod", "chapter": 38, "verse": 11, "english": "with their",
+      "target": {"chunk": 4},
+      "reason": "ULT עמודיהם corresponds contextually to CATSS עמודים.",
+      "note": "Reviewed alignment: ULT עמודיהם is attached to CATSS עמודים; CATSS wording is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 38, "verse": 11, "english": "pillars",
+      "target": {"chunk": 4},
+      "reason": "ULT עמודיהם corresponds contextually to CATSS עמודים.",
+      "note": "Reviewed alignment: ULT עמודיהם is attached to CATSS עמודים; CATSS wording is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 38, "verse": 23, "english": "and in fine linen",
+      "target": {"chunk": 15},
+      "reason": "ULT ובשש corresponds to CATSS ושש without the bet prefix.",
+      "note": "Reviewed alignment: ULT ובשש is attached to CATSS ושש; CATSS wording is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 39, "verse": 30, "english": "a signet",
+      "target": {"chunk": 11},
+      "reason": "ULT חותם corresponds to CATSS הותם.",
+      "note": "Reviewed alignment: ULT חותם is attached to CATSS הותם; CATSS spelling is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 39, "verse": 32, "english": "And",
+      "target": {"chunk": 6},
+      "reason": "ULT ויעשו is represented by CATSS ויעש at this alignment position.",
+      "note": "Reviewed alignment: ULT ויעשו is attached to CATSS ויעש; CATSS form is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 39, "verse": 32, "english": "did",
+      "target": {"chunk": 6},
+      "reason": "ULT ויעשו is represented by CATSS ויעש at this alignment position.",
+      "note": "Reviewed alignment: ULT ויעשו is attached to CATSS ויעש; CATSS form is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 39, "verse": 34, "english": "sea cows",
+      "target": {"chunk": 6},
+      "reason": "ULT התחשים corresponds to CATSS התהשים.",
+      "note": "Reviewed alignment: ULT התחשים is attached to CATSS התהשים; CATSS spelling is preserved."
+    },
+    {
+      "book": "Exod", "chapter": 40, "verse": 21, "english": "YKVK",
+      "target": {"chunk": 12},
+      "reason": "ULT יהוה corresponds to CATSS יוהו.",
+      "note": "Reviewed alignment: ULT יהוה is attached to CATSS יוהו; CATSS spelling is preserved."
+    },
+    {
+      "book": "Num", "chapter": 6, "verse": 9,
+      "english": "of his separation",
+      "hebrew_sources": ["נִזְר֑⁠וֹ"],
+      "target": {"hebrew": "נזר", "occurrence": 1},
+      "reason": "ULT נזרו includes the third-person possessive suffix, while CATSS has נזר at the corresponding aligned position.",
+      "note": "Reviewed alignment: ULT נזרו (“his separation”) is attached to CATSS נזר; CATSS wording without the possessive suffix is preserved."
+    },
+    {
+      "book": "Num", "chapter": 26, "verse": 45,
+      "english": "Of the sons of",
+      "hebrew_sources": ["לִ⁠בְנֵ֣י"],
+      "target": {"hebrew": "בני", "occurrence": 1},
+      "reason": "CATSS has /BNY at the repaired 26:45 header, omitting the lamed represented in ULT לבני.",
+      "note": "Reviewed alignment: ULT לבני (“Of the sons of”) is attached to CATSS בני; CATSS wording without the initial lamed is preserved."
+    },
+    {
+      "book": "Num", "chapter": 28, "verse": 4,
+      "english": "the",
+      "hebrew_sources": ["הַ⁠כֶּ֣בֶשׂ"],
+      "target": {"chunk": 4},
+      "reason": "Reviewed target for the second lamb phrase; ULT occurrence metadata does not distinguish the repeated source consistently.",
+      "note": "Reviewed alignment: “the male lamb” is attached to the second CATSS lamb phrase ואת הכבש."
+    },
+    {
+      "book": "Num", "chapter": 28, "verse": 4,
+      "english": "male lamb",
+      "hebrew_sources": ["הַ⁠כֶּ֣בֶשׂ"],
+      "target": {"chunk": 4},
+      "reason": "Reviewed target for the second lamb phrase; ULT occurrence metadata does not distinguish the repeated source consistently.",
+      "note": "Reviewed alignment: “the male lamb” is attached to the second CATSS lamb phrase ואת הכבש."
+    },
+    {
+      "book": "Deut", "chapter": 22, "verse": 26,
+      "english": "But to the girl",
+      "hebrew_sources": ["וְלַֽנַּעֲרָה֙"],
+      "target": {"chunk": 5},
+      "reason": "CATSS repeats נערה with textual variants and differing prefixes; normalized occurrence matching cannot distinguish the second alignment reliably.",
+      "note": "Reviewed alignment: “But to the girl” is attached to the second CATSS נערה phrase in this verse; CATSS textual-variant notation is preserved."
+    }
+  ],
+  "greek_english": [
+    {"book":"Gen","chapter":7,"verse":22,"greek":"ἔχει","english":["have; hold"],"reason":"Reviewed lexical gloss for a CATSS/Rahlfs surface-form disagreement."},
+    {"book":"Gen","chapter":31,"verse":27,"greek":"ἵνα τί κρυφῇ καὶ με","english":["so; that","who?; what?","secretly","and; even","me"],"reason":"Reviewed lexical glosses for Greek not aligned to the same Rahlfs occurrence sequence."},
+    {"book":"Gen","chapter":31,"verse":48,"greek":"καὶ εἶπεν αὐτῷ ὁ βουνὸς οὗτος ἀνὰ μέσον ἐμοῦ καὶ σοῦ σήμερον","english":["and; even","say; speak","he; him","the","mound","this; he","up; each","in the midst; in the middle","my","and; even","of you; your","today; present"],"reason":"Reviewed lexical glosses for a passage whose verse placement differs between sources."},
+    {"book":"Gen","chapter":31,"verse":50,"greek":"ὁ θεὸς μάρτυς ἀνὰ μέσον ἐμοῦ καὶ σοῦ","english":["the","God","witness","up; each","in the midst; in the middle","my","and; even","of you; your"],"reason":"Reviewed lexical glosses for a passage whose verse placement differs between sources."},
+    {"book":"Gen","chapter":31,"verse":51,"greek":"εἶπεν δὲ τῷ ιακωβ ἰδοὺ ὁ βουνὸς οὗτος καὶ ἡ στήλη αὕτη ἣν ἔστησα ἀνὰ μέσον ἐμοῦ καὶ σοῦ","english":["say; speak","though; while","the","Iakōb; Iakov","see!; here I am","the","mound","this; he","and; even","the","block; post","this; he","who; what","stand; establish","up; each","in the midst; in the middle","my","and; even","of you; your"],"reason":"Reviewed lexical glosses for a passage whose verse placement differs between sources."},
+    {"book":"Gen","chapter":31,"verse":52,"greek":"ὁ βουνὸς οὗτος καὶ ἡ στήλη αὕτη","english":["the","mound","this; he","and; even","the","block; post","this; he"],"reason":"Reviewed lexical glosses for a passage whose verse placement differs between sources."},
+    {"book":"Gen","chapter":35,"verse":21,"greek":"τὴν σκηνὴν αὐτοῦ ἐπέκεινα τοῦ πύργου","english":["the","tent","he; him","beyond","the","tower"],"reason":"Reviewed lexical glosses for Greek absent from the corresponding Rahlfs occurrence sequence."},
+    {"book":"Gen","chapter":47,"verse":6,"greek":"εἰ δὲ ἐπίστῃ ὅτι εἰσὶν αὐτοῖς ἄνδρες αὐτοὺς ἄρχοντας τῶν ἐμῶν κτηνῶν","english":["if; whether","though; while","well aware; stand over","since; that","be","he; him","man; husband","he; him","ruling; ruler","the","mine; my own","livestock; animal"],"reason":"Reviewed lexical glosses for the unresolved Greek sequence; intervening words already receive automatic Rahlfs glosses."},
+    {"book":"Exod","chapter":21,"verse":17,"greek":"ὁ πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ τελευτήσει","english":["the","father","he; him","or; than","mother","he; him","meet an end"],"reason":"Reviewed alignment to the Rahlfs material placed in the neighboring verse."},
+    {"book":"Exod","chapter":29,"verse":20,"greek":"τὸ δὲ αἷμα τοῦ κριοῦ πρὸς τὸ θυσιαστήριον κύκλῳ","english":["the","though; while","blood; bloodstreams","the","ram","to; toward","the","altar","circling; in a circle"],"reason":"Reviewed lexical glosses for a Greek plus absent at this Rahlfs occurrence address."},
+    {"book":"Exod","chapter":30,"verse":27,"greek":"τράπεζαν καὶ πάντα τὰ σκεύη αὐτῆς","english":["table; bank","and; even","all; every","the","vessel; jar","he; him"],"reason":"Reviewed lexical glosses for a displaced phrase."},
+    {"book":"Exod","chapter":35,"verse":15,"greek":"ἔλαιον τοῦ καὶ τὸ θυμίαμα","english":["oil","the","and; even","the","incense"],"reason":"Reviewed lexical glosses for a CATSS phrase not represented at the same Rahlfs address."},
+    {"book":"Exod","chapter":35,"verse":17,"greek":"καὶ τὰ ἱστία τῆς αὐλῆς καὶ τοὺς στύλους αὐτῆς","english":["and; even","the","any web; sail","the","courtyard; fold","and; even","the","pillar","he; him"],"reason":"Reviewed lexical glosses for a CATSS phrase not represented at the same Rahlfs address."},
+    {"book":"Exod","chapter":35,"verse":35,"greek":"πάντα","english":["all; every"],"reason":"Reviewed lexical gloss for an unmatched repeated occurrence."},
+    {"book":"Exod","chapter":36,"verse":37,"greek":"ἐξ","english":["from; out of"],"reason":"Reviewed lexical gloss for an unmatched preposition."},
+    {"book":"Exod","chapter":37,"verse":10,"greek":"τὴν τράπεζαν","english":["the","table; bank"],"reason":"Reviewed lexical glosses for an unmatched phrase."},
+    {"book":"Exod","chapter":38,"verse":23,"greek":"τὰ","english":["the"],"reason":"Reviewed lexical gloss for an unmatched article."},
+    {"book":"Exod","chapter":38,"verse":25,"greek":"τῶν ἀνδρῶν ἑβδομήκοντα πέντε","english":["the","man; husband","seventy","five"],"reason":"Reviewed lexical glosses for a phrase absent at the same Rahlfs occurrence address."},
+    {"book":"Exod","chapter":38,"verse":31,"greek":"καὶ καὶ","english":["and; even","and; even"],"reason":"Reviewed lexical glosses for two explicit unmatched conjunction occurrences."},
+    {"book":"Exod","chapter":39,"verse":8,"greek":"ἐκ","english":["from; out of"],"reason":"Reviewed lexical gloss for an unmatched preposition."},
+    {"book":"Exod","chapter":39,"verse":18,"greek":"ἐξ ἐναντίας κατὰ πρόσωπον","english":["from; out of","contrary; opposite","down; by","face; ahead of"],"reason":"Reviewed lexical glosses for a displaced phrase."},
+    {"book":"Exod","chapter":39,"verse":21,"greek":"ἀπὸ τῶν τῶν ἐπ'","english":["from; away","the","the","in; on"],"reason":"Reviewed lexical glosses while preserving the duplicated CATSS article."},
+    {"book":"Exod","chapter":39,"verse":36,"greek":"τὴν τράπεζαν τῆς","english":["the","table; bank","the"],"reason":"Reviewed lexical glosses for a displaced phrase."}
+  ],
+  "greek_notes": [
+    {"book":"Exod","chapter":6,"verse":28,"greek":"ἧι","note":"CATSS has Beta Code H(=I here. It appears to represent a nonstandard or unnormalized form such as ᾗ, so no English gloss has been assigned."},
+    {"book":"Exod","chapter":8,"verse":16,"greek":"αὐτὸς ς","note":"CATSS contains an isolated S after ΑΥΤΟΣ. The resulting standalone ς is treated as source debris and has no English gloss."},
+    {"book":"Exod","chapter":34,"verse":10,"greek":"οι","note":"CATSS has the unaccented form OI here, probably representing οἱ (“the”). It remains unglossed because the corresponding Rahlfs occurrence cannot be identified securely."}
+  ]
+}

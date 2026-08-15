@@ -1,0 +1,6612 @@
+{
+  "format": "ghe-interlinear-catss-v1",
+  "source": "02.Exodus.par",
+  "sources": [
+    {
+      "id": "catss-parallel",
+      "title": "CATSS Parallel Aligned Hebrew-Aramaic and Greek Texts",
+      "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/parallel/",
+      "attribution": "Prepared by the CATSS project under the direction of Emanuel Tov and Robert A. Kraft; provisional parallel alignment based on the Michigan-Claremont BHS consonantal text and TLG LXX."
+    },
+    {
+      "id": "ult-v89",
+      "title": "Literal Text",
+      "creator": "unfoldingWord",
+      "version": "89",
+      "url": "https://www.unfoldingword.org/ult",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "The original work by unfoldingWord is available from unfoldingword.org/ult.",
+      "changes": "Hebrew-English alignment groups were extracted from USFM3 and matched to CATSS Hebrew chunks; display formatting and data structure were changed."
+    },
+    {
+      "id": "lxx-rahlfs-1935",
+      "title": "LXX-Rahlfs-1935 English Gloss",
+      "creator": "Eliran Wong",
+      "url": "https://github.com/eliranwong/LXX-Rahlfs-1935",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": "LXX-Rahlfs-1935, Copyright 2017 Eliran Wong; based on CATSS/CCAT materials.",
+      "changes": "English lexical glosses were joined to Rahlfs Greek occurrences and embedded in CATSS phrase chunks; HTML separators were converted to plain text."
+    }
+  ],
+  "verses": [
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 1,
+      "chunks": [
+        {
+          "hebrew": "ויאמר",
+          "greek": "εἶπεν δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/Y)MR",
+            "greek": "EI)=PEN ^ DE\\"
+          },
+          "beta_code_hebrew": "W/Y)MR",
+          "beta_code_greek": "EI)=PEN DE\\",
+          "markers": [
+            "^"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "And said",
+              "hebrew_sources": [
+                "וַ⁠יֹּ֨אמֶר"
+              ],
+              "strong": [
+                "c:H0559"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἶπεν",
+              "english": "say; speak",
+              "lexeme_id": 38859,
+              "occurrence_id": 38859,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 38860,
+              "occurrence_id": 38860,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "κύριος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YHWH",
+            "greek": "KU/RIOS"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "KU/RIOS",
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָ֜ה"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 38861,
+              "occurrence_id": 38861,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אל",
+          "greek": "πρὸς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")L",
+            "greek": "PRO\\S"
+          },
+          "beta_code_hebrew": ")L",
+          "beta_code_greek": "PRO\\S",
+          "hebrew_english": [
+            {
+              "english": "to",
+              "hebrew_sources": [
+                "אֶל"
+              ],
+              "strong": [
+                "H0413"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρὸς",
+              "english": "to; toward",
+              "lexeme_id": 38862,
+              "occurrence_id": 38862,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "משה",
+          "greek": "μωυσῆν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M$H",
+            "greek": "MWUSH=N"
+          },
+          "beta_code_hebrew": "M$H",
+          "beta_code_greek": "MWUSH=N",
+          "hebrew_english": [
+            {
+              "english": "Moses",
+              "hebrew_sources": [
+                "מֹשֶׁ֗ה"
+              ],
+              "strong": [
+                "H4872"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆν",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 38863,
+              "occurrence_id": 38863,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "עוד",
+          "greek": "ἔτι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(WD",
+            "greek": "E)/TI"
+          },
+          "beta_code_hebrew": "(WD",
+          "beta_code_greek": "E)/TI",
+          "hebrew_english": [
+            {
+              "english": "more",
+              "hebrew_sources": [
+                "ע֣וֹד"
+              ],
+              "strong": [
+                "H5750"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἔτι",
+              "english": "yet; still",
+              "lexeme_id": 38864,
+              "occurrence_id": 38864,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "μίαν",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "{...}",
+            "greek": "MI/AN"
+          },
+          "beta_code_greek": "MI/AN",
+          "markers": [
+            "{...}"
+          ],
+          "annotations": [
+            "..."
+          ],
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "μίαν",
+              "english": "one; unit",
+              "lexeme_id": 38865,
+              "occurrence_id": 38865,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "נגע",
+          "greek": "πληγὴν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "NG(",
+            "greek": "PLHGH\\N"
+          },
+          "beta_code_hebrew": "NG(",
+          "beta_code_greek": "PLHGH\\N",
+          "hebrew_english": [
+            {
+              "english": "plague",
+              "hebrew_sources": [
+                "נֶ֤גַע"
+              ],
+              "strong": [
+                "H5061"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πληγὴν",
+              "english": "plague; stroke",
+              "lexeme_id": 38866,
+              "occurrence_id": 38866,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אחד",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": ")XD",
+            "greek": "{...MI/AN}"
+          },
+          "beta_code_hebrew": ")XD",
+          "annotations": [
+            "...μίαν"
+          ],
+          "note_links": [
+            {
+              "label": "{...μίαν}",
+              "target": {
+                "chapter": 11,
+                "verse": 1,
+                "chunk": 5,
+                "side": "greek"
+              }
+            }
+          ],
+          "hebrew_english": [
+            {
+              "english": "One",
+              "hebrew_sources": [
+                "אֶחָד֙"
+              ],
+              "strong": [
+                "H0259"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        },
+        {
+          "hebrew": "אביא",
+          "greek": "ἐπάξω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")BY)",
+            "greek": "E)PA/CW"
+          },
+          "beta_code_hebrew": ")BY)",
+          "beta_code_greek": "E)PA/CW",
+          "hebrew_english": [
+            {
+              "english": "I will bring",
+              "hebrew_sources": [
+                "אָבִ֤יא"
+              ],
+              "strong": [
+                "H0935"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐπάξω",
+              "english": "instigate; bring on",
+              "lexeme_id": 38867,
+              "occurrence_id": 38867,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "על",
+          "greek": "ἐπὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(L",
+            "greek": "E)PI\\"
+          },
+          "beta_code_hebrew": "(L",
+          "beta_code_greek": "E)PI\\",
+          "hebrew_english": [
+            {
+              "english": "on",
+              "hebrew_sources": [
+                "עַל"
+              ],
+              "strong": [
+                "H5921a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐπὶ",
+              "english": "in; on",
+              "lexeme_id": 38868,
+              "occurrence_id": 38868,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַּרְעֹה֙"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 38869,
+              "occurrence_id": 38869,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ועל",
+          "greek": "καὶ ἐπ'",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/(L",
+            "greek": "KAI\\ E)P'"
+          },
+          "beta_code_hebrew": "W/(L",
+          "beta_code_greek": "KAI\\ E)P'",
+          "hebrew_english": [
+            {
+              "english": "and on",
+              "hebrew_sources": [
+                "וְ⁠עַל"
+              ],
+              "strong": [
+                "c:H5921a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38870,
+              "occurrence_id": 38870,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἐπ᾿",
+              "english": "in; on",
+              "lexeme_id": 38871,
+              "occurrence_id": 38871,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "αἴγυπτον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "AI)/GUPTON"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "AI)/GUPTON",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרַ֔יִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Αἴγυπτον",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 38872,
+              "occurrence_id": 38872,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אחרי כן",
+          "greek": "καὶ μετὰ ταῦτα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")XRY KN",
+            "greek": "KAI\\ META\\ TAU=TA"
+          },
+          "beta_code_hebrew": ")XRY KN",
+          "beta_code_greek": "KAI\\ META\\ TAU=TA",
+          "hebrew_english": [
+            {
+              "english": "After",
+              "hebrew_sources": [
+                "אַֽחֲרֵי"
+              ],
+              "strong": [
+                "H0310a"
+              ],
+              "source": "ult-v89"
+            },
+            {
+              "english": "that",
+              "hebrew_sources": [
+                "כֵ֕ן"
+              ],
+              "strong": [
+                "H3651c"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38873,
+              "occurrence_id": 38873,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μετὰ",
+              "english": "with; amid",
+              "lexeme_id": 38874,
+              "occurrence_id": 38874,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ταῦτα",
+              "english": "this; he",
+              "lexeme_id": 38875,
+              "occurrence_id": 38875,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ישלח",
+          "greek": "ἐξαποστελεῖ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "Y$LX",
+            "greek": "E)CAPOSTELEI="
+          },
+          "beta_code_hebrew": "Y$LX",
+          "beta_code_greek": "E)CAPOSTELEI=",
+          "hebrew_english": [
+            {
+              "english": "he will let go",
+              "hebrew_sources": [
+                "יְשַׁלַּ֥ח"
+              ],
+              "strong": [
+                "H7971"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐξαποστελεῖ",
+              "english": "send forth",
+              "lexeme_id": 38876,
+              "occurrence_id": 38876,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אתכם",
+          "greek": "ὑμᾶς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")T/KM",
+            "greek": "U(MA=S"
+          },
+          "beta_code_hebrew": ")T/KM",
+          "beta_code_greek": "U(MA=S",
+          "hebrew_english": [
+            {
+              "english": "you",
+              "hebrew_sources": [
+                "אֶתְ⁠כֶ֖ם"
+              ],
+              "strong": [
+                "H0853"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὑμᾶς",
+              "english": "you",
+              "lexeme_id": 38877,
+              "occurrence_id": 38877,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מזה",
+          "greek": "ἐντεῦθεν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/ZH",
+            "greek": "E)NTEU=QEN"
+          },
+          "beta_code_hebrew": "M/ZH",
+          "beta_code_greek": "E)NTEU=QEN",
+          "hebrew_english": [
+            {
+              "english": "from here",
+              "hebrew_sources": [
+                "מִ⁠זֶּ֑ה"
+              ],
+              "strong": [
+                "m:H2088"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐντεῦθεν",
+              "english": "from in here; from this/that side",
+              "lexeme_id": 38878,
+              "occurrence_id": 38878,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כשלחו",
+          "greek": "ὅταν δὲ ἐξαποστέλλῃ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "K/$LX/W",
+            "greek": "O(/TAN DE\\ E)CAPOSTE/LLH|"
+          },
+          "beta_code_hebrew": "K/$LX/W",
+          "beta_code_greek": "O(/TAN DE\\ E)CAPOSTE/LLH|",
+          "hebrew_english": [
+            {
+              "english": "As soon as he lets go",
+              "hebrew_sources": [
+                "כְּ⁠שַׁ֨לְּח֔⁠וֹ"
+              ],
+              "strong": [
+                "k:H7971"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὅταν",
+              "english": "when; once",
+              "lexeme_id": 38879,
+              "occurrence_id": 38879,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 38880,
+              "occurrence_id": 38880,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἐξαποστέλλῃ",
+              "english": "send forth",
+              "lexeme_id": 38881,
+              "occurrence_id": 38881,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "ὑμᾶς",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+",
+            "greek": "U(MA=S"
+          },
+          "beta_code_greek": "U(MA=S",
+          "greek_english": [
+            {
+              "greek": "ὑμᾶς",
+              "english": "you",
+              "lexeme_id": 38882,
+              "occurrence_id": 38882,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כלה",
+          "greek": "σὺν παντὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KLH",
+            "greek": "SU\\N PANTI\\"
+          },
+          "beta_code_hebrew": "KLH",
+          "beta_code_greek": "SU\\N PANTI\\",
+          "hebrew_english": [
+            {
+              "english": "completely",
+              "hebrew_sources": [
+                "כָּלָ֕ה"
+              ],
+              "strong": [
+                "H3617"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "σὺν",
+              "english": "with; [definite object marker]",
+              "lexeme_id": 38883,
+              "occurrence_id": 38883,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "παντὶ",
+              "english": "all; every",
+              "lexeme_id": 38884,
+              "occurrence_id": 38884,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "גרש",
+          "greek": "ἐκβαλεῖ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "GR$",
+            "greek": "E)KBALEI="
+          },
+          "beta_code_hebrew": "GR$",
+          "beta_code_greek": "E)KBALEI=",
+          "hebrew_english": [
+            {
+              "english": "certainly",
+              "hebrew_sources": [
+                "גָּרֵ֛שׁ"
+              ],
+              "strong": [
+                "H1644"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐκβαλεῖ",
+              "english": "expel; cast out",
+              "lexeme_id": 38885,
+              "occurrence_id": 38885,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "ὑμᾶς",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "{...}",
+            "greek": "U(MA=S"
+          },
+          "beta_code_greek": "U(MA=S",
+          "markers": [
+            "{...}"
+          ],
+          "annotations": [
+            "..."
+          ],
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "ὑμᾶς",
+              "english": "you",
+              "lexeme_id": 38886,
+              "occurrence_id": 38886,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יגרש",
+          "greek": "ἐκβολῇ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YGR$",
+            "greek": "E)KBOLH=|"
+          },
+          "beta_code_hebrew": "YGR$",
+          "beta_code_greek": "E)KBOLH=|",
+          "hebrew_english": [
+            {
+              "english": "he will drive away",
+              "hebrew_sources": [
+                "יְגָרֵ֥שׁ"
+              ],
+              "strong": [
+                "H1644"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐκβολῇ",
+              "english": "jettisoning",
+              "lexeme_id": 38887,
+              "occurrence_id": 38887,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אתכם",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": ")T/KM",
+            "greek": "{...U(MA=S}"
+          },
+          "beta_code_hebrew": ")T/KM",
+          "annotations": [
+            "...ὑμᾶς"
+          ],
+          "note_links": [
+            {
+              "label": "{...ὑμᾶς}",
+              "target": {
+                "chapter": 11,
+                "verse": 1,
+                "chunk": 21,
+                "side": "greek"
+              }
+            }
+          ],
+          "hebrew_english": [
+            {
+              "english": "you",
+              "hebrew_sources": [
+                "אֶתְ⁠כֶ֖ם"
+              ],
+              "strong": [
+                "H0853"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        },
+        {
+          "hebrew": "מזה",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": "M/ZH",
+            "greek": "---"
+          },
+          "beta_code_hebrew": "M/ZH",
+          "hebrew_english": [
+            {
+              "english": "from here",
+              "hebrew_sources": [
+                "מִ⁠זֶּֽה"
+              ],
+              "strong": [
+                "m:H2088"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 2,
+      "chunks": [
+        {
+          "hebrew": "דבר",
+          "greek": "λάλησον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "DBR",
+            "greek": "LA/LHSON"
+          },
+          "beta_code_hebrew": "DBR",
+          "beta_code_greek": "LA/LHSON",
+          "hebrew_english": [
+            {
+              "english": "Speak",
+              "hebrew_sources": [
+                "דַּבֶּר"
+              ],
+              "strong": [
+                "H1696"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "λάλησον",
+              "english": "talk; speak",
+              "lexeme_id": 38888,
+              "occurrence_id": 38888,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "נא",
+          "greek": "οὖν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "N)",
+            "greek": "OU)=N"
+          },
+          "beta_code_hebrew": "N)",
+          "beta_code_greek": "OU)=N",
+          "hebrew_english": [
+            {
+              "english": "now",
+              "hebrew_sources": [
+                "נָ֖א"
+              ],
+              "strong": [
+                "H4994"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὖν",
+              "english": "then",
+              "lexeme_id": 38889,
+              "occurrence_id": 38889,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "κρυφῇ",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =?B/STR",
+            "greek": "KRUFH=|"
+          },
+          "beta_code_greek": "KRUFH=|",
+          "markers": [
+            "?"
+          ],
+          "retroversion_hebrew": "בסתר",
+          "retroversion_type": "direct",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "κρυφῇ",
+              "english": "secretly",
+              "lexeme_id": 38890,
+              "occurrence_id": 38890,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "באזני",
+          "greek": "εἰς τὰ ὦτα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/)ZNY",
+            "greek": "EI)S TA\\ W)=TA"
+          },
+          "beta_code_hebrew": "B/)ZNY",
+          "beta_code_greek": "EI)S TA\\ W)=TA",
+          "hebrew_english": [
+            {
+              "english": "in the ears of",
+              "hebrew_sources": [
+                "בְּ⁠אָזְנֵ֣י"
+              ],
+              "strong": [
+                "b:H0241"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἰς",
+              "english": "into; for",
+              "lexeme_id": 38891,
+              "occurrence_id": 38891,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τὰ",
+              "english": "the",
+              "lexeme_id": 38892,
+              "occurrence_id": 38892,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ὦτα",
+              "english": "ear",
+              "lexeme_id": 38893,
+              "occurrence_id": 38893,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "העם",
+          "greek": "τοῦ λαοῦ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/(M",
+            "greek": "TOU= LAOU="
+          },
+          "beta_code_hebrew": "H/(M",
+          "beta_code_greek": "TOU= LAOU=",
+          "hebrew_english": [
+            {
+              "english": "the people",
+              "hebrew_sources": [
+                "הָ⁠עָ֑ם"
+              ],
+              "strong": [
+                "d:H5971a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοῦ",
+              "english": "the",
+              "lexeme_id": 38894,
+              "occurrence_id": 38894,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "λαοῦ",
+              "english": "populace; population",
+              "lexeme_id": 38895,
+              "occurrence_id": 38895,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "וישאלו",
+          "greek": "καὶ αἰτησάτω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/Y$)LW",
+            "greek": "KAI\\ AI)THSA/TW"
+          },
+          "beta_code_hebrew": "W/Y$)LW",
+          "beta_code_greek": "KAI\\ AI)THSA/TW",
+          "hebrew_english": [
+            {
+              "english": "and let them ask",
+              "hebrew_sources": [
+                "וְ⁠יִשְׁאֲל֞וּ"
+              ],
+              "strong": [
+                "c:H7592"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38896,
+              "occurrence_id": 38896,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "αἰτησάτω",
+              "english": "ask",
+              "lexeme_id": 38897,
+              "occurrence_id": 38897,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "איש",
+          "greek": "ἕκαστος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")Y$",
+            "greek": "E(/KASTOS"
+          },
+          "beta_code_hebrew": ")Y$",
+          "beta_code_greek": "E(/KASTOS",
+          "hebrew_english": [
+            {
+              "english": "a man",
+              "hebrew_sources": [
+                "אִ֣ישׁ"
+              ],
+              "strong": [
+                "H0376"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἕκαστος",
+              "english": "each",
+              "lexeme_id": 38898,
+              "occurrence_id": 38898,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מאת",
+          "greek": "παρὰ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/)T",
+            "greek": "PARA\\"
+          },
+          "beta_code_hebrew": "M/)T",
+          "beta_code_greek": "PARA\\",
+          "hebrew_english": [
+            {
+              "english": "from",
+              "hebrew_sources": [
+                "מֵ⁠אֵ֣ת"
+              ],
+              "strong": [
+                "m:H0854"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "παρὰ",
+              "english": "from; by",
+              "lexeme_id": 38899,
+              "occurrence_id": 38899,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "רעהו",
+          "greek": "τοῦ πλησίον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "R(/HW",
+            "greek": "TOU= PLHSI/ON"
+          },
+          "beta_code_hebrew": "R(/HW",
+          "beta_code_greek": "TOU= PLHSI/ON",
+          "hebrew_english": [
+            {
+              "english": "his neighbor",
+              "hebrew_sources": [
+                "רֵעֵ֗⁠הוּ"
+              ],
+              "strong": [
+                "H7453"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοῦ",
+              "english": "the",
+              "lexeme_id": 38900,
+              "occurrence_id": 38900,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πλησίον",
+              "english": "near; neighbor",
+              "lexeme_id": 38901,
+              "occurrence_id": 38901,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ואשה",
+          "greek": "καὶ γυνὴ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/)$H",
+            "greek": "KAI\\ GUNH\\"
+          },
+          "beta_code_hebrew": "W/)$H",
+          "beta_code_greek": "KAI\\ GUNH\\",
+          "hebrew_english": [
+            {
+              "english": "and a woman",
+              "hebrew_sources": [
+                "וְ⁠אִשָּׁה֙"
+              ],
+              "strong": [
+                "c:H0802"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38902,
+              "occurrence_id": 38902,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γυνὴ",
+              "english": "woman; wife",
+              "lexeme_id": 38903,
+              "occurrence_id": 38903,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מאת",
+          "greek": "παρὰ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/)T",
+            "greek": "PARA\\"
+          },
+          "beta_code_hebrew": "M/)T",
+          "beta_code_greek": "PARA\\",
+          "hebrew_english": [
+            {
+              "english": "from",
+              "hebrew_sources": [
+                "מֵ⁠אֵ֣ת"
+              ],
+              "strong": [
+                "m:H0854"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "παρὰ",
+              "english": "from; by",
+              "lexeme_id": 38904,
+              "occurrence_id": 38904,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "רעותה",
+          "greek": "τῆς πλησίον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "R(WT/H",
+            "greek": "TH=S PLHSI/ON"
+          },
+          "beta_code_hebrew": "R(WT/H",
+          "beta_code_greek": "TH=S PLHSI/ON",
+          "hebrew_english": [
+            {
+              "english": "her neighbor",
+              "hebrew_sources": [
+                "רְעוּתָ֔⁠הּ"
+              ],
+              "strong": [
+                "H7468"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῆς",
+              "english": "the",
+              "lexeme_id": 38905,
+              "occurrence_id": 38905,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πλησίον",
+              "english": "near; neighbor",
+              "lexeme_id": 38906,
+              "occurrence_id": 38906,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כלי",
+          "greek": "σκεύη",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KLY",
+            "greek": "SKEU/H"
+          },
+          "beta_code_hebrew": "KLY",
+          "beta_code_greek": "SKEU/H",
+          "hebrew_english": [
+            {
+              "english": "items of",
+              "hebrew_sources": [
+                "כְּלֵי"
+              ],
+              "strong": [
+                "H3627"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "σκεύη",
+              "english": "vessel; jar",
+              "lexeme_id": 38907,
+              "occurrence_id": 38907,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כסף",
+          "greek": "ἀργυρᾶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KSP",
+            "greek": "A)RGURA="
+          },
+          "beta_code_hebrew": "KSP",
+          "beta_code_greek": "A)RGURA=",
+          "hebrew_english": [
+            {
+              "english": "silver",
+              "hebrew_sources": [
+                "כֶ֖סֶף"
+              ],
+              "strong": [
+                "H3701"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἀργυρᾶ",
+              "english": "of silver",
+              "lexeme_id": 38908,
+              "occurrence_id": 38908,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "וכלי",
+          "greek": "καὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/KLY",
+            "greek": "KAI\\ {..dSKEU/H}"
+          },
+          "beta_code_hebrew": "W/KLY",
+          "beta_code_greek": "KAI\\",
+          "annotations": [
+            "..dσκεύη"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "and items of",
+              "hebrew_sources": [
+                "וּ⁠כְלֵ֥י"
+              ],
+              "strong": [
+                "c:H3627"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38909,
+              "occurrence_id": 38909,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "זהב",
+          "greek": "χρυσᾶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "ZHB",
+            "greek": "XRUSA="
+          },
+          "beta_code_hebrew": "ZHB",
+          "beta_code_greek": "XRUSA=",
+          "hebrew_english": [
+            {
+              "english": "gold",
+              "hebrew_sources": [
+                "זָהָֽב"
+              ],
+              "strong": [
+                "H2091"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "χρυσᾶ",
+              "english": "of gold; golden",
+              "lexeme_id": 38910,
+              "occurrence_id": 38910,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "καὶ ἱματισμόν",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =;W/&MLWT <sp>",
+            "greek": "KAI\\ I(MATISMO/N"
+          },
+          "beta_code_greek": "KAI\\ I(MATISMO/N",
+          "markers": [
+            "=;",
+            "<sp>"
+          ],
+          "retroversion_hebrew": "ושמלות",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38911,
+              "occurrence_id": 38911,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἱματισμόν",
+              "english": "clothing",
+              "lexeme_id": 38912,
+              "occurrence_id": 38912,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 3,
+      "chunks": [
+        {
+          "hebrew": "ויתן",
+          "greek": "κύριος δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/YTN ^ =;W/YHWH",
+            "greek": "KU/RIOS ^ DE\\"
+          },
+          "beta_code_hebrew": "W/YTN",
+          "beta_code_greek": "KU/RIOS DE\\",
+          "markers": [
+            "=;",
+            "^"
+          ],
+          "retroversion_hebrew": "ויהוה",
+          "retroversion_type": "contextual",
+          "note_links": [
+            {
+              "label": "=; ויהוה",
+              "target": {
+                "chapter": 11,
+                "verse": 3,
+                "chunk": 1,
+                "side": "hebrew"
+              }
+            }
+          ],
+          "hebrew_english": [
+            {
+              "english": "And gave",
+              "hebrew_sources": [
+                "וַ⁠יִּתֵּ֧ן"
+              ],
+              "strong": [
+                "c:H5414"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 38913,
+              "occurrence_id": 38913,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 38914,
+              "occurrence_id": 38914,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "ἔδωκεν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "^ YHWH =;NTN",
+            "greek": "E)/DWKEN"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "E)/DWKEN",
+          "markers": [
+            "=;",
+            "^"
+          ],
+          "retroversion_hebrew": "נתן",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָ֛ה"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἔδωκεν",
+              "english": "give; deposit",
+              "lexeme_id": 38915,
+              "occurrence_id": 38915,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "את חן",
+          "greek": "τὴν χάριν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")T XN",
+            "greek": "TH\\N XA/RIN"
+          },
+          "beta_code_hebrew": ")T XN",
+          "beta_code_greek": "TH\\N XA/RIN",
+          "hebrew_english": [
+            {
+              "english": "favor",
+              "hebrew_sources": [
+                "אֶת",
+                "חֵ֥ן"
+              ],
+              "strong": [
+                "H0853",
+                "H2580"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τὴν",
+              "english": "the",
+              "lexeme_id": 38916,
+              "occurrence_id": 38916,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "χάριν",
+              "english": "grace; regards",
+              "lexeme_id": 38917,
+              "occurrence_id": 38917,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "העם",
+          "greek": "τῷ λαῷ αὐτοῦ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/(M",
+            "greek": "TW=| LAW=| AU)TOU="
+          },
+          "beta_code_hebrew": "H/(M",
+          "beta_code_greek": "TW=| LAW=| AU)TOU=",
+          "hebrew_english": [
+            {
+              "english": "the people",
+              "hebrew_sources": [
+                "הָ⁠עָ֖ם"
+              ],
+              "strong": [
+                "d:H5971a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῷ",
+              "english": "the",
+              "lexeme_id": 38918,
+              "occurrence_id": 38918,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "λαῷ",
+              "english": "populace; population",
+              "lexeme_id": 38919,
+              "occurrence_id": 38919,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "αὐτοῦ",
+              "english": "he; him",
+              "lexeme_id": 38920,
+              "occurrence_id": 38920,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בעיני",
+          "greek": "ἐναντίον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/(YNY",
+            "greek": "E)NANTI/ON"
+          },
+          "beta_code_hebrew": "B/(YNY",
+          "beta_code_greek": "E)NANTI/ON",
+          "hebrew_english": [
+            {
+              "english": "in the eyes of",
+              "hebrew_sources": [
+                "בְּ⁠עֵינֵ֣י"
+              ],
+              "strong": [
+                "b:H5869a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐναντίον",
+              "english": "next to; before",
+              "lexeme_id": 38921,
+              "occurrence_id": 38921,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "τῶν αἰγυπτίων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "TW=N AI)GUPTI/WN"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "TW=N AI)GUPTI/WN",
+          "hebrew_english": [
+            {
+              "english": "the Egyptians",
+              "hebrew_sources": [
+                "מִצְרָ֑יִם"
+              ],
+              "strong": [
+                "H4713"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῶν",
+              "english": "the",
+              "lexeme_id": 38922,
+              "occurrence_id": 38922,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Αἰγυπτίων",
+              "english": "Egyptian",
+              "lexeme_id": 38923,
+              "occurrence_id": 38923,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "καὶ ἔχρησαν αὐτοῖς",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =W/H$)YLW/M <sp>",
+            "greek": "KAI\\ E)/XRHSAN AU)TOI=S"
+          },
+          "beta_code_greek": "KAI\\ E)/XRHSAN AU)TOI=S",
+          "markers": [
+            "<sp>"
+          ],
+          "retroversion_hebrew": "והשאילום",
+          "retroversion_type": "direct",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38924,
+              "occurrence_id": 38924,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἔχρησαν",
+              "english": "lend; use",
+              "lexeme_id": 38925,
+              "occurrence_id": 38925,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "αὐτοῖς",
+              "english": "he; him",
+              "lexeme_id": 38926,
+              "occurrence_id": 38926,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "גם",
+          "greek": "καὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "GM",
+            "greek": "KAI\\"
+          },
+          "beta_code_hebrew": "GM",
+          "beta_code_greek": "KAI\\",
+          "hebrew_english": [
+            {
+              "english": "Furthermore",
+              "hebrew_sources": [
+                "גַּ֣ם"
+              ],
+              "strong": [
+                "H1571"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38927,
+              "occurrence_id": 38927,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "האיש",
+          "greek": "ὁ ἄνθρωπος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/)Y$",
+            "greek": "O( A)/NQRWPOS"
+          },
+          "beta_code_hebrew": "H/)Y$",
+          "beta_code_greek": "O( A)/NQRWPOS",
+          "hebrew_english": [
+            {
+              "english": "the man",
+              "hebrew_sources": [
+                "הָ⁠אִ֣ישׁ"
+              ],
+              "strong": [
+                "d:H0376"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὁ",
+              "english": "the",
+              "lexeme_id": 38928,
+              "occurrence_id": 38928,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἄνθρωπος",
+              "english": "person; human",
+              "lexeme_id": 38929,
+              "occurrence_id": 38929,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "משה",
+          "greek": "μωυσῆς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M$H",
+            "greek": "MWUSH=S"
+          },
+          "beta_code_hebrew": "M$H",
+          "beta_code_greek": "MWUSH=S",
+          "hebrew_english": [
+            {
+              "english": "Moses",
+              "hebrew_sources": [
+                "מֹשֶׁ֗ה"
+              ],
+              "strong": [
+                "H4872"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆς",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 38930,
+              "occurrence_id": 38930,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "גדול",
+          "greek": "μέγας",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "GDWL",
+            "greek": "ME/GAS"
+          },
+          "beta_code_hebrew": "GDWL",
+          "beta_code_greek": "ME/GAS",
+          "hebrew_english": [
+            {
+              "english": "was great",
+              "hebrew_sources": [
+                "גָּד֤וֹל"
+              ],
+              "strong": [
+                "H1419a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "μέγας",
+              "english": "great; loud",
+              "lexeme_id": 38931,
+              "occurrence_id": 38931,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "ἐγενήθη",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+",
+            "greek": "E)GENH/QH"
+          },
+          "beta_code_greek": "E)GENH/QH",
+          "greek_english": [
+            {
+              "greek": "ἐγενήθη",
+              "english": "happen; become",
+              "lexeme_id": 38932,
+              "occurrence_id": 38932,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מאד",
+          "greek": "σφόδρα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M)D",
+            "greek": "SFO/DRA"
+          },
+          "beta_code_hebrew": "M)D",
+          "beta_code_greek": "SFO/DRA",
+          "hebrew_english": [
+            {
+              "english": "very",
+              "hebrew_sources": [
+                "מְאֹד֙"
+              ],
+              "strong": [
+                "H3966"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "σφόδρα",
+              "english": "vehemently; tremendously",
+              "lexeme_id": 38933,
+              "occurrence_id": 38933,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בארץ",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": "B/)RC",
+            "greek": "---"
+          },
+          "beta_code_hebrew": "B/)RC",
+          "hebrew_english": [
+            {
+              "english": "in the land",
+              "hebrew_sources": [
+                "בְּ⁠אֶ֣רֶץ"
+              ],
+              "strong": [
+                "b:H0776"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "ἐναντίον",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =B/(YNY {x}",
+            "greek": "E)NANTI/ON"
+          },
+          "beta_code_greek": "E)NANTI/ON",
+          "markers": [
+            "{x}"
+          ],
+          "annotations": [
+            "x"
+          ],
+          "retroversion_hebrew": "בעיני",
+          "retroversion_type": "direct",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "ἐναντίον",
+              "english": "next to; before",
+              "lexeme_id": 38934,
+              "occurrence_id": 38934,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "τῶν αἰγυπτίων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "TW=N AI)GUPTI/WN"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "TW=N AI)GUPTI/WN",
+          "hebrew_english": [
+            {
+              "english": "of Egypt",
+              "hebrew_sources": [
+                "מִצְרַ֔יִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῶν",
+              "english": "the",
+              "lexeme_id": 38935,
+              "occurrence_id": 38935,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Αἰγυπτίων",
+              "english": "Egyptian",
+              "lexeme_id": 38936,
+              "occurrence_id": 38936,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "καὶ ἐναντίον",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =;B/(YNY",
+            "greek": "KAI\\ E)NANTI/ON"
+          },
+          "beta_code_greek": "KAI\\ E)NANTI/ON",
+          "markers": [
+            "=;"
+          ],
+          "retroversion_hebrew": "בעיני",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38937,
+              "occurrence_id": 38937,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἐναντίον",
+              "english": "next to; before",
+              "lexeme_id": 38938,
+              "occurrence_id": 38938,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "φαραω",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =:PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_greek": "FARAW",
+          "markers": [
+            "=:"
+          ],
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 38939,
+              "occurrence_id": 38939,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בעיני",
+          "greek": "καὶ ἐναντίον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/(YNY",
+            "greek": "KAI\\ E)NANTI/ON"
+          },
+          "beta_code_hebrew": "B/(YNY",
+          "beta_code_greek": "KAI\\ E)NANTI/ON",
+          "hebrew_english": [
+            {
+              "english": "in the eyes of",
+              "hebrew_sources": [
+                "בְּ⁠עֵינֵ֥י"
+              ],
+              "strong": [
+                "b:H5869a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38940,
+              "occurrence_id": 38940,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἐναντίον",
+              "english": "next to; before",
+              "lexeme_id": 38941,
+              "occurrence_id": 38941,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "πάντων",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+",
+            "greek": "PA/NTWN"
+          },
+          "beta_code_greek": "PA/NTWN",
+          "greek_english": [
+            {
+              "greek": "πάντων",
+              "english": "all; every",
+              "lexeme_id": 38942,
+              "occurrence_id": 38942,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "עבדי פרעה",
+          "greek": "τῶν θεραπόντων αὐτοῦ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(BDY PR(H",
+            "greek": "TW=N QERAPO/NTWN AU)TOU="
+          },
+          "beta_code_hebrew": "(BDY PR(H",
+          "beta_code_greek": "TW=N QERAPO/NTWN AU)TOU=",
+          "hebrew_english": [
+            {
+              "english": "the servants of",
+              "hebrew_sources": [
+                "עַבְדֵֽי"
+              ],
+              "strong": [
+                "H5650"
+              ],
+              "source": "ult-v89"
+            },
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַרְעֹ֖ה"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῶν",
+              "english": "the",
+              "lexeme_id": 38943,
+              "occurrence_id": 38943,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "θεραπόντων",
+              "english": "minister",
+              "lexeme_id": 38944,
+              "occurrence_id": 38944,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "αὐτοῦ",
+              "english": "he; him",
+              "lexeme_id": 38945,
+              "occurrence_id": 38945,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ובעיני",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": "W/B/(YNY",
+            "greek": "---"
+          },
+          "beta_code_hebrew": "W/B/(YNY",
+          "hebrew_english": [
+            {
+              "english": "and in the eyes of",
+              "hebrew_sources": [
+                "וּ⁠בְ⁠עֵינֵ֥י"
+              ],
+              "strong": [
+                "c:b:H5869a"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        },
+        {
+          "hebrew": "העם",
+          "greek": null,
+          "alignment": "hebrew_only",
+          "raw": {
+            "hebrew": "H/(M",
+            "greek": "---"
+          },
+          "beta_code_hebrew": "H/(M",
+          "hebrew_english": [
+            {
+              "english": "the people",
+              "hebrew_sources": [
+                "הָ⁠עָֽם"
+              ],
+              "strong": [
+                "d:H5971a"
+              ],
+              "source": "ult-v89"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 4,
+      "chunks": [
+        {
+          "hebrew": "ויאמר",
+          "greek": "καὶ εἶπεν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/Y)MR",
+            "greek": "KAI\\ EI)=PEN"
+          },
+          "beta_code_hebrew": "W/Y)MR",
+          "beta_code_greek": "KAI\\ EI)=PEN",
+          "hebrew_english": [
+            {
+              "english": "And said",
+              "hebrew_sources": [
+                "וַ⁠יֹּ֣אמֶר"
+              ],
+              "strong": [
+                "c:H0559"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38946,
+              "occurrence_id": 38946,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "εἶπεν",
+              "english": "say; speak",
+              "lexeme_id": 38947,
+              "occurrence_id": 38947,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "משה",
+          "greek": "μωυσῆς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M$H",
+            "greek": "MWUSH=S"
+          },
+          "beta_code_hebrew": "M$H",
+          "beta_code_greek": "MWUSH=S",
+          "hebrew_english": [
+            {
+              "english": "Moses",
+              "hebrew_sources": [
+                "מֹשֶׁ֔ה"
+              ],
+              "strong": [
+                "H4872"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆς",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 38948,
+              "occurrence_id": 38948,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כה",
+          "greek": "τάδε",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KH",
+            "greek": "TA/DE"
+          },
+          "beta_code_hebrew": "KH",
+          "beta_code_greek": "TA/DE",
+          "hebrew_english": [
+            {
+              "english": "Thus",
+              "hebrew_sources": [
+                "כֹּ֖ה"
+              ],
+              "strong": [
+                "H3541"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τάδε",
+              "english": "further; this",
+              "lexeme_id": 38949,
+              "occurrence_id": 38949,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אמר",
+          "greek": "λέγει",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")MR",
+            "greek": "LE/GEI"
+          },
+          "beta_code_hebrew": ")MR",
+          "beta_code_greek": "LE/GEI",
+          "hebrew_english": [
+            {
+              "english": "says",
+              "hebrew_sources": [
+                "אָמַ֣ר"
+              ],
+              "strong": [
+                "H0559"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "λέγει",
+              "english": "tell; declare",
+              "lexeme_id": 38950,
+              "occurrence_id": 38950,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "κύριος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YHWH",
+            "greek": "KU/RIOS"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "KU/RIOS",
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָ֑ה"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 38951,
+              "occurrence_id": 38951,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כחצת",
+          "greek": "περὶ μέσας",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "K/XCT",
+            "greek": "PERI\\ ME/SAS"
+          },
+          "beta_code_hebrew": "K/XCT",
+          "beta_code_greek": "PERI\\ ME/SAS",
+          "hebrew_english": [
+            {
+              "english": "About the middle of",
+              "hebrew_sources": [
+                "כַּ⁠חֲצֹ֣ת"
+              ],
+              "strong": [
+                "k:H2676"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "περὶ",
+              "english": "about; around",
+              "lexeme_id": 38952,
+              "occurrence_id": 38952,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μέσας",
+              "english": "in the midst; in the middle",
+              "lexeme_id": 38953,
+              "occurrence_id": 38953,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "הלילה",
+          "greek": "νύκτας",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/LYLH",
+            "greek": "NU/KTAS"
+          },
+          "beta_code_hebrew": "H/LYLH",
+          "beta_code_greek": "NU/KTAS",
+          "hebrew_english": [
+            {
+              "english": "the night",
+              "hebrew_sources": [
+                "הַ⁠לַּ֔יְלָה"
+              ],
+              "strong": [
+                "d:H3915"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "νύκτας",
+              "english": "night",
+              "lexeme_id": 38954,
+              "occurrence_id": 38954,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אני",
+          "greek": "ἐγὼ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")NY",
+            "greek": "E)GW\\"
+          },
+          "beta_code_hebrew": ")NY",
+          "beta_code_greek": "E)GW\\",
+          "hebrew_english": [
+            {
+              "english": "I",
+              "hebrew_sources": [
+                "אֲנִ֥י"
+              ],
+              "strong": [
+                "H0589"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐγὼ",
+              "english": "I",
+              "lexeme_id": 38955,
+              "occurrence_id": 38955,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יוצא",
+          "greek": "εἰσπορεύομαι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YWC)",
+            "greek": "EI)SPOREU/OMAI"
+          },
+          "beta_code_hebrew": "YWC)",
+          "beta_code_greek": "EI)SPOREU/OMAI",
+          "hebrew_english": [
+            {
+              "english": "will go out",
+              "hebrew_sources": [
+                "יוֹצֵ֖א"
+              ],
+              "strong": [
+                "H3318"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἰσπορεύομαι",
+              "english": "intrude; travel into",
+              "lexeme_id": 38956,
+              "occurrence_id": 38956,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בתוך",
+          "greek": "εἰς μέσον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/TWK",
+            "greek": "EI)S ME/SON"
+          },
+          "beta_code_hebrew": "B/TWK",
+          "beta_code_greek": "EI)S ME/SON",
+          "hebrew_english": [
+            {
+              "english": "in the midst of",
+              "hebrew_sources": [
+                "בְּ⁠ת֥וֹךְ"
+              ],
+              "strong": [
+                "b:H8432"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἰς",
+              "english": "into; for",
+              "lexeme_id": 38957,
+              "occurrence_id": 38957,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μέσον",
+              "english": "in the midst; in the middle",
+              "lexeme_id": 38958,
+              "occurrence_id": 38958,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "αἰγύπτου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "AI)GU/PTOU"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "AI)GU/PTOU",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרָֽיִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Αἰγύπτου",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 38959,
+              "occurrence_id": 38959,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 5,
+      "chunks": [
+        {
+          "hebrew": "ומת",
+          "greek": "καὶ τελευτήσει",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/MT",
+            "greek": "KAI\\ TELEUTH/SEI"
+          },
+          "beta_code_hebrew": "W/MT",
+          "beta_code_greek": "KAI\\ TELEUTH/SEI",
+          "hebrew_english": [
+            {
+              "english": "and will die",
+              "hebrew_sources": [
+                "וּ⁠מֵ֣ת"
+              ],
+              "strong": [
+                "c:H4191"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38960,
+              "occurrence_id": 38960,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τελευτήσει",
+              "english": "meet an end",
+              "lexeme_id": 38961,
+              "occurrence_id": 38961,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כל",
+          "greek": "πᾶν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KL",
+            "greek": "PA=N"
+          },
+          "beta_code_hebrew": "KL",
+          "beta_code_greek": "PA=N",
+          "hebrew_english": [
+            {
+              "english": "every",
+              "hebrew_sources": [
+                "כָּל"
+              ],
+              "strong": [
+                "H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πᾶν",
+              "english": "all; every",
+              "lexeme_id": 38962,
+              "occurrence_id": 38962,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בכור",
+          "greek": "πρωτότοκον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BKWR",
+            "greek": "PRWTO/TOKON"
+          },
+          "beta_code_hebrew": "BKWR",
+          "beta_code_greek": "PRWTO/TOKON",
+          "hebrew_english": [
+            {
+              "english": "firstborn",
+              "hebrew_sources": [
+                "בְּכוֹר֮"
+              ],
+              "strong": [
+                "H1060"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρωτότοκον",
+              "english": "firstborn",
+              "lexeme_id": 38963,
+              "occurrence_id": 38963,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בארץ",
+          "greek": "ἐν γῇ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/)RC",
+            "greek": "E)N GH=|"
+          },
+          "beta_code_hebrew": "B/)RC",
+          "beta_code_greek": "E)N GH=|",
+          "hebrew_english": [
+            {
+              "english": "in the land of",
+              "hebrew_sources": [
+                "בְּ⁠אֶ֣רֶץ"
+              ],
+              "strong": [
+                "b:H0776"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐν",
+              "english": "in",
+              "lexeme_id": 38964,
+              "occurrence_id": 38964,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γῇ",
+              "english": "earth; land",
+              "lexeme_id": 38965,
+              "occurrence_id": 38965,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "αἰγύπτῳ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "AI)GU/PTW|"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "AI)GU/PTW|",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרַיִם֒"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Αἰγύπτῳ",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 38966,
+              "occurrence_id": 38966,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מבכור",
+          "greek": "ἀπὸ πρωτοτόκου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/BKWR",
+            "greek": "A)PO\\ PRWTOTO/KOU"
+          },
+          "beta_code_hebrew": "M/BKWR",
+          "beta_code_greek": "A)PO\\ PRWTOTO/KOU",
+          "hebrew_english": [
+            {
+              "english": "from the firstborn of",
+              "hebrew_sources": [
+                "מִ⁠בְּכ֤וֹר"
+              ],
+              "strong": [
+                "m:H1060"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἀπὸ",
+              "english": "from; away",
+              "lexeme_id": 38967,
+              "occurrence_id": 38967,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πρωτοτόκου",
+              "english": "firstborn",
+              "lexeme_id": 38968,
+              "occurrence_id": 38968,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַּרְעֹה֙"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 38969,
+              "occurrence_id": 38969,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "הישב",
+          "greek": "ὃς κάθηται",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/Y$B",
+            "greek": "O(\\S KA/QHTAI"
+          },
+          "beta_code_hebrew": "H/Y$B",
+          "beta_code_greek": "O(\\S KA/QHTAI",
+          "hebrew_english": [
+            {
+              "english": "who sits",
+              "hebrew_sources": [
+                "הַ⁠יֹּשֵׁ֣ב"
+              ],
+              "strong": [
+                "d:H3427"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὃς",
+              "english": "who; what",
+              "lexeme_id": 38970,
+              "occurrence_id": 38970,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "κάθηται",
+              "english": "sit; settle",
+              "lexeme_id": 38971,
+              "occurrence_id": 38971,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "על",
+          "greek": "ἐπὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(L",
+            "greek": "E)PI\\"
+          },
+          "beta_code_hebrew": "(L",
+          "beta_code_greek": "E)PI\\",
+          "hebrew_english": [
+            {
+              "english": "on",
+              "hebrew_sources": [
+                "עַל"
+              ],
+              "strong": [
+                "H5921a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐπὶ",
+              "english": "in; on",
+              "lexeme_id": 38972,
+              "occurrence_id": 38972,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כסאו",
+          "greek": "τοῦ θρόνου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KS)/W",
+            "greek": "TOU= QRO/NOU"
+          },
+          "beta_code_hebrew": "KS)/W",
+          "beta_code_greek": "TOU= QRO/NOU",
+          "hebrew_english": [
+            {
+              "english": "his throne",
+              "hebrew_sources": [
+                "כִּסְא֔⁠וֹ"
+              ],
+              "strong": [
+                "H3678"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοῦ",
+              "english": "the",
+              "lexeme_id": 38973,
+              "occurrence_id": 38973,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "θρόνου",
+              "english": "throne",
+              "lexeme_id": 38974,
+              "occurrence_id": 38974,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "עד",
+          "greek": "καὶ ἕως",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(D",
+            "greek": "KAI\\ E(/WS"
+          },
+          "beta_code_hebrew": "(D",
+          "beta_code_greek": "KAI\\ E(/WS",
+          "hebrew_english": [
+            {
+              "english": "to",
+              "hebrew_sources": [
+                "עַ֚ד"
+              ],
+              "strong": [
+                "H5704"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38975,
+              "occurrence_id": 38975,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἕως",
+              "english": "till; until",
+              "lexeme_id": 38976,
+              "occurrence_id": 38976,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בכור",
+          "greek": "πρωτοτόκου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BKWR",
+            "greek": "PRWTOTO/KOU"
+          },
+          "beta_code_hebrew": "BKWR",
+          "beta_code_greek": "PRWTOTO/KOU",
+          "hebrew_english": [
+            {
+              "english": "the firstborn of",
+              "hebrew_sources": [
+                "בְּכ֣וֹר"
+              ],
+              "strong": [
+                "H1060"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρωτοτόκου",
+              "english": "firstborn",
+              "lexeme_id": 38977,
+              "occurrence_id": 38977,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "השפחה",
+          "greek": "τῆς θεραπαίνης",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/$PXH",
+            "greek": "TH=S QERAPAI/NHS"
+          },
+          "beta_code_hebrew": "H/$PXH",
+          "beta_code_greek": "TH=S QERAPAI/NHS",
+          "hebrew_english": [
+            {
+              "english": "the slave girl",
+              "hebrew_sources": [
+                "הַ⁠שִּׁפְחָ֔ה"
+              ],
+              "strong": [
+                "d:H8198"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῆς",
+              "english": "the",
+              "lexeme_id": 38978,
+              "occurrence_id": 38978,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "θεραπαίνης",
+              "english": "waiting maid; handmaid",
+              "lexeme_id": 38979,
+              "occurrence_id": 38979,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אשר",
+          "greek": "τῆς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")$R",
+            "greek": "TH=S"
+          },
+          "beta_code_hebrew": ")$R",
+          "beta_code_greek": "TH=S",
+          "hebrew_english": [
+            {
+              "english": "who",
+              "hebrew_sources": [
+                "אֲשֶׁ֖ר"
+              ],
+              "strong": [
+                "H0834a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῆς",
+              "english": "the",
+              "lexeme_id": 38980,
+              "occurrence_id": 38980,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אחר",
+          "greek": "παρὰ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")XR",
+            "greek": "PARA\\"
+          },
+          "beta_code_hebrew": ")XR",
+          "beta_code_greek": "PARA\\",
+          "hebrew_english": [
+            {
+              "english": "is behind",
+              "hebrew_sources": [
+                "אַחַ֣ר"
+              ],
+              "strong": [
+                "H0310a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "παρὰ",
+              "english": "from; by",
+              "lexeme_id": 38981,
+              "occurrence_id": 38981,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "הרחים",
+          "greek": "τὸν μύλον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/RXYM",
+            "greek": "TO\\N MU/LON"
+          },
+          "beta_code_hebrew": "H/RXYM",
+          "beta_code_greek": "TO\\N MU/LON",
+          "hebrew_english": [
+            {
+              "english": "the mill",
+              "hebrew_sources": [
+                "הָ⁠רֵחָ֑יִם"
+              ],
+              "strong": [
+                "d:H7347"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τὸν",
+              "english": "the",
+              "lexeme_id": 38982,
+              "occurrence_id": 38982,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μύλον",
+              "english": "mill",
+              "lexeme_id": 38983,
+              "occurrence_id": 38983,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "וכל",
+          "greek": "καὶ ἕως",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/KL =;W/(D <sp>",
+            "greek": "KAI\\ E(/WS"
+          },
+          "beta_code_hebrew": "W/KL",
+          "beta_code_greek": "KAI\\ E(/WS",
+          "markers": [
+            "=;",
+            "<sp>"
+          ],
+          "retroversion_hebrew": "ועד",
+          "retroversion_type": "contextual",
+          "note_links": [
+            {
+              "label": "=; ועד",
+              "target": {
+                "chapter": 11,
+                "verse": 5,
+                "chunk": 10,
+                "side": "hebrew"
+              }
+            }
+          ],
+          "hebrew_english": [
+            {
+              "english": "and every",
+              "hebrew_sources": [
+                "וְ⁠כֹ֖ל"
+              ],
+              "strong": [
+                "c:H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38984,
+              "occurrence_id": 38984,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἕως",
+              "english": "till; until",
+              "lexeme_id": 38985,
+              "occurrence_id": 38985,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בכור",
+          "greek": "πρωτοτόκου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BKWR",
+            "greek": "PRWTOTO/KOU"
+          },
+          "beta_code_hebrew": "BKWR",
+          "beta_code_greek": "PRWTOTO/KOU",
+          "hebrew_english": [
+            {
+              "english": "firstborn of",
+              "hebrew_sources": [
+                "בְּכ֥וֹר"
+              ],
+              "strong": [
+                "H1060"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρωτοτόκου",
+              "english": "firstborn",
+              "lexeme_id": 38986,
+              "occurrence_id": 38986,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "παντὸς",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =KL <sp>",
+            "greek": "PANTO\\S"
+          },
+          "beta_code_greek": "PANTO\\S",
+          "markers": [
+            "<sp>"
+          ],
+          "retroversion_hebrew": "כל",
+          "retroversion_type": "direct",
+          "note_links": [
+            {
+              "label": "=; כל",
+              "target": {
+                "chapter": 11,
+                "verse": 5,
+                "chunk": 1,
+                "side": "hebrew"
+              }
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "παντὸς",
+              "english": "all; every",
+              "lexeme_id": 38987,
+              "occurrence_id": 38987,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בהמה",
+          "greek": "κτήνους",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BHMH",
+            "greek": "KTH/NOUS"
+          },
+          "beta_code_hebrew": "BHMH",
+          "beta_code_greek": "KTH/NOUS",
+          "hebrew_english": [
+            {
+              "english": "a beast",
+              "hebrew_sources": [
+                "בְּהֵמָֽה"
+              ],
+              "strong": [
+                "H0929"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κτήνους",
+              "english": "livestock; animal",
+              "lexeme_id": 38988,
+              "occurrence_id": 38988,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 6,
+      "chunks": [
+        {
+          "hebrew": "והיתה",
+          "greek": "καὶ ἔσται",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/HYTH",
+            "greek": "KAI\\ E)/STAI"
+          },
+          "beta_code_hebrew": "W/HYTH",
+          "beta_code_greek": "KAI\\ E)/STAI",
+          "hebrew_english": [
+            {
+              "english": "And there will be",
+              "hebrew_sources": [
+                "וְ⁠הָֽיְתָ֛ה"
+              ],
+              "strong": [
+                "c:H1961"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 38989,
+              "occurrence_id": 38989,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἔσται",
+              "english": "be",
+              "lexeme_id": 38990,
+              "occurrence_id": 38990,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "צעקה",
+          "greek": "κραυγὴ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "C(QH",
+            "greek": "KRAUGH\\"
+          },
+          "beta_code_hebrew": "C(QH",
+          "beta_code_greek": "KRAUGH\\",
+          "hebrew_english": [
+            {
+              "english": "a cry",
+              "hebrew_sources": [
+                "צְעָקָ֥ה"
+              ],
+              "strong": [
+                "H6818"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κραυγὴ",
+              "english": "cry; outcry",
+              "lexeme_id": 38991,
+              "occurrence_id": 38991,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "גדלה",
+          "greek": "μεγάλη",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "GDLH",
+            "greek": "MEGA/LH"
+          },
+          "beta_code_hebrew": "GDLH",
+          "beta_code_greek": "MEGA/LH",
+          "hebrew_english": [
+            {
+              "english": "great",
+              "hebrew_sources": [
+                "גְדֹלָ֖ה"
+              ],
+              "strong": [
+                "H1419a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "μεγάλη",
+              "english": "great; loud",
+              "lexeme_id": 38992,
+              "occurrence_id": 38992,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בכל",
+          "greek": "κατὰ πᾶσαν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/KL",
+            "greek": "KATA\\ PA=SAN"
+          },
+          "beta_code_hebrew": "B/KL",
+          "beta_code_greek": "KATA\\ PA=SAN",
+          "hebrew_english": [
+            {
+              "english": "in all",
+              "hebrew_sources": [
+                "בְּ⁠כָל"
+              ],
+              "strong": [
+                "b:H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κατὰ",
+              "english": "down; by",
+              "lexeme_id": 38993,
+              "occurrence_id": 38993,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πᾶσαν",
+              "english": "all; every",
+              "lexeme_id": 38994,
+              "occurrence_id": 38994,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ארץ",
+          "greek": "γῆν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")RC",
+            "greek": "GH=N"
+          },
+          "beta_code_hebrew": ")RC",
+          "beta_code_greek": "GH=N",
+          "hebrew_english": [
+            {
+              "english": "the land of",
+              "hebrew_sources": [
+                "אֶ֣רֶץ"
+              ],
+              "strong": [
+                "H0776"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "γῆν",
+              "english": "earth; land",
+              "lexeme_id": 38995,
+              "occurrence_id": 38995,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "αἰγύπτου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "AI)GU/PTOU"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "AI)GU/PTOU",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרָ֑יִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Αἰγύπτου",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 38996,
+              "occurrence_id": 38996,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אשר",
+          "greek": "ἥτις",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")$R",
+            "greek": "H(/TIS"
+          },
+          "beta_code_hebrew": ")$R",
+          "beta_code_greek": "H(/TIS",
+          "hebrew_english": [
+            {
+              "english": "which",
+              "hebrew_sources": [
+                "אֲשֶׁ֤ר"
+              ],
+              "strong": [
+                "H0834a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἥτις",
+              "english": "who; that",
+              "lexeme_id": 38997,
+              "occurrence_id": 38997,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כמהו",
+          "greek": "τοιαύτη",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KM/HW",
+            "greek": "TOIAU/TH"
+          },
+          "beta_code_hebrew": "KM/HW",
+          "beta_code_greek": "TOIAU/TH",
+          "hebrew_english": [
+            {
+              "english": "like it",
+              "hebrew_sources": [
+                "כָּמֹ֨⁠הוּ֙"
+              ],
+              "strong": [
+                "H3644"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοιαύτη",
+              "english": "such; such as these",
+              "lexeme_id": 38998,
+              "occurrence_id": 38998,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לא",
+          "greek": "οὐ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L)",
+            "greek": "OU)"
+          },
+          "beta_code_hebrew": "L)",
+          "beta_code_greek": "OU)",
+          "hebrew_english": [
+            {
+              "english": "nothing ever",
+              "hebrew_sources": [
+                "לֹ֣א"
+              ],
+              "strong": [
+                "H3808"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὐ",
+              "english": "not",
+              "lexeme_id": 38999,
+              "occurrence_id": 38999,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "נהיתה",
+          "greek": "γέγονεν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "NHYTH",
+            "greek": "GE/GONEN"
+          },
+          "beta_code_hebrew": "NHYTH",
+          "beta_code_greek": "GE/GONEN",
+          "hebrew_english": [
+            {
+              "english": "has happened",
+              "hebrew_sources": [
+                "נִהְיָ֔תָה"
+              ],
+              "strong": [
+                "H1961"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "γέγονεν",
+              "english": "happen; become",
+              "lexeme_id": 39000,
+              "occurrence_id": 39000,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "וכמהו",
+          "greek": "καὶ τοιαύτη",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/KM/HW",
+            "greek": "KAI\\ TOIAU/TH"
+          },
+          "beta_code_hebrew": "W/KM/HW",
+          "beta_code_greek": "KAI\\ TOIAU/TH",
+          "hebrew_english": [
+            {
+              "english": "and like it",
+              "hebrew_sources": [
+                "וְ⁠כָמֹ֖⁠הוּ"
+              ],
+              "strong": [
+                "c:H3644"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39001,
+              "occurrence_id": 39001,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τοιαύτη",
+              "english": "such; such as these",
+              "lexeme_id": 39002,
+              "occurrence_id": 39002,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לא",
+          "greek": "οὐκέτι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L)",
+            "greek": "OU)KE/TI"
+          },
+          "beta_code_hebrew": "L)",
+          "beta_code_greek": "OU)KE/TI",
+          "hebrew_english": [
+            {
+              "english": "nothing",
+              "hebrew_sources": [
+                "לֹ֥א"
+              ],
+              "strong": [
+                "H3808"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὐκέτι",
+              "english": "no longer",
+              "lexeme_id": 39003,
+              "occurrence_id": 39003,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "תסף",
+          "greek": "προστεθήσεται",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "TSP",
+            "greek": "PROSTEQH/SETAI"
+          },
+          "beta_code_hebrew": "TSP",
+          "beta_code_greek": "PROSTEQH/SETAI",
+          "hebrew_english": [
+            {
+              "english": "will happen again",
+              "hebrew_sources": [
+                "תֹסִֽף"
+              ],
+              "strong": [
+                "H3254"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "προστεθήσεται",
+              "english": "add; continue",
+              "lexeme_id": 39004,
+              "occurrence_id": 39004,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 7,
+      "chunks": [
+        {
+          "hebrew": "ולכל",
+          "greek": "καὶ ἐν πᾶσι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/L/KL =%p",
+            "greek": "KAI\\ E)N PA=SI"
+          },
+          "beta_code_hebrew": "W/L/KL",
+          "beta_code_greek": "KAI\\ E)N PA=SI",
+          "markers": [
+            "=%p"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "But to each of",
+              "hebrew_sources": [
+                "וּ⁠לְ⁠כֹ֣ל"
+              ],
+              "strong": [
+                "c:l:H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39005,
+              "occurrence_id": 39005,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἐν",
+              "english": "in",
+              "lexeme_id": 39006,
+              "occurrence_id": 39006,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πᾶσι",
+              "english": "all; every",
+              "lexeme_id": 39007,
+              "occurrence_id": 39007,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בני",
+          "greek": "τοῖς υἱοῖς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BNY",
+            "greek": "TOI=S UI(OI=S"
+          },
+          "beta_code_hebrew": "BNY",
+          "beta_code_greek": "TOI=S UI(OI=S",
+          "hebrew_english": [
+            {
+              "english": "the sons of",
+              "hebrew_sources": [
+                "בְּנֵ֣י"
+              ],
+              "strong": [
+                "H1121a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοῖς",
+              "english": "the",
+              "lexeme_id": 39008,
+              "occurrence_id": 39008,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "υἱοῖς",
+              "english": "son",
+              "lexeme_id": 39009,
+              "occurrence_id": 39009,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ישראל",
+          "greek": "ισραηλ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "Y&R)L",
+            "greek": "ISRAHL"
+          },
+          "beta_code_hebrew": "Y&R)L",
+          "beta_code_greek": "ISRAHL",
+          "hebrew_english": [
+            {
+              "english": "Israel",
+              "hebrew_sources": [
+                "יִשְׂרָאֵ֗ל"
+              ],
+              "strong": [
+                "H3478"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Ισραηλ",
+              "english": "Israel",
+              "lexeme_id": 39010,
+              "occurrence_id": 39010,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לא",
+          "greek": "οὐ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L)",
+            "greek": "OU)"
+          },
+          "beta_code_hebrew": "L)",
+          "beta_code_greek": "OU)",
+          "hebrew_english": [
+            {
+              "english": "not",
+              "hebrew_sources": [
+                "לֹ֤א"
+              ],
+              "strong": [
+                "H3808"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὐ",
+              "english": "not",
+              "lexeme_id": 39011,
+              "occurrence_id": 39011,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יחרץ",
+          "greek": "γρύξει",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YXRC",
+            "greek": "GRU/CEI"
+          },
+          "beta_code_hebrew": "YXRC",
+          "beta_code_greek": "GRU/CEI",
+          "hebrew_english": [
+            {
+              "english": "will sharpen",
+              "hebrew_sources": [
+                "יֶֽחֱרַץ"
+              ],
+              "strong": [
+                "H2782"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "γρύξει",
+              "english": "say",
+              "lexeme_id": 39012,
+              "occurrence_id": 39012,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כלב",
+          "greek": "κύων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KLB",
+            "greek": "KU/WN"
+          },
+          "beta_code_hebrew": "KLB",
+          "beta_code_greek": "KU/WN",
+          "hebrew_english": [
+            {
+              "english": "a dog",
+              "hebrew_sources": [
+                "כֶּ֨לֶב֙"
+              ],
+              "strong": [
+                "H3611"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύων",
+              "english": "dog",
+              "lexeme_id": 39013,
+              "occurrence_id": 39013,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לשנו",
+          "greek": "τῇ γλώσσῃ αὐτοῦ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L$N/W",
+            "greek": "TH=| GLW/SSH| AU)TOU="
+          },
+          "beta_code_hebrew": "L$N/W",
+          "beta_code_greek": "TH=| GLW/SSH| AU)TOU=",
+          "hebrew_english": [
+            {
+              "english": "his tongue",
+              "hebrew_sources": [
+                "לְשֹׁנ֔⁠וֹ"
+              ],
+              "strong": [
+                "H3956"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῇ",
+              "english": "the",
+              "lexeme_id": 39014,
+              "occurrence_id": 39014,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γλώσσῃ",
+              "english": "tongue",
+              "lexeme_id": 39015,
+              "occurrence_id": 39015,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "αὐτοῦ",
+              "english": "he; him",
+              "lexeme_id": 39016,
+              "occurrence_id": 39016,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "למאיש",
+          "greek": "ἀπὸ ἀνθρώπου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/M/)Y$",
+            "greek": "A)PO\\ A)NQRW/POU"
+          },
+          "beta_code_hebrew": "L/M/)Y$",
+          "beta_code_greek": "A)PO\\ A)NQRW/POU",
+          "hebrew_english": [
+            {
+              "english": "from man",
+              "hebrew_sources": [
+                "לְ⁠מֵ⁠אִ֖ישׁ"
+              ],
+              "strong": [
+                "l:m:H0376"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἀπὸ",
+              "english": "from; away",
+              "lexeme_id": 39017,
+              "occurrence_id": 39017,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἀνθρώπου",
+              "english": "person; human",
+              "lexeme_id": 39018,
+              "occurrence_id": 39018,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ועד",
+          "greek": "ἕως",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/(D",
+            "greek": "E(/WS"
+          },
+          "beta_code_hebrew": "W/(D",
+          "beta_code_greek": "E(/WS",
+          "hebrew_english": [
+            {
+              "english": "to",
+              "hebrew_sources": [
+                "וְ⁠עַד"
+              ],
+              "strong": [
+                "c:H5704"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἕως",
+              "english": "till; until",
+              "lexeme_id": 39019,
+              "occurrence_id": 39019,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בהמה",
+          "greek": "κτήνους",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BHMH",
+            "greek": "KTH/NOUS"
+          },
+          "beta_code_hebrew": "BHMH",
+          "beta_code_greek": "KTH/NOUS",
+          "hebrew_english": [
+            {
+              "english": "beast",
+              "hebrew_sources": [
+                "בְּהֵמָ֑ה"
+              ],
+              "strong": [
+                "H0929"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κτήνους",
+              "english": "livestock; animal",
+              "lexeme_id": 39020,
+              "occurrence_id": 39020,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "למען",
+          "greek": "ὅπως",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/M(N",
+            "greek": "O(/PWS"
+          },
+          "beta_code_hebrew": "L/M(N",
+          "beta_code_greek": "O(/PWS",
+          "hebrew_english": [
+            {
+              "english": "so that",
+              "hebrew_sources": [
+                "לְמַ֨עַן֙"
+              ],
+              "strong": [
+                "H4616"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὅπως",
+              "english": "that way; how",
+              "lexeme_id": 39021,
+              "occurrence_id": 39021,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "תדעון",
+          "greek": "εἰδῇς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "TD(WN",
+            "greek": "EI)DH=|S"
+          },
+          "beta_code_hebrew": "TD(WN",
+          "beta_code_greek": "EI)DH=|S",
+          "hebrew_english": [
+            {
+              "english": "you will know",
+              "hebrew_sources": [
+                "תֵּֽדְע֔וּ⁠ן"
+              ],
+              "strong": [
+                "H3045"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἰδῇς",
+              "english": "aware",
+              "lexeme_id": 39022,
+              "occurrence_id": 39022,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אשר",
+          "greek": "ὅσα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")$R",
+            "greek": "O(/SA"
+          },
+          "beta_code_hebrew": ")$R",
+          "beta_code_greek": "O(/SA",
+          "hebrew_english": [
+            {
+              "english": "that",
+              "hebrew_sources": [
+                "אֲשֶׁר֙"
+              ],
+              "strong": [
+                "H0834a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὅσα",
+              "english": "as much as; as many as",
+              "lexeme_id": 39023,
+              "occurrence_id": 39023,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יפלה",
+          "greek": "παραδοξάσει",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YPLH",
+            "greek": "PARADOCA/SEI"
+          },
+          "beta_code_hebrew": "YPLH",
+          "beta_code_greek": "PARADOCA/SEI",
+          "hebrew_english": [
+            {
+              "english": "distinguishes",
+              "hebrew_sources": [
+                "יַפְלֶ֣ה"
+              ],
+              "strong": [
+                "H6395"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "παραδοξάσει",
+              "english": "treat with distinction; distinguish",
+              "lexeme_id": 39024,
+              "occurrence_id": 39024,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "κύριος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YHWH",
+            "greek": "KU/RIOS"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "KU/RIOS",
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָ֔ה"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 39025,
+              "occurrence_id": 39025,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בין",
+          "greek": "ἀνὰ μέσον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "BYN",
+            "greek": "A)NA\\ ME/SON"
+          },
+          "beta_code_hebrew": "BYN",
+          "beta_code_greek": "A)NA\\ ME/SON",
+          "hebrew_english": [
+            {
+              "english": "between",
+              "hebrew_sources": [
+                "בֵּ֥ין"
+              ],
+              "strong": [
+                "H0996"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἀνὰ",
+              "english": "up; each",
+              "lexeme_id": 39026,
+              "occurrence_id": 39026,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μέσον",
+              "english": "in the midst; in the middle",
+              "lexeme_id": 39027,
+              "occurrence_id": 39027,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "τῶν αἰγυπτίων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "TW=N AI)GUPTI/WN"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "TW=N AI)GUPTI/WN",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרַ֖יִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τῶν",
+              "english": "the",
+              "lexeme_id": 39028,
+              "occurrence_id": 39028,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Αἰγυπτίων",
+              "english": "Egyptian",
+              "lexeme_id": 39029,
+              "occurrence_id": 39029,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ובין",
+          "greek": "καὶ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/BYN",
+            "greek": "KAI\\ {..dA)NA\\ ME/SON}"
+          },
+          "beta_code_hebrew": "W/BYN",
+          "beta_code_greek": "KAI\\",
+          "annotations": [
+            "..dἀνὰ μέσον"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "and between",
+              "hebrew_sources": [
+                "וּ⁠בֵ֥ין"
+              ],
+              "strong": [
+                "c:H0996"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39030,
+              "occurrence_id": 39030,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ישראל",
+          "greek": "τοῦ ισραηλ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "Y&R)L",
+            "greek": "TOU= ISRAHL"
+          },
+          "beta_code_hebrew": "Y&R)L",
+          "beta_code_greek": "TOU= ISRAHL",
+          "hebrew_english": [
+            {
+              "english": "Israel",
+              "hebrew_sources": [
+                "יִשְׂרָאֵֽל"
+              ],
+              "strong": [
+                "H3478"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοῦ",
+              "english": "the",
+              "lexeme_id": 39031,
+              "occurrence_id": 39031,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Ισραηλ",
+              "english": "Israel",
+              "lexeme_id": 39032,
+              "occurrence_id": 39032,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 8,
+      "chunks": [
+        {
+          "hebrew": "וירדו",
+          "greek": "καὶ καταβήσονται",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/YRDW",
+            "greek": "KAI\\ KATABH/SONTAI"
+          },
+          "beta_code_hebrew": "W/YRDW",
+          "beta_code_greek": "KAI\\ KATABH/SONTAI",
+          "hebrew_english": [
+            {
+              "english": "And will come down",
+              "hebrew_sources": [
+                "וְ⁠יָרְד֣וּ"
+              ],
+              "strong": [
+                "c:H3381"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39033,
+              "occurrence_id": 39033,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "καταβήσονται",
+              "english": "step down; descend",
+              "lexeme_id": 39034,
+              "occurrence_id": 39034,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "כל",
+          "greek": "πάντες",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "KL",
+            "greek": "PA/NTES"
+          },
+          "beta_code_hebrew": "KL",
+          "beta_code_greek": "PA/NTES",
+          "hebrew_english": [
+            {
+              "english": "all",
+              "hebrew_sources": [
+                "כָל"
+              ],
+              "strong": [
+                "H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πάντες",
+              "english": "all; every",
+              "lexeme_id": 39035,
+              "occurrence_id": 39035,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "עבדיך",
+          "greek": "οἱ παῖδές σου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(BD/YK",
+            "greek": "OI( PAI=DE/S SOU"
+          },
+          "beta_code_hebrew": "(BD/YK",
+          "beta_code_greek": "OI( PAI=DE/S SOU",
+          "hebrew_english": [
+            {
+              "english": "your servants",
+              "hebrew_sources": [
+                "עֲבָדֶי⁠ךָ֩"
+              ],
+              "strong": [
+                "H5650"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οἱ",
+              "english": "the",
+              "lexeme_id": 39036,
+              "occurrence_id": 39036,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "παῖδές",
+              "english": "child; boy",
+              "lexeme_id": 39037,
+              "occurrence_id": 39037,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "σου",
+              "english": "of you; your",
+              "lexeme_id": 39038,
+              "occurrence_id": 39038,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אלה",
+          "greek": "οὗτοι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")LH",
+            "greek": "OU(=TOI"
+          },
+          "beta_code_hebrew": ")LH",
+          "beta_code_greek": "OU(=TOI",
+          "hebrew_english": [
+            {
+              "english": "these",
+              "hebrew_sources": [
+                "אֵ֨לֶּה"
+              ],
+              "strong": [
+                "H0428"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὗτοι",
+              "english": "this; he",
+              "lexeme_id": 39039,
+              "occurrence_id": 39039,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אלי",
+          "greek": "πρός με",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")L/Y",
+            "greek": "PRO/S ME"
+          },
+          "beta_code_hebrew": ")L/Y",
+          "beta_code_greek": "PRO/S ME",
+          "hebrew_english": [
+            {
+              "english": "to me",
+              "hebrew_sources": [
+                "אֵלַ֜⁠י"
+              ],
+              "strong": [
+                "H0413"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρός",
+              "english": "to; toward",
+              "lexeme_id": 39040,
+              "occurrence_id": 39040,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "με",
+              "english": "me",
+              "lexeme_id": 39041,
+              "occurrence_id": 39041,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "והשתחוו",
+          "greek": "καὶ προκυνήσουσίν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/H$TXWW",
+            "greek": "KAI\\ PROKUNH/SOUSI/N"
+          },
+          "beta_code_hebrew": "W/H$TXWW",
+          "beta_code_greek": "KAI\\ PROKUNH/SOUSI/N",
+          "hebrew_english": [
+            {
+              "english": "and they will bow",
+              "hebrew_sources": [
+                "וְ⁠הִשְׁתַּֽחֲוּוּ"
+              ],
+              "strong": [
+                "c:H7812"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39042,
+              "occurrence_id": 39042,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "προκυνήσουσίν",
+              "english": "worship; bow down",
+              "lexeme_id": 39043,
+              "occurrence_id": 39043,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לי",
+          "greek": "με",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/Y",
+            "greek": "ME"
+          },
+          "beta_code_hebrew": "L/Y",
+          "beta_code_greek": "ME",
+          "hebrew_english": [
+            {
+              "english": "to me",
+              "hebrew_sources": [
+                "לִ֣⁠י"
+              ],
+              "strong": [
+                "l"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "με",
+              "english": "me",
+              "lexeme_id": 39044,
+              "occurrence_id": 39044,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לאמר",
+          "greek": "λέγοντες",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/)MR",
+            "greek": "LE/GONTES"
+          },
+          "beta_code_hebrew": "L/)MR",
+          "beta_code_greek": "LE/GONTES",
+          "hebrew_english": [
+            {
+              "english": "saying",
+              "hebrew_sources": [
+                "לֵ⁠אמֹ֗ר"
+              ],
+              "strong": [
+                "l:H0559"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "λέγοντες",
+              "english": "tell; declare",
+              "lexeme_id": 39045,
+              "occurrence_id": 39045,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "צא",
+          "greek": "ἔξελθε",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "C)",
+            "greek": "E)/CELQE"
+          },
+          "beta_code_hebrew": "C)",
+          "beta_code_greek": "E)/CELQE",
+          "hebrew_english": [
+            {
+              "english": "Go",
+              "hebrew_sources": [
+                "צֵ֤א"
+              ],
+              "strong": [
+                "H3318"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἔξελθε",
+              "english": "come out; go out",
+              "lexeme_id": 39046,
+              "occurrence_id": 39046,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אתה",
+          "greek": "σὺ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")TH",
+            "greek": "SU\\"
+          },
+          "beta_code_hebrew": ")TH",
+          "beta_code_greek": "SU\\",
+          "hebrew_english": [
+            {
+              "english": "you",
+              "hebrew_sources": [
+                "אַתָּה֙"
+              ],
+              "strong": [
+                "H0859a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "σὺ",
+              "english": "you",
+              "lexeme_id": 39047,
+              "occurrence_id": 39047,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "וכל",
+          "greek": "καὶ πᾶς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/KL",
+            "greek": "KAI\\ PA=S"
+          },
+          "beta_code_hebrew": "W/KL",
+          "beta_code_greek": "KAI\\ PA=S",
+          "hebrew_english": [
+            {
+              "english": "and all the",
+              "hebrew_sources": [
+                "וְ⁠כָל"
+              ],
+              "strong": [
+                "c:H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39048,
+              "occurrence_id": 39048,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "πᾶς",
+              "english": "all; every",
+              "lexeme_id": 39049,
+              "occurrence_id": 39049,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "העם",
+          "greek": "ὁ λαός σου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/(M",
+            "greek": "O( LAO/S SOU"
+          },
+          "beta_code_hebrew": "H/(M",
+          "beta_code_greek": "O( LAO/S SOU",
+          "hebrew_english": [
+            {
+              "english": "people",
+              "hebrew_sources": [
+                "הָ⁠עָ֣ם"
+              ],
+              "strong": [
+                "d:H5971a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὁ",
+              "english": "the",
+              "lexeme_id": 39050,
+              "occurrence_id": 39050,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "λαός",
+              "english": "populace; population",
+              "lexeme_id": 39051,
+              "occurrence_id": 39051,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "σου",
+              "english": "of you; your",
+              "lexeme_id": 39052,
+              "occurrence_id": 39052,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אשר",
+          "greek": "οὗ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")$R",
+            "greek": "OU(="
+          },
+          "beta_code_hebrew": ")$R",
+          "beta_code_greek": "OU(=",
+          "hebrew_english": [
+            {
+              "english": "who are",
+              "hebrew_sources": [
+                "אֲשֶׁר"
+              ],
+              "strong": [
+                "H0834a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὗ",
+              "english": "who; what",
+              "lexeme_id": 39053,
+              "occurrence_id": 39053,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ברגליך",
+          "greek": "σὺ ἀφηγῇ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/RGL/YK",
+            "greek": "SU\\ A)FHGH=|"
+          },
+          "beta_code_hebrew": "B/RGL/YK",
+          "beta_code_greek": "SU\\ A)FHGH=|",
+          "hebrew_english": [
+            {
+              "english": "at your feet",
+              "hebrew_sources": [
+                "בְּ⁠רַגְלֶ֔י⁠ךָ"
+              ],
+              "strong": [
+                "b:H7272"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "σὺ",
+              "english": "you",
+              "lexeme_id": 39054,
+              "occurrence_id": 39054,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἀφηγῇ",
+              "english": "lead from",
+              "lexeme_id": 39055,
+              "occurrence_id": 39055,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ואחרי כן",
+          "greek": "καὶ μετὰ ταῦτα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/)XRY KN",
+            "greek": "KAI\\ META\\ TAU=TA"
+          },
+          "beta_code_hebrew": "W/)XRY KN",
+          "beta_code_greek": "KAI\\ META\\ TAU=TA",
+          "hebrew_english": [
+            {
+              "english": "And after",
+              "hebrew_sources": [
+                "וְ⁠אַחֲרֵי"
+              ],
+              "strong": [
+                "c:H0310a"
+              ],
+              "source": "ult-v89"
+            },
+            {
+              "english": "that",
+              "hebrew_sources": [
+                "כֵ֖ן"
+              ],
+              "strong": [
+                "H3651c"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39056,
+              "occurrence_id": 39056,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "μετὰ",
+              "english": "with; amid",
+              "lexeme_id": 39057,
+              "occurrence_id": 39057,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ταῦτα",
+              "english": "this; he",
+              "lexeme_id": 39058,
+              "occurrence_id": 39058,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אצא",
+          "greek": "ἐξελεύσομαι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")C)",
+            "greek": "E)CELEU/SOMAI"
+          },
+          "beta_code_hebrew": ")C)",
+          "beta_code_greek": "E)CELEU/SOMAI",
+          "hebrew_english": [
+            {
+              "english": "I will go out",
+              "hebrew_sources": [
+                "אֵצֵ֑א"
+              ],
+              "strong": [
+                "H3318"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐξελεύσομαι",
+              "english": "come out; go out",
+              "lexeme_id": 39059,
+              "occurrence_id": 39059,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ויצא",
+          "greek": "ἐξῆλθεν δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/YC)",
+            "greek": "E)CH=LQEN ^ DE\\"
+          },
+          "beta_code_hebrew": "W/YC)",
+          "beta_code_greek": "E)CH=LQEN DE\\",
+          "markers": [
+            "^"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "And he went out",
+              "hebrew_sources": [
+                "וַ⁠יֵּצֵ֥א"
+              ],
+              "strong": [
+                "c:H3318"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐξῆλθεν",
+              "english": "come out; go out",
+              "lexeme_id": 39060,
+              "occurrence_id": 39060,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 39061,
+              "occurrence_id": 39061,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "μωυσῆς",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =:M$H",
+            "greek": "MWUSH=S"
+          },
+          "beta_code_greek": "MWUSH=S",
+          "markers": [
+            "=:"
+          ],
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆς",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 39062,
+              "occurrence_id": 39062,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מעם",
+          "greek": "ἀπὸ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/(M",
+            "greek": "A)PO\\"
+          },
+          "beta_code_hebrew": "M/(M",
+          "beta_code_greek": "A)PO\\",
+          "hebrew_english": [
+            {
+              "english": "from",
+              "hebrew_sources": [
+                "מֵֽ⁠עִם"
+              ],
+              "strong": [
+                "m:H5973b"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἀπὸ",
+              "english": "from; away",
+              "lexeme_id": 39063,
+              "occurrence_id": 39063,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַּרְעֹ֖ה"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 39064,
+              "occurrence_id": 39064,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בחרי אף",
+          "greek": "μετὰ θυμοῦ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/XRY )P",
+            "greek": "META\\ QUMOU="
+          },
+          "beta_code_hebrew": "B/XRY )P",
+          "beta_code_greek": "META\\ QUMOU=",
+          "hebrew_english": [
+            {
+              "english": "with burning of",
+              "hebrew_sources": [
+                "בָּ⁠חֳרִי"
+              ],
+              "strong": [
+                "b:H2750"
+              ],
+              "source": "ult-v89"
+            },
+            {
+              "english": "the nose",
+              "hebrew_sources": [
+                "אָֽף"
+              ],
+              "strong": [
+                "H0639"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "μετὰ",
+              "english": "with; amid",
+              "lexeme_id": 39065,
+              "occurrence_id": 39065,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "θυμοῦ",
+              "english": "provocation; temper",
+              "lexeme_id": 39066,
+              "occurrence_id": 39066,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 9,
+      "chunks": [
+        {
+          "hebrew": "ויאמר",
+          "greek": "εἶπεν δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/Y)MR",
+            "greek": "EI)=PEN ^ DE\\"
+          },
+          "beta_code_hebrew": "W/Y)MR",
+          "beta_code_greek": "EI)=PEN DE\\",
+          "markers": [
+            "^"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "And said",
+              "hebrew_sources": [
+                "וַ⁠יֹּ֤אמֶר"
+              ],
+              "strong": [
+                "c:H0559"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἶπεν",
+              "english": "say; speak",
+              "lexeme_id": 39067,
+              "occurrence_id": 39067,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 39068,
+              "occurrence_id": 39068,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "κύριος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YHWH",
+            "greek": "KU/RIOS"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "KU/RIOS",
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָה֙"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 39069,
+              "occurrence_id": 39069,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אל",
+          "greek": "πρὸς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")L",
+            "greek": "PRO\\S"
+          },
+          "beta_code_hebrew": ")L",
+          "beta_code_greek": "PRO\\S",
+          "hebrew_english": [
+            {
+              "english": "to",
+              "hebrew_sources": [
+                "אֶל"
+              ],
+              "strong": [
+                "H0413"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πρὸς",
+              "english": "to; toward",
+              "lexeme_id": 39070,
+              "occurrence_id": 39070,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "משה",
+          "greek": "μωυσῆν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M$H",
+            "greek": "MWUSH=N"
+          },
+          "beta_code_hebrew": "M$H",
+          "beta_code_greek": "MWUSH=N",
+          "hebrew_english": [
+            {
+              "english": "Moses",
+              "hebrew_sources": [
+                "מֹשֶׁ֔ה"
+              ],
+              "strong": [
+                "H4872"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆν",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 39071,
+              "occurrence_id": 39071,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לא",
+          "greek": "οὐκ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L)",
+            "greek": "OU)K"
+          },
+          "beta_code_hebrew": "L)",
+          "beta_code_greek": "OU)K",
+          "hebrew_english": [
+            {
+              "english": "not",
+              "hebrew_sources": [
+                "לֹא"
+              ],
+              "strong": [
+                "H3808"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "οὐκ",
+              "english": "not",
+              "lexeme_id": 39072,
+              "occurrence_id": 39072,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ישמע",
+          "greek": "εἰσακούσεται",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "Y$M( {...)L/}",
+            "greek": "EI)SAKOU/SETAI"
+          },
+          "beta_code_hebrew": "Y$M(",
+          "beta_code_greek": "EI)SAKOU/SETAI",
+          "annotations": [
+            "...אל"
+          ],
+          "note_links": [
+            {
+              "label": "{...אל}",
+              "target": {
+                "chapter": 11,
+                "verse": 9,
+                "chunk": 2,
+                "side": "hebrew"
+              }
+            }
+          ],
+          "hebrew_english": [
+            {
+              "english": "will listen",
+              "hebrew_sources": [
+                "יִשְׁמַ֥ע"
+              ],
+              "strong": [
+                "H8085"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "εἰσακούσεται",
+              "english": "heed; listen to",
+              "lexeme_id": 39073,
+              "occurrence_id": 39073,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "אליכם",
+          "greek": "ὑμῶν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")L/YKM",
+            "greek": "{p} U(MW=N"
+          },
+          "beta_code_hebrew": ")L/YKM",
+          "beta_code_greek": "U(MW=N",
+          "markers": [
+            "{p}"
+          ],
+          "annotations": [
+            "p"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "to you",
+              "hebrew_sources": [
+                "אֲלֵי⁠כֶ֖ם"
+              ],
+              "strong": [
+                "H0413"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ὑμῶν",
+              "english": "your",
+              "lexeme_id": 39074,
+              "occurrence_id": 39074,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַּרְעֹ֑ה"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 39075,
+              "occurrence_id": 39075,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "למען",
+          "greek": "ἵνα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/M(N",
+            "greek": "I(/NA"
+          },
+          "beta_code_hebrew": "L/M(N",
+          "beta_code_greek": "I(/NA",
+          "hebrew_english": [
+            {
+              "english": "in order to",
+              "hebrew_sources": [
+                "לְמַ֛עַן"
+              ],
+              "strong": [
+                "H4616"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἵνα",
+              "english": "so; that",
+              "lexeme_id": 39076,
+              "occurrence_id": 39076,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "רבות",
+          "greek": "πληθύνων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "RBWT {!}p+",
+            "greek": "PLHQU/NWN"
+          },
+          "beta_code_hebrew": "RBWT",
+          "beta_code_greek": "PLHQU/NWN",
+          "annotations": [
+            "!"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "multiply",
+              "hebrew_sources": [
+                "רְב֥וֹת"
+              ],
+              "strong": [
+                "H7235a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πληθύνων",
+              "english": "multiply",
+              "lexeme_id": 39077,
+              "occurrence_id": 39077,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "πληθύνω",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =)RBH {!}p+",
+            "greek": "PLHQU/NW"
+          },
+          "beta_code_greek": "PLHQU/NW",
+          "annotations": [
+            "!"
+          ],
+          "retroversion_hebrew": "ארבה",
+          "retroversion_type": "direct",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "πληθύνω",
+              "english": "multiply",
+              "lexeme_id": 39078,
+              "occurrence_id": 39078,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "μου τὰ σημεῖα",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =;)TT/Y <7.3>",
+            "greek": "MOU ^ TA\\ SHMEI=A"
+          },
+          "beta_code_greek": "MOU TA\\ SHMEI=A",
+          "markers": [
+            "=;",
+            "^"
+          ],
+          "references": [
+            "7.3"
+          ],
+          "retroversion_hebrew": "אתתי",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "μου",
+              "english": "of me; mine",
+              "lexeme_id": 39079,
+              "occurrence_id": 39079,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τὰ",
+              "english": "the",
+              "lexeme_id": 39080,
+              "occurrence_id": 39080,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "σημεῖα",
+              "english": "sign",
+              "lexeme_id": 39081,
+              "occurrence_id": 39081,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מופתי",
+          "greek": "καὶ τὰ τέρατα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MWPT/Y",
+            "greek": "KAI\\ TA\\ TE/RATA {..dMOU}"
+          },
+          "beta_code_hebrew": "MWPT/Y",
+          "beta_code_greek": "KAI\\ TA\\ TE/RATA",
+          "annotations": [
+            "..dμου"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "my miracles",
+              "hebrew_sources": [
+                "מוֹפְתַ֖⁠י"
+              ],
+              "strong": [
+                "H4159"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39082,
+              "occurrence_id": 39082,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τὰ",
+              "english": "the",
+              "lexeme_id": 39083,
+              "occurrence_id": 39083,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τέρατα",
+              "english": "omen",
+              "lexeme_id": 39084,
+              "occurrence_id": 39084,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "בארץ",
+          "greek": "ἐν γῇ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "B/)RC",
+            "greek": "E)N GH=|"
+          },
+          "beta_code_hebrew": "B/)RC",
+          "beta_code_greek": "E)N GH=|",
+          "hebrew_english": [
+            {
+              "english": "in the land of",
+              "hebrew_sources": [
+                "בְּ⁠אֶ֥רֶץ"
+              ],
+              "strong": [
+                "b:H0776"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐν",
+              "english": "in",
+              "lexeme_id": 39085,
+              "occurrence_id": 39085,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γῇ",
+              "english": "earth; land",
+              "lexeme_id": 39086,
+              "occurrence_id": 39086,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מצרים",
+          "greek": "αἰγύπτῳ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "MCRYM",
+            "greek": "AI)GU/PTW|"
+          },
+          "beta_code_hebrew": "MCRYM",
+          "beta_code_greek": "AI)GU/PTW|",
+          "hebrew_english": [
+            {
+              "english": "Egypt",
+              "hebrew_sources": [
+                "מִצְרָֽיִם"
+              ],
+              "strong": [
+                "H4714"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Αἰγύπτῳ",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 39087,
+              "occurrence_id": 39087,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book": "Exod",
+      "chapter": 11,
+      "verse": 10,
+      "chunks": [
+        {
+          "hebrew": "ומשה",
+          "greek": "μωυσῆς δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/M$H",
+            "greek": "MWUSH=S ^ DE\\"
+          },
+          "beta_code_hebrew": "W/M$H",
+          "beta_code_greek": "MWUSH=S DE\\",
+          "markers": [
+            "^"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "And Moses",
+              "hebrew_sources": [
+                "וּ⁠מֹשֶׁ֣ה"
+              ],
+              "strong": [
+                "c:H4872"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Μωυσῆς",
+              "english": "Mōseus; Mosefs",
+              "lexeme_id": 39088,
+              "occurrence_id": 39088,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 39089,
+              "occurrence_id": 39089,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ואהרן",
+          "greek": "καὶ ααρων",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/)HRN",
+            "greek": "KAI\\ AARWN"
+          },
+          "beta_code_hebrew": "W/)HRN",
+          "beta_code_greek": "KAI\\ AARWN",
+          "hebrew_english": [
+            {
+              "english": "and Aaron",
+              "hebrew_sources": [
+                "וְ⁠אַהֲרֹ֗ן"
+              ],
+              "strong": [
+                "c:H0175"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39090,
+              "occurrence_id": 39090,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Ααρων",
+              "english": "Aarōn; Aaron",
+              "lexeme_id": 39091,
+              "occurrence_id": 39091,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "עשו",
+          "greek": "ἐποίησαν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "(&W",
+            "greek": "E)POI/HSAN"
+          },
+          "beta_code_hebrew": "(&W",
+          "beta_code_greek": "E)POI/HSAN",
+          "hebrew_english": [
+            {
+              "english": "did",
+              "hebrew_sources": [
+                "עָשׂ֛וּ"
+              ],
+              "strong": [
+                "H6213a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐποίησαν",
+              "english": "do; make",
+              "lexeme_id": 39092,
+              "occurrence_id": 39092,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "את כל",
+          "greek": "πάντα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")T KL",
+            "greek": "PA/NTA"
+          },
+          "beta_code_hebrew": ")T KL",
+          "beta_code_greek": "PA/NTA",
+          "hebrew_english": [
+            {
+              "english": "all",
+              "hebrew_sources": [
+                "אֶת",
+                "כָּל"
+              ],
+              "strong": [
+                "H0853",
+                "H3605"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "πάντα",
+              "english": "all; every",
+              "lexeme_id": 39093,
+              "occurrence_id": 39093,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "τὰ σημεῖα",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =;H/)TT <7.3>",
+            "greek": "TA\\ SHMEI=A"
+          },
+          "beta_code_greek": "TA\\ SHMEI=A",
+          "markers": [
+            "=;"
+          ],
+          "references": [
+            "7.3"
+          ],
+          "retroversion_hebrew": "האתת",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "τὰ",
+              "english": "the",
+              "lexeme_id": 39094,
+              "occurrence_id": 39094,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "σημεῖα",
+              "english": "sign",
+              "lexeme_id": 39095,
+              "occurrence_id": 39095,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "המפתים",
+          "greek": "καὶ τὰ τέρατα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/MPTYM",
+            "greek": "KAI\\ TA\\ TE/RATA"
+          },
+          "beta_code_hebrew": "H/MPTYM",
+          "beta_code_greek": "KAI\\ TA\\ TE/RATA",
+          "hebrew_english": [
+            {
+              "english": "miracles",
+              "hebrew_sources": [
+                "הַ⁠מֹּפְתִ֥ים"
+              ],
+              "strong": [
+                "d:H4159"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39096,
+              "occurrence_id": 39096,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τὰ",
+              "english": "the",
+              "lexeme_id": 39097,
+              "occurrence_id": 39097,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "τέρατα",
+              "english": "omen",
+              "lexeme_id": 39098,
+              "occurrence_id": 39098,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "האלה",
+          "greek": "ταῦτα",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "H/)LH",
+            "greek": "TAU=TA"
+          },
+          "beta_code_hebrew": "H/)LH",
+          "beta_code_greek": "TAU=TA",
+          "hebrew_english": [
+            {
+              "english": "these",
+              "hebrew_sources": [
+                "הָ⁠אֵ֖לֶּה"
+              ],
+              "strong": [
+                "d:H0428"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ταῦτα",
+              "english": "this; he",
+              "lexeme_id": 39099,
+              "occurrence_id": 39099,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "ἐν γῇ",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =;B/)RC <11.9,12.1>",
+            "greek": "E)N GH=|"
+          },
+          "beta_code_greek": "E)N GH=|",
+          "markers": [
+            "=;"
+          ],
+          "references": [
+            "11.9,12.1"
+          ],
+          "retroversion_hebrew": "בארץ",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "ἐν",
+              "english": "in",
+              "lexeme_id": 39100,
+              "occurrence_id": 39100,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γῇ",
+              "english": "earth; land",
+              "lexeme_id": 39101,
+              "occurrence_id": 39101,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": null,
+          "greek": "αἰγύπτῳ",
+          "alignment": "greek_only",
+          "raw": {
+            "hebrew": "--+ =:MCRYM <11.9,12.1>",
+            "greek": "AI)GU/PTW|"
+          },
+          "beta_code_greek": "AI)GU/PTW|",
+          "markers": [
+            "=:"
+          ],
+          "references": [
+            "11.9,12.1"
+          ],
+          "note_links": [],
+          "greek_english": [
+            {
+              "greek": "Αἰγύπτῳ",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 39102,
+              "occurrence_id": 39102,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "לפני",
+          "greek": "ἐναντίον",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "L/PNY",
+            "greek": "E)NANTI/ON"
+          },
+          "beta_code_hebrew": "L/PNY",
+          "beta_code_greek": "E)NANTI/ON",
+          "hebrew_english": [
+            {
+              "english": "before the face of",
+              "hebrew_sources": [
+                "לִ⁠פְנֵ֣י"
+              ],
+              "strong": [
+                "l:H6440"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐναντίον",
+              "english": "next to; before",
+              "lexeme_id": 39103,
+              "occurrence_id": 39103,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַרְעֹ֑ה"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 39104,
+              "occurrence_id": 39104,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ויחזק",
+          "greek": "ἐσκλήρυνεν δὲ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/YXZQ",
+            "greek": "E)SKLH/RUNEN ^ DE\\"
+          },
+          "beta_code_hebrew": "W/YXZQ",
+          "beta_code_greek": "E)SKLH/RUNEN DE\\",
+          "markers": [
+            "^"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "But strengthened",
+              "hebrew_sources": [
+                "וַ⁠יְחַזֵּ֤ק"
+              ],
+              "strong": [
+                "c:H2388"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐσκλήρυνεν",
+              "english": "harden",
+              "lexeme_id": 39105,
+              "occurrence_id": 39105,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "δὲ",
+              "english": "though; while",
+              "lexeme_id": 39106,
+              "occurrence_id": 39106,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "יהוה",
+          "greek": "κύριος",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "YHWH",
+            "greek": "KU/RIOS"
+          },
+          "beta_code_hebrew": "YHWH",
+          "beta_code_greek": "KU/RIOS",
+          "hebrew_english": [
+            {
+              "english": "YKVK",
+              "hebrew_sources": [
+                "יְהוָה֙"
+              ],
+              "strong": [
+                "H3068"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "κύριος",
+              "english": "lord; master",
+              "lexeme_id": 39107,
+              "occurrence_id": 39107,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "את לב",
+          "greek": "τὴν καρδίαν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")T LB",
+            "greek": "TH\\N KARDI/AN"
+          },
+          "beta_code_hebrew": ")T LB",
+          "beta_code_greek": "TH\\N KARDI/AN",
+          "hebrew_english": [
+            {
+              "english": "the heart of",
+              "hebrew_sources": [
+                "אֶת",
+                "לֵ֣ב"
+              ],
+              "strong": [
+                "H0853",
+                "H3820a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τὴν",
+              "english": "the",
+              "lexeme_id": 39108,
+              "occurrence_id": 39108,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "καρδίαν",
+              "english": "heart",
+              "lexeme_id": 39109,
+              "occurrence_id": 39109,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "פרעה",
+          "greek": "φαραω",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "PR(H",
+            "greek": "FARAW"
+          },
+          "beta_code_hebrew": "PR(H",
+          "beta_code_greek": "FARAW",
+          "hebrew_english": [
+            {
+              "english": "Pharaoh",
+              "hebrew_sources": [
+                "פַּרְעֹ֔ה"
+              ],
+              "strong": [
+                "H6547"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Φαραω",
+              "english": "Pharaō; Farao",
+              "lexeme_id": 39110,
+              "occurrence_id": 39110,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ולא",
+          "greek": "καὶ οὐκ ἠθέλησεν",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "W/L) =;W/YM)N <10.4>",
+            "greek": "KAI\\ OU)K H)QE/LHSEN"
+          },
+          "beta_code_hebrew": "W/L)",
+          "beta_code_greek": "KAI\\ OU)K H)QE/LHSEN",
+          "markers": [
+            "=;"
+          ],
+          "references": [
+            "10.4"
+          ],
+          "retroversion_hebrew": "וימאן",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "and not",
+              "hebrew_sources": [
+                "וְ⁠לֹֽא"
+              ],
+              "strong": [
+                "c:H3808"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "καὶ",
+              "english": "and; even",
+              "lexeme_id": 39111,
+              "occurrence_id": 39111,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "οὐκ",
+              "english": "not",
+              "lexeme_id": 39112,
+              "occurrence_id": 39112,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "ἠθέλησεν",
+              "english": "determine; will",
+              "lexeme_id": 39113,
+              "occurrence_id": 39113,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "שלח",
+          "greek": "ἐξαποστεῖλαι",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "$LX =;L/SLX =%p+ <10.4>",
+            "greek": "E)CAPOSTEI=LAI"
+          },
+          "beta_code_hebrew": "$LX",
+          "beta_code_greek": "E)CAPOSTEI=LAI",
+          "markers": [
+            "=%p+",
+            "=;"
+          ],
+          "references": [
+            "10.4"
+          ],
+          "retroversion_hebrew": "לסלח",
+          "retroversion_type": "contextual",
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "he did let go",
+              "hebrew_sources": [
+                "שִׁלַּ֥ח"
+              ],
+              "strong": [
+                "H7971"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐξαποστεῖλαι",
+              "english": "send forth",
+              "lexeme_id": 39114,
+              "occurrence_id": 39114,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "את בני",
+          "greek": "τοὺς υἱοὺς",
+          "alignment": "both",
+          "raw": {
+            "hebrew": ")T BNY",
+            "greek": "TOU\\S UI(OU\\S"
+          },
+          "beta_code_hebrew": ")T BNY",
+          "beta_code_greek": "TOU\\S UI(OU\\S",
+          "hebrew_english": [
+            {
+              "english": "the sons of",
+              "hebrew_sources": [
+                "אֶת",
+                "בְּנֵֽי"
+              ],
+              "strong": [
+                "H0853",
+                "H1121a"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "τοὺς",
+              "english": "the",
+              "lexeme_id": 39115,
+              "occurrence_id": 39115,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "υἱοὺς",
+              "english": "son",
+              "lexeme_id": 39116,
+              "occurrence_id": 39116,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "ישראל",
+          "greek": "ισραηλ",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "Y&R)L",
+            "greek": "ISRAHL"
+          },
+          "beta_code_hebrew": "Y&R)L",
+          "beta_code_greek": "ISRAHL",
+          "hebrew_english": [
+            {
+              "english": "Israel",
+              "hebrew_sources": [
+                "יִשְׂרָאֵ֖ל"
+              ],
+              "strong": [
+                "H3478"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "Ισραηλ",
+              "english": "Israel",
+              "lexeme_id": 39117,
+              "occurrence_id": 39117,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        },
+        {
+          "hebrew": "מארצו",
+          "greek": "ἐκ γῆς αἰγύπτου",
+          "alignment": "both",
+          "raw": {
+            "hebrew": "M/)RC/W =:M/)RC MCRYM",
+            "greek": "E)K GH=S AI)GU/PTOU"
+          },
+          "beta_code_hebrew": "M/)RC/W",
+          "beta_code_greek": "E)K GH=S AI)GU/PTOU",
+          "markers": [
+            "=:"
+          ],
+          "note_links": [],
+          "hebrew_english": [
+            {
+              "english": "from his land",
+              "hebrew_sources": [
+                "מֵ⁠אַרְצֽ⁠וֹ"
+              ],
+              "strong": [
+                "m:H0776"
+              ],
+              "source": "ult-v89"
+            }
+          ],
+          "greek_english": [
+            {
+              "greek": "ἐκ",
+              "english": "from; out of",
+              "lexeme_id": 39118,
+              "occurrence_id": 39118,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "γῆς",
+              "english": "earth; land",
+              "lexeme_id": 39119,
+              "occurrence_id": 39119,
+              "source": "lxx-rahlfs-1935"
+            },
+            {
+              "greek": "Αἰγύπτου",
+              "english": "Aigyptos; Eyiptos",
+              "lexeme_id": 39120,
+              "occurrence_id": 39120,
+              "source": "lxx-rahlfs-1935"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hebrew_english_import": {
+    "groups": 190,
+    "matched": 190,
+    "unresolved": 0,
+    "multi_chunk": 0
+  },
+  "greek_english_import": {
+    "words": 262,
+    "matched": 262,
+    "unresolved": 0
+  }
+}
