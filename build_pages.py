@@ -171,7 +171,10 @@ def main() -> int:
         if target.exists():
             shutil.rmtree(target)
 
-    urls = [site_url, f"{site_url}passages.html", f"{site_url}notes.html"]
+    sitemap_urls: dict[str, list[str]] = {
+        "core": [site_url, f"{site_url}passages.html", f"{site_url}notes.html"],
+        **{book: [] for book in BOOK_NAMES},
+    }
     for book, chapter, verses in chapters:
         chapter_index = chapter_position[(book, chapter)]
         previous_chapter = chapter_refs[chapter_index - 1] if chapter_index else None
@@ -182,7 +185,7 @@ def main() -> int:
         previous_url = f"{site_url}{previous_chapter[0]}/{previous_chapter[1]}/" if previous_chapter else None
         next_url = f"{site_url}{next_chapter[0]}/{next_chapter[1]}/" if next_chapter else None
         (chapter_dir / "index.html").write_text(render_page(template, book=book, chapter=chapter, verse=None, verses=verses, canonical=chapter_url, base_depth=2, previous_url=previous_url, next_url=next_url, site_url=site_url), encoding="utf-8")
-        urls.append(chapter_url)
+        sitemap_urls[book].append(chapter_url)
 
         for verse in verses:
             number = int(verse["verse"])
@@ -195,14 +198,24 @@ def main() -> int:
             previous_url = f"{site_url}{previous_verse[0]}/{previous_verse[1]}/{previous_verse[2]}/" if previous_verse else None
             next_url = f"{site_url}{next_verse[0]}/{next_verse[1]}/{next_verse[2]}/" if next_verse else None
             (verse_dir / "index.html").write_text(render_page(template, book=book, chapter=chapter, verse=number, verses=verses, canonical=verse_url, base_depth=3, previous_url=previous_url, next_url=next_url, site_url=site_url), encoding="utf-8")
-            urls.append(verse_url)
+            sitemap_urls[book].append(verse_url)
 
     (output_root / "passages.html").write_text(index_page(chapters, site_url), encoding="utf-8")
-    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{html.escape(url)}</loc></url>\n" for url in urls) + "</urlset>\n"
-    (output_root / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    sitemap_directory = output_root / "sitemaps"
+    if sitemap_directory.exists():
+        shutil.rmtree(sitemap_directory)
+    sitemap_directory.mkdir()
+    for name, urls in sitemap_urls.items():
+        urlset = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{html.escape(url)}</loc></url>\n" for url in urls) + "</urlset>\n"
+        (sitemap_directory / f"{name}.xml").write_text(urlset, encoding="utf-8")
+    sitemap_index = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+        f"  <sitemap><loc>{site_url}sitemaps/{name}.xml</loc></sitemap>\n" for name in sitemap_urls
+    ) + "</sitemapindex>\n"
+    (output_root / "sitemap.xml").write_text(sitemap_index, encoding="utf-8")
     (output_root / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
     (output_root / ".nojekyll").touch()
-    print(f"Generated {len(chapters)} chapter pages and {len(verse_refs)} verse pages ({len(urls)} sitemap URLs).")
+    total_urls = sum(len(urls) for urls in sitemap_urls.values())
+    print(f"Generated {len(chapters)} chapter pages and {len(verse_refs)} verse pages ({total_urls} URLs in {len(sitemap_urls)} child sitemaps).")
     return 0
 
 

@@ -64,10 +64,11 @@ python build_pages.py
 ```
 
 This creates permanent paths such as `/genesis/1/` and `/genesis/1/1/`, along
-with `passages.html`, `sitemap.xml`, `robots.txt`, and `.nojekyll`. The generated
-HTML includes the passage text, unique metadata, canonical links, structured
-breadcrumbs, and crawlable neighboring-passage links. To publish under another
-domain, pass its absolute base URL:
+with `passages.html`, a `sitemap.xml` index with per-book child sitemaps,
+`robots.txt`, and `.nojekyll`. The generated HTML includes the passage text,
+unique metadata, canonical links, structured breadcrumbs, and crawlable
+neighboring-passage links. To publish under another domain, pass its absolute
+base URL:
 
 ```console
 python build_pages.py --site-url https://example.org/
