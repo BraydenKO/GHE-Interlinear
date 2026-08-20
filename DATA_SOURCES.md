@@ -60,3 +60,19 @@ gloss data is noncommercial and share-alike under CC BY-NC-SA 4.0.
 The LXX-Rahlfs-1935 project is itself based on CATSS/CCAT materials and asks
 users to review the CATSS user declaration described in its README before
 downloading or redistributing the data.
+
+## Unicode/XML Leningrad Codex pointed Hebrew
+
+Hebrew vowel points and cantillation marks come from the word-segmented
+Unicode/XML Leningrad Codex, UXLC 2.5 (build 27.6), published 1 April 2026 by
+Tanach.us Inc.
+
+- Dataset: <https://www.tanach.us/>
+- XML archive: <https://www.tanach.us/Books/Tanach.xml.zip>
+- License: <https://www.tanach.us/License.html>
+
+The publisher permits the biblical Hebrew text to be viewed or copied without
+restriction and appreciates citation of Tanach.us. Changes made here: XML word
+records are normalized to consonants for matching, assigned occurrence numbers
+within each verse, and associated with CATSS chunks while the original niqqud
+and ta'amei ha-miqra are retained for display.

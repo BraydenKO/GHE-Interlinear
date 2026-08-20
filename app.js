@@ -36,13 +36,15 @@ const elements = {
   alignedToggle: document.querySelector("#aligned-toggle"), unmatchedToggle: document.querySelector("#unmatched-toggle"),
   pageNotesToggle: document.querySelector("#page-notes-toggle"),
   pageGreekEnglishToggle: document.querySelector("#page-greek-english-toggle"),
-  pageHebrewEnglishToggle: document.querySelector("#page-hebrew-english-toggle")
+  pageHebrewEnglishToggle: document.querySelector("#page-hebrew-english-toggle"),
+  pagePointedHebrewToggle: document.querySelector("#page-pointed-hebrew-toggle")
 };
 
 let chapterData = null;
 const noteVerses = new Set();
 const greekEnglishVerses = new Set();
 const hebrewEnglishVerses = new Set();
+const pointedHebrewVerses = new Set();
 
 function bookById(id) { return BOOKS.find((book) => book.id === id); }
 function option(value, label) { return new Option(label, value); }
@@ -180,6 +182,10 @@ function notesMarkup(chunk) {
 function chunkMarkup(chunk, verse, chunkIndex, relocatedNoteChunks = []) {
   const greek = chunk.greek || "—";
   const hebrew = chunk.hebrew || "—";
+  const pointedHebrew = (chunk.hebrew_pointed_word_indices || [])
+    .map((index) => verse.hebrew_pointed_words?.[index]?.pointed)
+    .filter(Boolean)
+    .join(" ") || hebrew;
   const greekMissing = chunk.greek ? "" : ' data-missing="true" aria-label="No Greek counterpart"';
   const hebrewMissing = chunk.hebrew ? "" : ' data-missing="true" aria-label="No Hebrew counterpart"';
   let greekEnglish = (chunk.greek_english || []).map((unit) => `<div class="greek-english-pair">
@@ -213,7 +219,7 @@ function chunkMarkup(chunk, verse, chunkIndex, relocatedNoteChunks = []) {
   return `<div class="chunk ${chunk.alignment === "both" ? "" : "unmatched"} ${greekEnglish ? "has-greek-english" : ""} ${hebrewEnglish ? "has-hebrew-english" : ""} ${hasSpanningHebrewEnglish ? "hebrew-english-spanning" : ""} ${chunk.hebrew_english_covered_by !== undefined ? "hebrew-english-covered" : ""}" data-chunk-index="${chunkIndex}"${hasSpanningHebrewEnglish ? ` data-hebrew-span-end="${hebrewSpanEnd}"` : ""}>
     <div class="greek" id="v-${verse.verse}-c-${chunkIndex}-greek" lang="grc" data-display-text="${escapeHtml(greek)}"${greekMissing}><span class="language-text">${escapeHtml(greek)}</span></div>
     ${greekEnglish ? `<div class="greek-english-alignment">${greekEnglish}</div>` : ""}
-    <div class="hebrew" id="v-${verse.verse}-c-${chunkIndex}-hebrew" lang="he" dir="rtl" data-display-text="${escapeHtml(hebrew)}"${hebrewMissing}><span class="language-text">${escapeHtml(hebrew)}</span></div>
+    <div class="hebrew" id="v-${verse.verse}-c-${chunkIndex}-hebrew" lang="he" dir="rtl" data-display-text="${escapeHtml(hebrew)}" data-consonantal-text="${escapeHtml(hebrew)}" data-pointed-text="${escapeHtml(pointedHebrew)}"${hebrewMissing}><span class="language-text">${escapeHtml(hebrew)}</span></div>
     ${hebrewEnglish ? `<div class="hebrew-english-alignment">${hebrewEnglish}</div>` : ""}
     ${notes ? `<div class="catss-note catss-note-original">${notes}</div>` : ""}
     ${relocatedNotes ? `<div class="catss-note catss-note-relocated">${relocatedNotes}</div>` : ""}
@@ -268,6 +274,7 @@ function verseMarkup(verse) {
   const notesOn = noteVerses.has(verse.verse);
   const greekEnglishOn = greekEnglishVerses.has(verse.verse);
   const hebrewEnglishOn = hebrewEnglishVerses.has(verse.verse);
+  const pointedHebrewOn = pointedHebrewVerses.has(verse.verse);
   const relocatedNotes = new Map();
   verse.chunks.forEach((chunk) => {
     if (chunk.hebrew_english_covered_by === undefined) return;
@@ -295,6 +302,7 @@ function verseMarkup(verse) {
         <button class="verse-notes-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${notesOn}" aria-label="Show CATSS notes for verse ${verse.verse}">Show notes</button>
         <button class="verse-greek-english-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${greekEnglishOn}" aria-label="Show Greek to English glosses for verse ${verse.verse}">Show Greek to English</button>
         <button class="verse-hebrew-english-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${hebrewEnglishOn}" aria-label="Show Hebrew to English alignment for verse ${verse.verse}">Show Hebrew to English</button>
+        <button class="verse-pointed-hebrew-toggle" type="button" data-verse="${verse.verse}" aria-pressed="${pointedHebrewOn}" aria-label="Show niqqudot and ta'amei ha-miqra for verse ${verse.verse}">Show niqqudot and ta'amei ha-miqra</button>
       </div>
     </div>
     <div class="chunks">${chunksMarkup(verse, relocatedNotes)}</div>
@@ -333,6 +341,7 @@ function renderVerses() {
   updateNoteControls();
   updateGreekEnglishControls();
   updateHebrewEnglishControls();
+  updatePointedHebrewControls();
   updateNavigationControls();
   requestAnimationFrame(layoutHebrewEnglishSpans);
 }
@@ -532,6 +541,33 @@ elements.pageHebrewEnglishToggle.addEventListener("click", () => {
   updateHebrewEnglishControls();
 });
 
+function updatePointedHebrewControls() {
+  const numbers = renderedVerseNumbers(".verse-pointed-hebrew-toggle");
+  elements.verses.querySelectorAll(".verse").forEach((verse) => {
+    const number = Number(verse.id.replace("verse-", ""));
+    const enabled = pointedHebrewVerses.has(number);
+    verse.classList.toggle("pointed-hebrew-visible", enabled);
+    verse.querySelector(".verse-pointed-hebrew-toggle")?.setAttribute("aria-pressed", String(enabled));
+    verse.querySelectorAll(".hebrew").forEach((cell) => {
+      const text = enabled ? cell.dataset.pointedText : cell.dataset.consonantalText;
+      cell.querySelector(".language-text").textContent = text;
+      cell.dataset.displayText = text;
+    });
+  });
+  const enabledCount = numbers.filter((number) => pointedHebrewVerses.has(number)).length;
+  const allEnabled = numbers.length > 0 && enabledCount === numbers.length;
+  elements.pagePointedHebrewToggle.setAttribute("aria-pressed", String(allEnabled));
+  elements.pagePointedHebrewToggle.classList.toggle("mixed", enabledCount > 0 && !allEnabled);
+  requestAnimationFrame(layoutHebrewEnglishSpans);
+}
+
+elements.pagePointedHebrewToggle.addEventListener("click", () => {
+  const numbers = renderedVerseNumbers(".verse-pointed-hebrew-toggle");
+  const allEnabled = numbers.length > 0 && numbers.every((number) => pointedHebrewVerses.has(number));
+  numbers.forEach((number) => allEnabled ? pointedHebrewVerses.delete(number) : pointedHebrewVerses.add(number));
+  updatePointedHebrewControls();
+});
+
 elements.verses.addEventListener("click", (event) => {
   const noteLink = event.target.closest(".note-link");
   if (noteLink) {
@@ -574,6 +610,13 @@ elements.verses.addEventListener("click", (event) => {
     const number = Number(greekEnglishButton.dataset.verse);
     greekEnglishVerses.has(number) ? greekEnglishVerses.delete(number) : greekEnglishVerses.add(number);
     updateGreekEnglishControls();
+    return;
+  }
+  const pointedHebrewButton = event.target.closest(".verse-pointed-hebrew-toggle");
+  if (pointedHebrewButton) {
+    const number = Number(pointedHebrewButton.dataset.verse);
+    pointedHebrewVerses.has(number) ? pointedHebrewVerses.delete(number) : pointedHebrewVerses.add(number);
+    updatePointedHebrewControls();
   }
 });
 

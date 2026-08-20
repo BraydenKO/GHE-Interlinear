@@ -28,6 +28,12 @@
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "attribution": "LXX-Rahlfs-1935, Copyright 2017 Eliran Wong; based on CATSS/CCAT materials.",
       "changes": "English lexical glosses were joined to Rahlfs Greek occurrences and embedded in CATSS phrase chunks; HTML separators were converted to plain text."
+    },
+    {
+      "id": "uxlc-2.5",
+      "title": "Unicode/XML Leningrad Codex (UXLC 2.5)",
+      "url": "https://www.tanach.us/",
+      "attribution": "Unicode/XML Leningrad Codex: UXLC 2.5 (27.6), Tanach.us Inc., 1 Apr 2026."
     }
   ],
   "verses": [
@@ -90,6 +96,10 @@
               "occurrence_id": 47874,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0,
+            1
           ]
         },
         {
@@ -122,6 +132,9 @@
               "occurrence_id": 47875,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -154,6 +167,9 @@
               "occurrence_id": 47876,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -186,6 +202,9 @@
               "occurrence_id": 47877,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -248,6 +267,9 @@
               "occurrence_id": 47879,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -280,6 +302,9 @@
               "occurrence_id": 47880,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -319,6 +344,9 @@
               "occurrence_id": 47882,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -358,6 +386,9 @@
               "occurrence_id": 47884,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -397,6 +428,9 @@
               "occurrence_id": 47886,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -429,6 +463,9 @@
               "occurrence_id": 47887,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -468,6 +505,9 @@
               "occurrence_id": 47888,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -500,6 +540,9 @@
               "occurrence_id": 47889,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -532,6 +575,9 @@
               "occurrence_id": 47890,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -564,6 +610,9 @@
               "occurrence_id": 47891,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -596,7 +645,92 @@
               "occurrence_id": 47892,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ואת",
+          "occurrence": 1,
+          "pointed": "וְאֶת"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֥ן"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֖ה"
+        },
+        {
+          "consonantal": "עשר",
+          "occurrence": 1,
+          "pointed": "עֶ֣שֶׂר"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 1,
+          "pointed": "יְרִיעֹ֑ת"
+        },
+        {
+          "consonantal": "שש",
+          "occurrence": 1,
+          "pointed": "שֵׁ֣שׁ"
+        },
+        {
+          "consonantal": "משזר",
+          "occurrence": 1,
+          "pointed": "מָשְׁזָ֗ר"
+        },
+        {
+          "consonantal": "ותכלת",
+          "occurrence": 1,
+          "pointed": "וּתְכֵ֤לֶת"
+        },
+        {
+          "consonantal": "וארגמן",
+          "occurrence": 1,
+          "pointed": "וְאַרְגָּמָן֙"
+        },
+        {
+          "consonantal": "ותלעת",
+          "occurrence": 1,
+          "pointed": "וְתֹלַ֣עַת"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שָׁנִ֔י"
+        },
+        {
+          "consonantal": "כרבים",
+          "occurrence": 1,
+          "pointed": "כְּרֻבִ֛ים"
+        },
+        {
+          "consonantal": "מעשה",
+          "occurrence": 1,
+          "pointed": "מַעֲשֵׂ֥ה"
+        },
+        {
+          "consonantal": "חשב",
+          "occurrence": 1,
+          "pointed": "חֹשֵׁ֖ב"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 2,
+          "pointed": "תַּעֲשֶׂ֥ה"
+        },
+        {
+          "consonantal": "אתם",
+          "occurrence": 1,
+          "pointed": "אֹתָֽם"
         }
       ]
     },
@@ -635,6 +769,9 @@
               "occurrence_id": 47893,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -674,6 +811,9 @@
               "occurrence_id": 47895,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -713,6 +853,9 @@
               "occurrence_id": 47897,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -761,6 +904,10 @@
               "occurrence_id": 47900,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3,
+            4
           ]
         },
         {
@@ -793,6 +940,9 @@
               "occurrence_id": 47901,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -832,6 +982,9 @@
               "occurrence_id": 47903,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -864,6 +1017,9 @@
               "occurrence_id": 47904,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -896,6 +1052,9 @@
               "occurrence_id": 47905,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -935,6 +1094,9 @@
               "occurrence_id": 47907,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -974,6 +1136,9 @@
               "occurrence_id": 47909,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -1025,6 +1190,9 @@
               "occurrence_id": 47911,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -1064,6 +1232,9 @@
               "occurrence_id": 47913,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -1115,6 +1286,9 @@
               "occurrence_id": 47915,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -1154,7 +1328,87 @@
               "occurrence_id": 47917,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ארך",
+          "occurrence": 1,
+          "pointed": "אֹ֣רֶךְ"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָ֣ה"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָֽאַחַ֗ת"
+        },
+        {
+          "consonantal": "שמנה",
+          "occurrence": 1,
+          "pointed": "שְׁמֹנֶ֤ה"
+        },
+        {
+          "consonantal": "ועשרים",
+          "occurrence": 1,
+          "pointed": "וְעֶשְׂרִים֙"
+        },
+        {
+          "consonantal": "באמה",
+          "occurrence": 1,
+          "pointed": "בָּֽאַמָּ֔ה"
+        },
+        {
+          "consonantal": "ורחב",
+          "occurrence": 1,
+          "pointed": "וְרֹ֙חַב֙"
+        },
+        {
+          "consonantal": "ארבע",
+          "occurrence": 1,
+          "pointed": "אַרְבַּ֣ע"
+        },
+        {
+          "consonantal": "באמה",
+          "occurrence": 2,
+          "pointed": "בָּאַמָּ֔ה"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 2,
+          "pointed": "הַיְרִיעָ֖ה"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 2,
+          "pointed": "הָאֶחָ֑ת"
+        },
+        {
+          "consonantal": "מדה",
+          "occurrence": 1,
+          "pointed": "מִדָּ֥ה"
+        },
+        {
+          "consonantal": "אחת",
+          "occurrence": 1,
+          "pointed": "אַחַ֖ת"
+        },
+        {
+          "consonantal": "לכל",
+          "occurrence": 1,
+          "pointed": "לְכָל"
+        },
+        {
+          "consonantal": "היריעת",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעֹֽת"
         }
       ]
     },
@@ -1204,6 +1458,9 @@
               "occurrence_id": 47919,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -1236,6 +1493,9 @@
               "occurrence_id": 47920,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -1268,6 +1528,9 @@
               "occurrence_id": 47921,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -1314,6 +1577,9 @@
               "occurrence_id": 47924,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -1353,6 +1619,9 @@
               "occurrence_id": 47926,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -1385,6 +1654,9 @@
               "occurrence_id": 47927,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -1424,6 +1696,9 @@
               "occurrence_id": 47929,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -1463,6 +1738,9 @@
               "occurrence_id": 47931,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -1495,6 +1773,9 @@
               "occurrence_id": 47932,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -1563,6 +1844,9 @@
               "occurrence_id": 47934,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -1595,6 +1879,9 @@
               "occurrence_id": 47935,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -1644,7 +1931,78 @@
               "occurrence_id": 47937,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11,
+            12
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "חמש",
+          "occurrence": 1,
+          "pointed": "חֲמֵ֣שׁ"
+        },
+        {
+          "consonantal": "היריעת",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעֹ֗ת"
+        },
+        {
+          "consonantal": "תהיין",
+          "occurrence": 1,
+          "pointed": "תִּֽהְיֶ֙יּןָ֙"
+        },
+        {
+          "consonantal": "חברת",
+          "occurrence": 1,
+          "pointed": "חֹֽבְרֹ֔ת"
+        },
+        {
+          "consonantal": "אשה",
+          "occurrence": 1,
+          "pointed": "אִשָּׁ֖ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "אחתה",
+          "occurrence": 1,
+          "pointed": "אֲחֹתָ֑הּ"
+        },
+        {
+          "consonantal": "וחמש",
+          "occurrence": 1,
+          "pointed": "וְחָמֵ֤שׁ"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 1,
+          "pointed": "יְרִיעֹת֙"
+        },
+        {
+          "consonantal": "חברת",
+          "occurrence": 2,
+          "pointed": "חֹֽבְרֹ֔ת"
+        },
+        {
+          "consonantal": "אשה",
+          "occurrence": 2,
+          "pointed": "אִשָּׁ֖ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 2,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "אחתה",
+          "occurrence": 2,
+          "pointed": "אֲחֹתָֽהּ"
         }
       ]
     },
@@ -1690,6 +2048,9 @@
               "occurrence_id": 47939,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -1741,6 +2102,9 @@
               "occurrence_id": 47941,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -1773,6 +2137,9 @@
               "occurrence_id": 47942,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -1805,6 +2172,9 @@
               "occurrence_id": 47943,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -1844,6 +2214,9 @@
               "occurrence_id": 47945,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -1883,6 +2256,9 @@
               "occurrence_id": 47947,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -1922,6 +2298,9 @@
               "occurrence_id": 47949,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -1975,6 +2354,9 @@
               "occurrence_id": 47951,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -2066,6 +2448,9 @@
               "occurrence_id": 47956,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -2105,6 +2490,9 @@
               "occurrence_id": 47958,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -2137,6 +2525,9 @@
               "occurrence_id": 47959,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -2183,6 +2574,9 @@
               "occurrence_id": 47962,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -2222,6 +2616,9 @@
               "occurrence_id": 47964,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -2261,6 +2658,9 @@
               "occurrence_id": 47966,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -2307,6 +2707,9 @@
               "occurrence_id": 47969,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -2346,7 +2749,92 @@
               "occurrence_id": 47971,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֜יתָ"
+        },
+        {
+          "consonantal": "ללאת",
+          "occurrence": 1,
+          "pointed": "לֻֽלְאֹ֣ת"
+        },
+        {
+          "consonantal": "תכלת",
+          "occurrence": 1,
+          "pointed": "תְּכֵ֗לֶת"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַ֣ל"
+        },
+        {
+          "consonantal": "שפת",
+          "occurrence": 1,
+          "pointed": "שְׂפַ֤ת"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָה֙"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָאֶחָ֔ת"
+        },
+        {
+          "consonantal": "מקצה",
+          "occurrence": 1,
+          "pointed": "מִקָּצָ֖ה"
+        },
+        {
+          "consonantal": "בחברת",
+          "occurrence": 1,
+          "pointed": "בַּחֹבָ֑רֶת"
+        },
+        {
+          "consonantal": "וכן",
+          "occurrence": 1,
+          "pointed": "וְכֵ֤ן"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂה֙"
+        },
+        {
+          "consonantal": "בשפת",
+          "occurrence": 1,
+          "pointed": "בִּשְׂפַ֣ת"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 2,
+          "pointed": "הַיְרִיעָ֔ה"
+        },
+        {
+          "consonantal": "הקיצונה",
+          "occurrence": 1,
+          "pointed": "הַקִּ֣יצוֹנָ֔ה"
+        },
+        {
+          "consonantal": "במחברת",
+          "occurrence": 1,
+          "pointed": "בַּמַּחְבֶּ֖רֶת"
+        },
+        {
+          "consonantal": "השנית",
+          "occurrence": 1,
+          "pointed": "הַשֵּׁנִֽית"
         }
       ]
     },
@@ -2385,6 +2873,9 @@
               "occurrence_id": 47972,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -2417,6 +2908,9 @@
               "occurrence_id": 47973,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -2449,6 +2943,9 @@
               "occurrence_id": 47974,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -2488,6 +2985,9 @@
               "occurrence_id": 47976,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -2527,6 +3027,9 @@
               "occurrence_id": 47978,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -2566,6 +3069,9 @@
               "occurrence_id": 47980,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -2598,6 +3104,9 @@
               "occurrence_id": 47981,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -2630,6 +3139,9 @@
               "occurrence_id": 47982,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -2676,6 +3188,9 @@
               "occurrence_id": 47985,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -2715,6 +3230,9 @@
               "occurrence_id": 47987,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -2737,6 +3255,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -2783,6 +3304,9 @@
               "occurrence_id": 47990,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -2822,6 +3346,9 @@
               "occurrence_id": 47992,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -2868,6 +3395,9 @@
               "occurrence_id": 47994,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -2890,6 +3420,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -2922,6 +3455,9 @@
               "occurrence_id": 47995,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
         },
         {
@@ -2954,6 +3490,9 @@
               "occurrence_id": 47996,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16
           ]
         },
         {
@@ -2986,7 +3525,102 @@
               "occurrence_id": 47997,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            17
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "חמשים",
+          "occurrence": 1,
+          "pointed": "חֲמִשִּׁ֣ים"
+        },
+        {
+          "consonantal": "ללאת",
+          "occurrence": 1,
+          "pointed": "לֻֽלָאֹ֗ת"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂה֮"
+        },
+        {
+          "consonantal": "ביריעה",
+          "occurrence": 1,
+          "pointed": "בַּיְרִיעָ֣ה"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָאֶחָת֒"
+        },
+        {
+          "consonantal": "וחמשים",
+          "occurrence": 1,
+          "pointed": "וַחֲמִשִּׁ֣ים"
+        },
+        {
+          "consonantal": "ללאת",
+          "occurrence": 2,
+          "pointed": "לֻֽלָאֹ֗ת"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 2,
+          "pointed": "תַּעֲשֶׂה֙"
+        },
+        {
+          "consonantal": "בקצה",
+          "occurrence": 1,
+          "pointed": "בִּקְצֵ֣ה"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָ֔ה"
+        },
+        {
+          "consonantal": "אשר",
+          "occurrence": 1,
+          "pointed": "אֲשֶׁ֖ר"
+        },
+        {
+          "consonantal": "במחברת",
+          "occurrence": 1,
+          "pointed": "בַּמַּחְבֶּ֣רֶת"
+        },
+        {
+          "consonantal": "השנית",
+          "occurrence": 1,
+          "pointed": "הַשֵּׁנִ֑ית"
+        },
+        {
+          "consonantal": "מקבילת",
+          "occurrence": 1,
+          "pointed": "מַקְבִּילֹת֙"
+        },
+        {
+          "consonantal": "הללאת",
+          "occurrence": 1,
+          "pointed": "הַלֻּ֣לָאֹ֔ת"
+        },
+        {
+          "consonantal": "אשה",
+          "occurrence": 1,
+          "pointed": "אִשָּׁ֖ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "אחתה",
+          "occurrence": 1,
+          "pointed": "אֲחֹתָֽהּ"
         }
       ]
     },
@@ -3032,6 +3666,9 @@
               "occurrence_id": 47999,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -3071,6 +3708,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -3103,6 +3743,9 @@
               "occurrence_id": 48000,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -3161,6 +3804,9 @@
               "occurrence_id": 48002,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -3200,6 +3846,9 @@
               "occurrence_id": 48004,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -3241,6 +3890,10 @@
               "occurrence_id": 48006,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -3273,6 +3926,9 @@
               "occurrence_id": 48007,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -3322,6 +3978,10 @@
               "occurrence_id": 48009,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8,
+            9
           ]
         },
         {
@@ -3361,6 +4021,9 @@
               "occurrence_id": 48011,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -3400,6 +4063,9 @@
               "occurrence_id": 48013,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -3439,6 +4105,9 @@
               "occurrence_id": 48015,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -3471,7 +4140,82 @@
               "occurrence_id": 48016,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֕יתָ"
+        },
+        {
+          "consonantal": "חמשים",
+          "occurrence": 1,
+          "pointed": "חֲמִשִּׁ֖ים"
+        },
+        {
+          "consonantal": "קרסי",
+          "occurrence": 1,
+          "pointed": "קַרְסֵ֣י"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 1,
+          "pointed": "זָהָ֑ב"
+        },
+        {
+          "consonantal": "וחברת",
+          "occurrence": 1,
+          "pointed": "וְחִבַּרְתָּ֨"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "היריעת",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעֹ֜ת"
+        },
+        {
+          "consonantal": "אשה",
+          "occurrence": 1,
+          "pointed": "אִשָּׁ֤ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "אחתה",
+          "occurrence": 1,
+          "pointed": "אֲחֹתָהּ֙"
+        },
+        {
+          "consonantal": "בקרסים",
+          "occurrence": 1,
+          "pointed": "בַּקְּרָסִ֔ים"
+        },
+        {
+          "consonantal": "והיה",
+          "occurrence": 1,
+          "pointed": "וְהָיָ֥ה"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֖ן"
+        },
+        {
+          "consonantal": "אחד",
+          "occurrence": 1,
+          "pointed": "אֶחָֽד"
         }
       ]
     },
@@ -3517,6 +4261,9 @@
               "occurrence_id": 48018,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -3549,6 +4296,9 @@
               "occurrence_id": 48019,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -3581,6 +4331,9 @@
               "occurrence_id": 48020,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -3613,6 +4366,9 @@
               "occurrence_id": 48021,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -3645,6 +4401,9 @@
               "occurrence_id": 48022,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -3684,6 +4443,9 @@
               "occurrence_id": 48024,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -3718,6 +4480,10 @@
               "occurrence_id": 48025,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6,
+            7
           ]
         },
         {
@@ -3750,6 +4516,9 @@
               "occurrence_id": 48026,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -3782,6 +4551,9 @@
               "occurrence_id": 48027,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -3814,7 +4586,67 @@
               "occurrence_id": 48028,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֙יתָ֙"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 1,
+          "pointed": "יְרִיעֹ֣ת"
+        },
+        {
+          "consonantal": "עזים",
+          "occurrence": 1,
+          "pointed": "עִזִּ֔ים"
+        },
+        {
+          "consonantal": "לאהל",
+          "occurrence": 1,
+          "pointed": "לְאֹ֖הֶל"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֑ן"
+        },
+        {
+          "consonantal": "עשתי",
+          "occurrence": 1,
+          "pointed": "עַשְׁתֵּי"
+        },
+        {
+          "consonantal": "עשרה",
+          "occurrence": 1,
+          "pointed": "עֶשְׂרֵ֥ה"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 2,
+          "pointed": "יְרִיעֹ֖ת"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֥ה"
+        },
+        {
+          "consonantal": "אתם",
+          "occurrence": 1,
+          "pointed": "אֹתָֽם"
         }
       ]
     },
@@ -3860,6 +4692,9 @@
               "occurrence_id": 48030,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -3899,6 +4734,9 @@
               "occurrence_id": 48032,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -3938,6 +4776,9 @@
               "occurrence_id": 48034,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -3989,6 +4830,9 @@
               "occurrence_id": 48036,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -4021,6 +4865,9 @@
               "occurrence_id": 48037,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -4067,6 +4914,9 @@
               "occurrence_id": 48039,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -4106,6 +4956,9 @@
               "occurrence_id": 48040,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -4152,6 +5005,9 @@
               "occurrence_id": 48042,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -4191,6 +5047,9 @@
               "occurrence_id": 48044,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -4230,6 +5089,9 @@
               "occurrence_id": 48046,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -4262,6 +5124,9 @@
               "occurrence_id": 48047,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -4301,6 +5166,9 @@
               "occurrence_id": 48049,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -4361,6 +5229,10 @@
               "occurrence_id": 48052,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12,
+            13
           ]
         },
         {
@@ -4407,7 +5279,87 @@
               "occurrence_id": 48053,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ארך",
+          "occurrence": 1,
+          "pointed": "אֹ֣רֶךְ"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָ֣ה"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָֽאַחַ֗ת"
+        },
+        {
+          "consonantal": "שלשים",
+          "occurrence": 1,
+          "pointed": "שְׁלֹשִׁים֙"
+        },
+        {
+          "consonantal": "באמה",
+          "occurrence": 1,
+          "pointed": "בָּֽאַמָּ֔ה"
+        },
+        {
+          "consonantal": "ורחב",
+          "occurrence": 1,
+          "pointed": "וְרֹ֙חַב֙"
+        },
+        {
+          "consonantal": "ארבע",
+          "occurrence": 1,
+          "pointed": "אַרְבַּ֣ע"
+        },
+        {
+          "consonantal": "באמה",
+          "occurrence": 2,
+          "pointed": "בָּאַמָּ֔ה"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 2,
+          "pointed": "הַיְרִיעָ֖ה"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 2,
+          "pointed": "הָאֶחָ֑ת"
+        },
+        {
+          "consonantal": "מדה",
+          "occurrence": 1,
+          "pointed": "מִדָּ֣ה"
+        },
+        {
+          "consonantal": "אחת",
+          "occurrence": 1,
+          "pointed": "אַחַ֔ת"
+        },
+        {
+          "consonantal": "לעשתי",
+          "occurrence": 1,
+          "pointed": "לְעַשְׁתֵּ֥י"
+        },
+        {
+          "consonantal": "עשרה",
+          "occurrence": 1,
+          "pointed": "עֶשְׂרֵ֖ה"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 1,
+          "pointed": "יְרִיעֹֽת"
         }
       ]
     },
@@ -4453,6 +5405,9 @@
               "occurrence_id": 48055,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -4494,6 +5449,10 @@
               "occurrence_id": 48057,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -4526,6 +5485,9 @@
               "occurrence_id": 48058,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -4572,6 +5534,9 @@
               "occurrence_id": 48061,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -4628,6 +5593,10 @@
               "occurrence_id": 48064,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -4660,6 +5629,9 @@
               "occurrence_id": 48065,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -4706,6 +5678,9 @@
               "occurrence_id": 48068,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -4745,6 +5720,9 @@
               "occurrence_id": 48070,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -4786,6 +5764,10 @@
               "occurrence_id": 48072,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10,
+            11
           ]
         },
         {
@@ -4825,6 +5807,9 @@
               "occurrence_id": 48074,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -4884,6 +5869,11 @@
               "occurrence_id": 48076,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13,
+            14,
+            15
           ]
         },
         {
@@ -4923,7 +5913,97 @@
               "occurrence_id": 48078,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "וחברת",
+          "occurrence": 1,
+          "pointed": "וְחִבַּרְתָּ֞"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "חמש",
+          "occurrence": 1,
+          "pointed": "חֲמֵ֤שׁ"
+        },
+        {
+          "consonantal": "היריעת",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעֹת֙"
+        },
+        {
+          "consonantal": "לבד",
+          "occurrence": 1,
+          "pointed": "לְבָ֔ד"
+        },
+        {
+          "consonantal": "ואת",
+          "occurrence": 1,
+          "pointed": "וְאֶת"
+        },
+        {
+          "consonantal": "שש",
+          "occurrence": 1,
+          "pointed": "שֵׁ֥שׁ"
+        },
+        {
+          "consonantal": "היריעת",
+          "occurrence": 2,
+          "pointed": "הַיְרִיעֹ֖ת"
+        },
+        {
+          "consonantal": "לבד",
+          "occurrence": 2,
+          "pointed": "לְבָ֑ד"
+        },
+        {
+          "consonantal": "וכפלת",
+          "occurrence": 1,
+          "pointed": "וְכָפַלְתָּ֙"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 2,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָ֣ה"
+        },
+        {
+          "consonantal": "הששית",
+          "occurrence": 1,
+          "pointed": "הַשִּׁשִּׁ֔ית"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "מול",
+          "occurrence": 1,
+          "pointed": "מ֖וּל"
+        },
+        {
+          "consonantal": "פני",
+          "occurrence": 1,
+          "pointed": "פְּנֵ֥י"
+        },
+        {
+          "consonantal": "האהל",
+          "occurrence": 1,
+          "pointed": "הָאֹֽהֶל"
         }
       ]
     },
@@ -4969,6 +6049,9 @@
               "occurrence_id": 48080,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -5011,6 +6094,9 @@
               "occurrence_id": 48081,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -5053,6 +6139,9 @@
               "occurrence_id": 48082,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -5085,6 +6174,9 @@
               "occurrence_id": 48083,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -5124,6 +6216,9 @@
               "occurrence_id": 48085,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -5163,6 +6258,9 @@
               "occurrence_id": 48087,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -5202,6 +6300,9 @@
               "occurrence_id": 48089,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -5258,6 +6359,9 @@
               "occurrence_id": 48092,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -5297,6 +6401,9 @@
               "occurrence_id": 48094,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -5336,6 +6443,9 @@
               "occurrence_id": 48096,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -5368,6 +6478,9 @@
               "occurrence_id": 48097,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -5425,6 +6538,9 @@
               "occurrence_id": 48099,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -5464,6 +6580,9 @@
               "occurrence_id": 48101,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -5503,6 +6622,9 @@
               "occurrence_id": 48103,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -5542,6 +6664,9 @@
               "occurrence_id": 48105,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -5581,7 +6706,92 @@
               "occurrence_id": 48107,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֜יתָ"
+        },
+        {
+          "consonantal": "חמשים",
+          "occurrence": 1,
+          "pointed": "חֲמִשִּׁ֣ים"
+        },
+        {
+          "consonantal": "ללאת",
+          "occurrence": 1,
+          "pointed": "לֻֽלָאֹ֗ת"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַ֣ל"
+        },
+        {
+          "consonantal": "שפת",
+          "occurrence": 1,
+          "pointed": "שְׂפַ֤ת"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָה֙"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָֽאֶחָ֔ת"
+        },
+        {
+          "consonantal": "הקיצנה",
+          "occurrence": 1,
+          "pointed": "הַקִּיצֹנָ֖ה"
+        },
+        {
+          "consonantal": "בחברת",
+          "occurrence": 1,
+          "pointed": "בַּחֹבָ֑רֶת"
+        },
+        {
+          "consonantal": "וחמשים",
+          "occurrence": 1,
+          "pointed": "וַחֲמִשִּׁ֣ים"
+        },
+        {
+          "consonantal": "ללאת",
+          "occurrence": 2,
+          "pointed": "לֻֽלָאֹ֗ת"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 2,
+          "pointed": "עַ֚ל"
+        },
+        {
+          "consonantal": "שפת",
+          "occurrence": 2,
+          "pointed": "שְׂפַ֣ת"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 2,
+          "pointed": "הַיְרִיעָ֔ה"
+        },
+        {
+          "consonantal": "החברת",
+          "occurrence": 1,
+          "pointed": "הַחֹבֶ֖רֶת"
+        },
+        {
+          "consonantal": "השנית",
+          "occurrence": 1,
+          "pointed": "הַשֵּׁנִֽית"
         }
       ]
     },
@@ -5627,6 +6837,9 @@
               "occurrence_id": 48109,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -5659,6 +6872,9 @@
               "occurrence_id": 48110,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -5691,6 +6907,9 @@
               "occurrence_id": 48111,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -5723,6 +6942,9 @@
               "occurrence_id": 48112,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -5762,6 +6984,9 @@
               "occurrence_id": 48114,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -5803,6 +7028,10 @@
               "occurrence_id": 48116,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -5849,6 +7078,9 @@
               "occurrence_id": 48119,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -5888,6 +7120,9 @@
               "occurrence_id": 48121,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -5935,6 +7170,10 @@
               "occurrence_id": 48123,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9,
+            10
           ]
         },
         {
@@ -5974,6 +7213,9 @@
               "occurrence_id": 48125,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -6006,7 +7248,77 @@
               "occurrence_id": 48126,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֛יתָ"
+        },
+        {
+          "consonantal": "קרסי",
+          "occurrence": 1,
+          "pointed": "קַרְסֵ֥י"
+        },
+        {
+          "consonantal": "נחשת",
+          "occurrence": 1,
+          "pointed": "נְחֹ֖שֶׁת"
+        },
+        {
+          "consonantal": "חמשים",
+          "occurrence": 1,
+          "pointed": "חֲמִשִּׁ֑ים"
+        },
+        {
+          "consonantal": "והבאת",
+          "occurrence": 1,
+          "pointed": "וְהֵבֵאתָ֤"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הקרסים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָסִים֙"
+        },
+        {
+          "consonantal": "בללאת",
+          "occurrence": 1,
+          "pointed": "בַּלֻּ֣לָאֹ֔ת"
+        },
+        {
+          "consonantal": "וחברת",
+          "occurrence": 1,
+          "pointed": "וְחִבַּרְתָּ֥"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 2,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "האהל",
+          "occurrence": 1,
+          "pointed": "הָאֹ֖הֶל"
+        },
+        {
+          "consonantal": "והיה",
+          "occurrence": 1,
+          "pointed": "וְהָיָ֥ה"
+        },
+        {
+          "consonantal": "אחד",
+          "occurrence": 1,
+          "pointed": "אֶחָֽד"
         }
       ]
     },
@@ -6056,6 +7368,9 @@
               "occurrence_id": 48128,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -6095,6 +7410,9 @@
               "occurrence_id": 48130,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -6141,6 +7459,9 @@
               "occurrence_id": 48133,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -6180,6 +7501,9 @@
               "occurrence_id": 48135,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -6219,6 +7543,9 @@
               "occurrence_id": 48137,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -6258,6 +7585,9 @@
               "occurrence_id": 48139,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -6297,6 +7627,9 @@
               "occurrence_id": 48141,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -6329,6 +7662,9 @@
               "occurrence_id": 48142,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -6512,6 +7848,10 @@
               "occurrence_id": 48150,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8,
+            9
           ]
         },
         {
@@ -6551,7 +7891,67 @@
               "occurrence_id": 48152,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "וסרח",
+          "occurrence": 1,
+          "pointed": "וְסֶ֙רַח֙"
+        },
+        {
+          "consonantal": "העדף",
+          "occurrence": 1,
+          "pointed": "הָעֹדֵ֔ף"
+        },
+        {
+          "consonantal": "ביריעת",
+          "occurrence": 1,
+          "pointed": "בִּירִיעֹ֖ת"
+        },
+        {
+          "consonantal": "האהל",
+          "occurrence": 1,
+          "pointed": "הָאֹ֑הֶל"
+        },
+        {
+          "consonantal": "חצי",
+          "occurrence": 1,
+          "pointed": "חֲצִ֤י"
+        },
+        {
+          "consonantal": "היריעה",
+          "occurrence": 1,
+          "pointed": "הַיְרִיעָה֙"
+        },
+        {
+          "consonantal": "העדפת",
+          "occurrence": 1,
+          "pointed": "הָעֹדֶ֔פֶת"
+        },
+        {
+          "consonantal": "תסרח",
+          "occurrence": 1,
+          "pointed": "תִּסְרַ֕ח"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַ֖ל"
+        },
+        {
+          "consonantal": "אחרי",
+          "occurrence": 1,
+          "pointed": "אֲחֹרֵ֥י"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּֽן"
         }
       ]
     },
@@ -6590,6 +7990,9 @@
               "occurrence_id": 48153,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -6629,6 +8032,9 @@
               "occurrence_id": 48155,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -6668,6 +8074,9 @@
               "occurrence_id": 48157,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -6707,6 +8116,9 @@
               "occurrence_id": 48159,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -6753,6 +8165,9 @@
               "occurrence_id": 48162,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -6831,6 +8246,9 @@
               "occurrence_id": 48167,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -6870,6 +8288,9 @@
               "occurrence_id": 48169,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -6909,6 +8330,9 @@
               "occurrence_id": 48171,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -6941,6 +8365,9 @@
               "occurrence_id": 48172,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -6973,6 +8400,9 @@
               "occurrence_id": 48173,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -7005,6 +8435,9 @@
               "occurrence_id": 48174,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -7044,6 +8477,9 @@
               "occurrence_id": 48176,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -7083,6 +8519,9 @@
               "occurrence_id": 48178,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -7115,6 +8554,9 @@
               "occurrence_id": 48179,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -7154,6 +8596,9 @@
               "occurrence_id": 48181,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -7193,7 +8638,92 @@
               "occurrence_id": 48183,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "והאמה",
+          "occurrence": 1,
+          "pointed": "וְהָאַמָּ֨ה"
+        },
+        {
+          "consonantal": "מזה",
+          "occurrence": 1,
+          "pointed": "מִזֶּ֜ה"
+        },
+        {
+          "consonantal": "והאמה",
+          "occurrence": 2,
+          "pointed": "וְהָאַמָּ֤ה"
+        },
+        {
+          "consonantal": "מזה",
+          "occurrence": 2,
+          "pointed": "מִזֶּה֙"
+        },
+        {
+          "consonantal": "בעדף",
+          "occurrence": 1,
+          "pointed": "בָּעֹדֵ֔ף"
+        },
+        {
+          "consonantal": "בארך",
+          "occurrence": 1,
+          "pointed": "בְּאֹ֖רֶךְ"
+        },
+        {
+          "consonantal": "יריעת",
+          "occurrence": 1,
+          "pointed": "יְרִיעֹ֣ת"
+        },
+        {
+          "consonantal": "האהל",
+          "occurrence": 1,
+          "pointed": "הָאֹ֑הֶל"
+        },
+        {
+          "consonantal": "יהיה",
+          "occurrence": 1,
+          "pointed": "יִהְיֶ֨ה"
+        },
+        {
+          "consonantal": "סרוח",
+          "occurrence": 1,
+          "pointed": "סָר֜וּחַ"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "צדי",
+          "occurrence": 1,
+          "pointed": "צִדֵּ֧י"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֛ן"
+        },
+        {
+          "consonantal": "מזה",
+          "occurrence": 3,
+          "pointed": "מִזֶּ֥ה"
+        },
+        {
+          "consonantal": "ומזה",
+          "occurrence": 1,
+          "pointed": "וּמִזֶּ֖ה"
+        },
+        {
+          "consonantal": "לכסתו",
+          "occurrence": 1,
+          "pointed": "לְכַסֹּתֽוֹ"
         }
       ]
     },
@@ -7239,6 +8769,9 @@
               "occurrence_id": 48185,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -7271,6 +8804,9 @@
               "occurrence_id": 48186,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -7310,6 +8846,9 @@
               "occurrence_id": 48188,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -7342,6 +8881,9 @@
               "occurrence_id": 48189,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -7374,6 +8916,9 @@
               "occurrence_id": 48190,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -7406,6 +8951,9 @@
               "occurrence_id": 48191,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -7445,6 +8993,9 @@
               "occurrence_id": 48193,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -7477,6 +9028,9 @@
               "occurrence_id": 48194,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -7509,6 +9063,9 @@
               "occurrence_id": 48195,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -7541,7 +9098,62 @@
               "occurrence_id": 48196,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֤יתָ"
+        },
+        {
+          "consonantal": "מכסה",
+          "occurrence": 1,
+          "pointed": "מִכְסֶה֙"
+        },
+        {
+          "consonantal": "לאהל",
+          "occurrence": 1,
+          "pointed": "לָאֹ֔הֶל"
+        },
+        {
+          "consonantal": "ערת",
+          "occurrence": 1,
+          "pointed": "עֹרֹ֥ת"
+        },
+        {
+          "consonantal": "אילם",
+          "occurrence": 1,
+          "pointed": "אֵילִ֖ם"
+        },
+        {
+          "consonantal": "מאדמים",
+          "occurrence": 1,
+          "pointed": "מְאָדָּמִ֑ים"
+        },
+        {
+          "consonantal": "ומכסה",
+          "occurrence": 1,
+          "pointed": "וּמִכְסֵ֛ה"
+        },
+        {
+          "consonantal": "ערת",
+          "occurrence": 2,
+          "pointed": "עֹרֹ֥ת"
+        },
+        {
+          "consonantal": "תחשים",
+          "occurrence": 1,
+          "pointed": "תְּחָשִׁ֖ים"
+        },
+        {
+          "consonantal": "מלמעלה",
+          "occurrence": 1,
+          "pointed": "מִלְמָֽעְלָה"
         }
       ]
     },
@@ -7587,6 +9199,9 @@
               "occurrence_id": 48198,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -7621,6 +9236,10 @@
               "occurrence_id": 48199,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -7660,6 +9279,9 @@
               "occurrence_id": 48201,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -7722,6 +9344,9 @@
               "occurrence_id": 48203,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -7754,6 +9379,9 @@
               "occurrence_id": 48204,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -7776,7 +9404,47 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֥יתָ"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הקרשים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָשִׁ֖ים"
+        },
+        {
+          "consonantal": "למשכן",
+          "occurrence": 1,
+          "pointed": "לַמִּשְׁכָּ֑ן"
+        },
+        {
+          "consonantal": "עצי",
+          "occurrence": 1,
+          "pointed": "עֲצֵ֥י"
+        },
+        {
+          "consonantal": "שטים",
+          "occurrence": 1,
+          "pointed": "שִׁטִּ֖ים"
+        },
+        {
+          "consonantal": "עמדים",
+          "occurrence": 1,
+          "pointed": "עֹמְדִֽים"
         }
       ]
     },
@@ -7815,6 +9483,9 @@
               "occurrence_id": 48205,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -7847,6 +9518,9 @@
               "occurrence_id": 48206,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -7876,6 +9550,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -7944,6 +9621,9 @@
               "occurrence_id": 48209,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -8032,6 +9712,9 @@
               "occurrence_id": 48214,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -8071,6 +9754,9 @@
               "occurrence_id": 48216,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -8097,6 +9783,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -8136,6 +9825,9 @@
               "occurrence_id": 48218,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -8175,6 +9867,9 @@
               "occurrence_id": 48220,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -8214,7 +9909,62 @@
               "occurrence_id": 48222,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "עשר",
+          "occurrence": 1,
+          "pointed": "עֶ֥שֶׂר"
+        },
+        {
+          "consonantal": "אמות",
+          "occurrence": 1,
+          "pointed": "אַמּ֖וֹת"
+        },
+        {
+          "consonantal": "ארך",
+          "occurrence": 1,
+          "pointed": "אֹ֣רֶךְ"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 1,
+          "pointed": "הַקָּ֑רֶשׁ"
+        },
+        {
+          "consonantal": "ואמה",
+          "occurrence": 1,
+          "pointed": "וְאַמָּה֙"
+        },
+        {
+          "consonantal": "וחצי",
+          "occurrence": 1,
+          "pointed": "וַחֲצִ֣י"
+        },
+        {
+          "consonantal": "האמה",
+          "occurrence": 1,
+          "pointed": "הָֽאַמָּ֔ה"
+        },
+        {
+          "consonantal": "רחב",
+          "occurrence": 1,
+          "pointed": "רֹ֖חַב"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 2,
+          "pointed": "הַקֶּ֥רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָאֶחָֽד"
         }
       ]
     },
@@ -8253,6 +10003,9 @@
               "occurrence_id": 48223,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -8285,6 +10038,9 @@
               "occurrence_id": 48224,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -8324,6 +10080,9 @@
               "occurrence_id": 48226,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -8363,6 +10122,9 @@
               "occurrence_id": 48228,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -8395,6 +10157,9 @@
               "occurrence_id": 48229,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -8427,6 +10192,9 @@
               "occurrence_id": 48230,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -8476,6 +10244,10 @@
               "occurrence_id": 48232,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6,
+            7
           ]
         },
         {
@@ -8508,6 +10280,9 @@
               "occurrence_id": 48233,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -8540,6 +10315,9 @@
               "occurrence_id": 48234,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -8572,6 +10350,9 @@
               "occurrence_id": 48235,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -8611,6 +10392,9 @@
               "occurrence_id": 48237,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -8650,7 +10434,77 @@
               "occurrence_id": 48239,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "שתי",
+          "occurrence": 1,
+          "pointed": "שְׁתֵּ֣י"
+        },
+        {
+          "consonantal": "ידות",
+          "occurrence": 1,
+          "pointed": "יָד֗וֹת"
+        },
+        {
+          "consonantal": "לקרש",
+          "occurrence": 1,
+          "pointed": "לַקֶּ֙רֶשׁ֙"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָאֶחָ֔ד"
+        },
+        {
+          "consonantal": "משלבת",
+          "occurrence": 1,
+          "pointed": "מְשֻׁלָּבֹ֔ת"
+        },
+        {
+          "consonantal": "אשה",
+          "occurrence": 1,
+          "pointed": "אִשָּׁ֖ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "אחתה",
+          "occurrence": 1,
+          "pointed": "אֲחֹתָ֑הּ"
+        },
+        {
+          "consonantal": "כן",
+          "occurrence": 1,
+          "pointed": "כֵּ֣ן"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֔ה"
+        },
+        {
+          "consonantal": "לכל",
+          "occurrence": 1,
+          "pointed": "לְכֹ֖ל"
+        },
+        {
+          "consonantal": "קרשי",
+          "occurrence": 1,
+          "pointed": "קַרְשֵׁ֥י"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּֽן"
         }
       ]
     },
@@ -8696,6 +10550,9 @@
               "occurrence_id": 48241,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -8730,6 +10587,10 @@
               "occurrence_id": 48242,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -8769,6 +10630,9 @@
               "occurrence_id": 48244,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -8801,6 +10665,9 @@
               "occurrence_id": 48245,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -8837,6 +10704,9 @@
               "occurrence_id": 48246,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -8883,6 +10753,9 @@
               "occurrence_id": 48249,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -8951,7 +10824,58 @@
               "occurrence_id": 48252,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7,
+            8
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֥יתָ"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הקרשים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָשִׁ֖ים"
+        },
+        {
+          "consonantal": "למשכן",
+          "occurrence": 1,
+          "pointed": "לַמִּשְׁכָּ֑ן"
+        },
+        {
+          "consonantal": "עשרים",
+          "occurrence": 1,
+          "pointed": "עֶשְׂרִ֣ים"
+        },
+        {
+          "consonantal": "קרש",
+          "occurrence": 1,
+          "pointed": "קֶ֔רֶשׁ"
+        },
+        {
+          "consonantal": "לפאת",
+          "occurrence": 1,
+          "pointed": "לִפְאַ֖ת"
+        },
+        {
+          "consonantal": "נגבה",
+          "occurrence": 1,
+          "pointed": "נֶ֥גְבָּה"
+        },
+        {
+          "consonantal": "תימנה",
+          "occurrence": 1,
+          "pointed": "תֵימָֽנָה"
         }
       ]
     },
@@ -8997,6 +10921,9 @@
               "occurrence_id": 48254,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -9029,6 +10956,9 @@
               "occurrence_id": 48255,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -9061,6 +10991,9 @@
               "occurrence_id": 48256,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -9093,6 +11026,9 @@
               "occurrence_id": 48257,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -9146,6 +11082,10 @@
               "occurrence_id": 48259,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4,
+            5
           ]
         },
         {
@@ -9182,6 +11122,9 @@
               "occurrence_id": 48260,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -9214,6 +11157,9 @@
               "occurrence_id": 48261,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -9246,6 +11192,9 @@
               "occurrence_id": 48262,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -9299,6 +11248,10 @@
               "occurrence_id": 48264,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9,
+            10
           ]
         },
         {
@@ -9338,6 +11291,9 @@
               "occurrence_id": 48266,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -9377,6 +11333,9 @@
               "occurrence_id": 48268,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -9423,6 +11382,9 @@
               "occurrence_id": 48271,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -9462,6 +11424,9 @@
               "occurrence_id": 48273,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -9494,6 +11459,9 @@
               "occurrence_id": 48274,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
         },
         {
@@ -9547,6 +11515,10 @@
               "occurrence_id": 48276,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16,
+            17
           ]
         },
         {
@@ -9586,6 +11558,9 @@
               "occurrence_id": 48278,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            18
           ]
         },
         {
@@ -9625,6 +11600,9 @@
               "occurrence_id": 48280,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            19
           ]
         },
         {
@@ -9671,7 +11649,117 @@
               "occurrence_id": 48283,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            20
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "וארבעים",
+          "occurrence": 1,
+          "pointed": "וְאַרְבָּעִים֙"
+        },
+        {
+          "consonantal": "אדני",
+          "occurrence": 1,
+          "pointed": "אַדְנֵי"
+        },
+        {
+          "consonantal": "כסף",
+          "occurrence": 1,
+          "pointed": "כֶ֔סֶף"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֕ה"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 1,
+          "pointed": "תַּ֖חַת"
+        },
+        {
+          "consonantal": "עשרים",
+          "occurrence": 1,
+          "pointed": "עֶשְׂרִ֣ים"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 1,
+          "pointed": "הַקָּ֑רֶשׁ"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שְׁנֵ֨י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 1,
+          "pointed": "אֲדָנִ֜ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 2,
+          "pointed": "תַּֽחַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 2,
+          "pointed": "הַקֶּ֤רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָאֶחָד֙"
+        },
+        {
+          "consonantal": "לשתי",
+          "occurrence": 1,
+          "pointed": "לִשְׁתֵּ֣י"
+        },
+        {
+          "consonantal": "ידתיו",
+          "occurrence": 1,
+          "pointed": "יְדֹתָ֔יו"
+        },
+        {
+          "consonantal": "ושני",
+          "occurrence": 1,
+          "pointed": "וּשְׁנֵ֧י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 2,
+          "pointed": "אֲדָנִ֛ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 3,
+          "pointed": "תַּֽחַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 3,
+          "pointed": "הַקֶּ֥רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 2,
+          "pointed": "הָאֶחָ֖ד"
+        },
+        {
+          "consonantal": "לשתי",
+          "occurrence": 2,
+          "pointed": "לִשְׁתֵּ֥י"
+        },
+        {
+          "consonantal": "ידתיו",
+          "occurrence": 2,
+          "pointed": "יְדֹתָֽיו"
         }
       ]
     },
@@ -9724,6 +11812,9 @@
               "occurrence_id": 48286,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -9746,6 +11837,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -9785,6 +11879,9 @@
               "occurrence_id": 48288,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -9824,6 +11921,9 @@
               "occurrence_id": 48290,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -9876,6 +11976,9 @@
               "occurrence_id": 48291,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -9908,6 +12011,9 @@
               "occurrence_id": 48292,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -9944,7 +12050,47 @@
               "occurrence_id": 48293,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ולצלע",
+          "occurrence": 1,
+          "pointed": "וּלְצֶ֧לַע"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֛ן"
+        },
+        {
+          "consonantal": "השנית",
+          "occurrence": 1,
+          "pointed": "הַשֵּׁנִ֖ית"
+        },
+        {
+          "consonantal": "לפאת",
+          "occurrence": 1,
+          "pointed": "לִפְאַ֣ת"
+        },
+        {
+          "consonantal": "צפון",
+          "occurrence": 1,
+          "pointed": "צָפ֑וֹן"
+        },
+        {
+          "consonantal": "עשרים",
+          "occurrence": 1,
+          "pointed": "עֶשְׂרִ֖ים"
+        },
+        {
+          "consonantal": "קרש",
+          "occurrence": 1,
+          "pointed": "קָֽרֶשׁ"
         }
       ]
     },
@@ -9990,6 +12136,9 @@
               "occurrence_id": 48295,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -10029,6 +12178,9 @@
               "occurrence_id": 48297,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -10061,6 +12213,9 @@
               "occurrence_id": 48298,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -10093,6 +12248,9 @@
               "occurrence_id": 48299,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -10125,6 +12283,9 @@
               "occurrence_id": 48300,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -10178,6 +12339,10 @@
               "occurrence_id": 48302,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -10217,6 +12382,9 @@
               "occurrence_id": 48304,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -10333,6 +12501,9 @@
               "occurrence_id": 48311,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -10365,6 +12536,9 @@
               "occurrence_id": 48312,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -10418,6 +12592,10 @@
               "occurrence_id": 48314,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10,
+            11
           ]
         },
         {
@@ -10457,6 +12635,9 @@
               "occurrence_id": 48316,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -10536,6 +12717,73 @@
             }
           ]
         }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "וארבעים",
+          "occurrence": 1,
+          "pointed": "וְאַרְבָּעִ֥ים"
+        },
+        {
+          "consonantal": "אדניהם",
+          "occurrence": 1,
+          "pointed": "אַדְנֵיהֶ֖ם"
+        },
+        {
+          "consonantal": "כסף",
+          "occurrence": 1,
+          "pointed": "כָּ֑סֶף"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שְׁנֵ֣י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 1,
+          "pointed": "אֲדָנִ֗ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 1,
+          "pointed": "תַּ֚חַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 1,
+          "pointed": "הַקֶּ֣רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָֽאֶחָ֔ד"
+        },
+        {
+          "consonantal": "ושני",
+          "occurrence": 1,
+          "pointed": "וּשְׁנֵ֣י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 2,
+          "pointed": "אֲדָנִ֔ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 2,
+          "pointed": "תַּ֖חַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 2,
+          "pointed": "הַקֶּ֥רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 2,
+          "pointed": "הָאֶחָֽד"
+        }
       ]
     },
     {
@@ -10601,6 +12849,9 @@
               "occurrence_id": 48325,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -10663,6 +12914,9 @@
               "occurrence_id": 48327,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -10749,6 +13003,9 @@
               "occurrence_id": 48333,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -10781,6 +13038,9 @@
               "occurrence_id": 48334,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -10813,6 +13073,9 @@
               "occurrence_id": 48335,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -10845,7 +13108,42 @@
               "occurrence_id": 48336,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ולירכתי",
+          "occurrence": 1,
+          "pointed": "וּֽלְיַרְכְּתֵ֥י"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֖ן"
+        },
+        {
+          "consonantal": "ימה",
+          "occurrence": 1,
+          "pointed": "יָ֑מָּה"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֖ה"
+        },
+        {
+          "consonantal": "ששה",
+          "occurrence": 1,
+          "pointed": "שִׁשָּׁ֥ה"
+        },
+        {
+          "consonantal": "קרשים",
+          "occurrence": 1,
+          "pointed": "קְרָשִֽׁים"
         }
       ]
     },
@@ -10891,6 +13189,9 @@
               "occurrence_id": 48338,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -10923,6 +13224,9 @@
               "occurrence_id": 48339,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -10955,6 +13259,9 @@
               "occurrence_id": 48340,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -11001,6 +13308,9 @@
               "occurrence_id": 48343,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -11040,6 +13350,9 @@
               "occurrence_id": 48345,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -11090,7 +13403,42 @@
               "occurrence_id": 48348,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ושני",
+          "occurrence": 1,
+          "pointed": "וּשְׁנֵ֤י"
+        },
+        {
+          "consonantal": "קרשים",
+          "occurrence": 1,
+          "pointed": "קְרָשִׁים֙"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֔ה"
+        },
+        {
+          "consonantal": "למקצעת",
+          "occurrence": 1,
+          "pointed": "לִמְקֻצְעֹ֖ת"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֑ן"
+        },
+        {
+          "consonantal": "בירכתים",
+          "occurrence": 1,
+          "pointed": "בַּיַּרְכָתָֽיִם"
         }
       ]
     },
@@ -11136,6 +13484,9 @@
               "occurrence_id": 48350,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -11175,6 +13526,9 @@
               "occurrence_id": 48352,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -11207,6 +13561,9 @@
               "occurrence_id": 48353,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -11257,6 +13614,9 @@
               "occurrence_id": 48356,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -11289,6 +13649,9 @@
               "occurrence_id": 48357,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -11321,6 +13684,9 @@
               "occurrence_id": 48358,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -11353,6 +13719,9 @@
               "occurrence_id": 48359,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -11392,6 +13761,9 @@
               "occurrence_id": 48361,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -11424,6 +13796,9 @@
               "occurrence_id": 48362,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -11456,6 +13831,9 @@
               "occurrence_id": 48363,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -11488,6 +13866,9 @@
               "occurrence_id": 48364,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -11520,6 +13901,9 @@
               "occurrence_id": 48365,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -11558,6 +13942,9 @@
               "occurrence_id": 48366,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -11590,6 +13977,9 @@
               "occurrence_id": 48367,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -11629,6 +14019,9 @@
               "occurrence_id": 48369,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -11675,6 +14068,9 @@
               "occurrence_id": 48370,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
         },
         {
@@ -11707,7 +14103,97 @@
               "occurrence_id": 48371,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ויהיו",
+          "occurrence": 1,
+          "pointed": "וְיִֽהְי֣וּ"
+        },
+        {
+          "consonantal": "תאמים",
+          "occurrence": 1,
+          "pointed": "תֹֽאֲמִים֮"
+        },
+        {
+          "consonantal": "מלמטה",
+          "occurrence": 1,
+          "pointed": "מִלְּמַטָּה֒"
+        },
+        {
+          "consonantal": "ויחדו",
+          "occurrence": 1,
+          "pointed": "וְיַחְדָּ֗ו"
+        },
+        {
+          "consonantal": "יהיו",
+          "occurrence": 1,
+          "pointed": "יִהְי֤וּ"
+        },
+        {
+          "consonantal": "תמים",
+          "occurrence": 1,
+          "pointed": "תַמִּים֙"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "ראשו",
+          "occurrence": 1,
+          "pointed": "רֹאשׁ֔וֹ"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "הטבעת",
+          "occurrence": 1,
+          "pointed": "הַטַּבַּ֖עַת"
+        },
+        {
+          "consonantal": "האחת",
+          "occurrence": 1,
+          "pointed": "הָאֶחָ֑ת"
+        },
+        {
+          "consonantal": "כן",
+          "occurrence": 1,
+          "pointed": "כֵּ֚ן"
+        },
+        {
+          "consonantal": "יהיה",
+          "occurrence": 1,
+          "pointed": "יִהְיֶ֣ה"
+        },
+        {
+          "consonantal": "לשניהם",
+          "occurrence": 1,
+          "pointed": "לִשְׁנֵיהֶ֔ם"
+        },
+        {
+          "consonantal": "לשני",
+          "occurrence": 1,
+          "pointed": "לִשְׁנֵ֥י"
+        },
+        {
+          "consonantal": "המקצעת",
+          "occurrence": 1,
+          "pointed": "הַמִּקְצֹעֹ֖ת"
+        },
+        {
+          "consonantal": "יהיו",
+          "occurrence": 2,
+          "pointed": "יִהְיֽוּ"
         }
       ]
     },
@@ -11753,6 +14239,9 @@
               "occurrence_id": 48373,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -11785,6 +14274,9 @@
               "occurrence_id": 48374,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -11817,6 +14309,9 @@
               "occurrence_id": 48375,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -11870,6 +14365,9 @@
               "occurrence_id": 48379,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -11902,6 +14400,9 @@
               "occurrence_id": 48380,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -11947,6 +14448,10 @@
               "occurrence_id": 48382,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -11969,6 +14474,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -12001,6 +14509,9 @@
               "occurrence_id": 48383,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -12033,6 +14544,9 @@
               "occurrence_id": 48384,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -12086,6 +14600,10 @@
               "occurrence_id": 48386,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10,
+            11
           ]
         },
         {
@@ -12125,6 +14643,9 @@
               "occurrence_id": 48388,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -12227,6 +14748,9 @@
               "occurrence_id": 48395,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -12259,6 +14783,9 @@
               "occurrence_id": 48396,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -12313,6 +14840,10 @@
               "occurrence_id": 48398,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15,
+            16
           ]
         },
         {
@@ -12352,7 +14883,102 @@
               "occurrence_id": 48400,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            17
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "והיו",
+          "occurrence": 1,
+          "pointed": "וְהָיוּ֙"
+        },
+        {
+          "consonantal": "שמנה",
+          "occurrence": 1,
+          "pointed": "שְׁמֹנָ֣ה"
+        },
+        {
+          "consonantal": "קרשים",
+          "occurrence": 1,
+          "pointed": "קְרָשִׁ֔ים"
+        },
+        {
+          "consonantal": "ואדניהם",
+          "occurrence": 1,
+          "pointed": "וְאַדְנֵיהֶ֣ם"
+        },
+        {
+          "consonantal": "כסף",
+          "occurrence": 1,
+          "pointed": "כֶּ֔סֶף"
+        },
+        {
+          "consonantal": "ששה",
+          "occurrence": 1,
+          "pointed": "שִׁשָּׁ֥ה"
+        },
+        {
+          "consonantal": "עשר",
+          "occurrence": 1,
+          "pointed": "עָשָׂ֖ר"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 1,
+          "pointed": "אֲדָנִ֑ים"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שְׁנֵ֣י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 2,
+          "pointed": "אֲדָנִ֗ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 1,
+          "pointed": "תַּ֚חַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 1,
+          "pointed": "הַקֶּ֣רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָאֶחָ֔ד"
+        },
+        {
+          "consonantal": "ושני",
+          "occurrence": 1,
+          "pointed": "וּשְׁנֵ֣י"
+        },
+        {
+          "consonantal": "אדנים",
+          "occurrence": 3,
+          "pointed": "אֲדָנִ֔ים"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 2,
+          "pointed": "תַּ֖חַת"
+        },
+        {
+          "consonantal": "הקרש",
+          "occurrence": 2,
+          "pointed": "הַקֶּ֥רֶשׁ"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 2,
+          "pointed": "הָאֶחָֽד"
         }
       ]
     },
@@ -12398,6 +15024,9 @@
               "occurrence_id": 48402,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -12430,6 +15059,9 @@
               "occurrence_id": 48403,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -12492,6 +15124,9 @@
               "occurrence_id": 48405,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -12524,6 +15159,9 @@
               "occurrence_id": 48406,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -12556,6 +15194,9 @@
               "occurrence_id": 48407,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -12602,6 +15243,9 @@
               "occurrence_id": 48408,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -12742,6 +15386,9 @@
               "occurrence_id": 48414,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -12781,6 +15428,9 @@
               "occurrence_id": 48416,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -12820,7 +15470,57 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֥יתָ"
+        },
+        {
+          "consonantal": "בריחם",
+          "occurrence": 1,
+          "pointed": "בְרִיחִ֖ם"
+        },
+        {
+          "consonantal": "עצי",
+          "occurrence": 1,
+          "pointed": "עֲצֵ֣י"
+        },
+        {
+          "consonantal": "שטים",
+          "occurrence": 1,
+          "pointed": "שִׁטִּ֑ים"
+        },
+        {
+          "consonantal": "חמשה",
+          "occurrence": 1,
+          "pointed": "חֲמִשָּׁ֕ה"
+        },
+        {
+          "consonantal": "לקרשי",
+          "occurrence": 1,
+          "pointed": "לְקַרְשֵׁ֥י"
+        },
+        {
+          "consonantal": "צלע",
+          "occurrence": 1,
+          "pointed": "צֶֽלַע"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֖ן"
+        },
+        {
+          "consonantal": "האחד",
+          "occurrence": 1,
+          "pointed": "הָאֶחָֽד"
         }
       ]
     },
@@ -12866,6 +15566,9 @@
               "occurrence_id": 48418,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -12898,6 +15601,9 @@
               "occurrence_id": 48419,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -12937,6 +15643,9 @@
               "occurrence_id": 48421,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -12976,6 +15685,9 @@
               "occurrence_id": 48423,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -13015,6 +15727,9 @@
               "occurrence_id": 48425,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -13054,6 +15769,9 @@
               "occurrence_id": 48427,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -13093,6 +15811,9 @@
               "occurrence_id": 48429,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -13125,6 +15846,9 @@
               "occurrence_id": 48430,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -13164,6 +15888,9 @@
               "occurrence_id": 48432,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -13236,6 +15963,9 @@
               "occurrence_id": 48436,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -13275,6 +16005,9 @@
               "occurrence_id": 48438,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -13311,6 +16044,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -13357,7 +16093,77 @@
               "occurrence_id": 48441,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "וחמשה",
+          "occurrence": 1,
+          "pointed": "וַחֲמִשָּׁ֣ה"
+        },
+        {
+          "consonantal": "בריחם",
+          "occurrence": 1,
+          "pointed": "בְרִיחִ֔ם"
+        },
+        {
+          "consonantal": "לקרשי",
+          "occurrence": 1,
+          "pointed": "לְקַרְשֵׁ֥י"
+        },
+        {
+          "consonantal": "צלע",
+          "occurrence": 1,
+          "pointed": "צֶֽלַע"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֖ן"
+        },
+        {
+          "consonantal": "השנית",
+          "occurrence": 1,
+          "pointed": "הַשֵּׁנִ֑ית"
+        },
+        {
+          "consonantal": "וחמשה",
+          "occurrence": 2,
+          "pointed": "וַחֲמִשָּׁ֣ה"
+        },
+        {
+          "consonantal": "בריחם",
+          "occurrence": 2,
+          "pointed": "בְרִיחִ֗ם"
+        },
+        {
+          "consonantal": "לקרשי",
+          "occurrence": 2,
+          "pointed": "לְקַרְשֵׁי֙"
+        },
+        {
+          "consonantal": "צלע",
+          "occurrence": 2,
+          "pointed": "צֶ֣לַע"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 2,
+          "pointed": "הַמִּשְׁכָּ֔ן"
+        },
+        {
+          "consonantal": "לירכתים",
+          "occurrence": 1,
+          "pointed": "לַיַּרְכָתַ֖יִם"
+        },
+        {
+          "consonantal": "ימה",
+          "occurrence": 1,
+          "pointed": "יָֽמָּה"
         }
       ]
     },
@@ -13410,6 +16216,9 @@
               "occurrence_id": 48444,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -13449,6 +16258,9 @@
               "occurrence_id": 48446,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -13488,6 +16300,9 @@
               "occurrence_id": 48448,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -13527,6 +16342,9 @@
               "occurrence_id": 48450,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -13559,6 +16377,9 @@
               "occurrence_id": 48451,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -13591,6 +16412,9 @@
               "occurrence_id": 48452,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -13641,6 +16465,9 @@
               "occurrence_id": 48455,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -13673,6 +16500,9 @@
               "occurrence_id": 48456,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -13723,7 +16553,57 @@
               "occurrence_id": 48459,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "והבריח",
+          "occurrence": 1,
+          "pointed": "וְהַבְּרִ֥יחַ"
+        },
+        {
+          "consonantal": "התיכן",
+          "occurrence": 1,
+          "pointed": "הַתִּיכֹ֖ן"
+        },
+        {
+          "consonantal": "בתוך",
+          "occurrence": 1,
+          "pointed": "בְּת֣וֹךְ"
+        },
+        {
+          "consonantal": "הקרשים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָשִׁ֑ים"
+        },
+        {
+          "consonantal": "מברח",
+          "occurrence": 1,
+          "pointed": "מַבְרִ֕חַ"
+        },
+        {
+          "consonantal": "מן",
+          "occurrence": 1,
+          "pointed": "מִן"
+        },
+        {
+          "consonantal": "הקצה",
+          "occurrence": 1,
+          "pointed": "הַקָּצֶ֖ה"
+        },
+        {
+          "consonantal": "אל",
+          "occurrence": 1,
+          "pointed": "אֶל"
+        },
+        {
+          "consonantal": "הקצה",
+          "occurrence": 2,
+          "pointed": "הַקָּצֶֽה"
         }
       ]
     },
@@ -13786,6 +16666,10 @@
               "occurrence_id": 48462,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0,
+            1
           ]
         },
         {
@@ -13832,6 +16716,9 @@
               "occurrence_id": 48463,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -13864,6 +16751,9 @@
               "occurrence_id": 48464,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -13920,6 +16810,10 @@
               "occurrence_id": 48467,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4,
+            5
           ]
         },
         {
@@ -13952,6 +16846,9 @@
               "occurrence_id": 48468,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -13984,6 +16881,9 @@
               "occurrence_id": 48469,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -14030,6 +16930,9 @@
               "occurrence_id": 48472,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -14069,6 +16972,9 @@
               "occurrence_id": 48474,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -14122,6 +17028,9 @@
               "occurrence_id": 48476,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -14163,6 +17072,10 @@
               "occurrence_id": 48478,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11,
+            12
           ]
         },
         {
@@ -14195,7 +17108,82 @@
               "occurrence_id": 48479,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ואת",
+          "occurrence": 1,
+          "pointed": "וְֽאֶת"
+        },
+        {
+          "consonantal": "הקרשים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָשִׁ֞ים"
+        },
+        {
+          "consonantal": "תצפה",
+          "occurrence": 1,
+          "pointed": "תְּצַפֶּ֣ה"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 1,
+          "pointed": "זָהָ֗ב"
+        },
+        {
+          "consonantal": "ואת",
+          "occurrence": 2,
+          "pointed": "וְאֶת"
+        },
+        {
+          "consonantal": "טבעתיהם",
+          "occurrence": 1,
+          "pointed": "טַבְּעֹֽתֵיהֶם֙"
+        },
+        {
+          "consonantal": "תעשה",
+          "occurrence": 1,
+          "pointed": "תַּעֲשֶׂ֣ה"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 2,
+          "pointed": "זָהָ֔ב"
+        },
+        {
+          "consonantal": "בתים",
+          "occurrence": 1,
+          "pointed": "בָּתִּ֖ים"
+        },
+        {
+          "consonantal": "לבריחם",
+          "occurrence": 1,
+          "pointed": "לַבְּרִיחִ֑ם"
+        },
+        {
+          "consonantal": "וצפית",
+          "occurrence": 1,
+          "pointed": "וְצִפִּיתָ֥"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הבריחם",
+          "occurrence": 1,
+          "pointed": "הַבְּרִיחִ֖ם"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 3,
+          "pointed": "זָהָֽב"
         }
       ]
     },
@@ -14241,6 +17229,9 @@
               "occurrence_id": 48481,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -14282,6 +17273,10 @@
               "occurrence_id": 48483,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -14328,6 +17323,9 @@
               "occurrence_id": 48486,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -14360,6 +17358,9 @@
               "occurrence_id": 48487,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -14399,6 +17400,9 @@
               "occurrence_id": 48489,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -14445,7 +17449,47 @@
               "occurrence_id": 48492,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "והקמת",
+          "occurrence": 1,
+          "pointed": "וַהֲקֵמֹתָ֖"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֑ן"
+        },
+        {
+          "consonantal": "כמשפטו",
+          "occurrence": 1,
+          "pointed": "כְּמִ֨שְׁפָּט֔וֹ"
+        },
+        {
+          "consonantal": "אשר",
+          "occurrence": 1,
+          "pointed": "אֲשֶׁ֥ר"
+        },
+        {
+          "consonantal": "הראית",
+          "occurrence": 1,
+          "pointed": "הָרְאֵ֖יתָ"
+        },
+        {
+          "consonantal": "בהר",
+          "occurrence": 1,
+          "pointed": "בָּהָֽר"
         }
       ]
     },
@@ -14491,6 +17535,9 @@
               "occurrence_id": 48494,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -14523,6 +17570,9 @@
               "occurrence_id": 48495,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -14585,6 +17635,9 @@
               "occurrence_id": 48497,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -14624,6 +17677,9 @@
               "occurrence_id": 48499,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -14663,6 +17719,9 @@
               "occurrence_id": 48501,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -14695,6 +17754,9 @@
               "occurrence_id": 48502,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -14734,6 +17796,9 @@
               "occurrence_id": 48504,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -14766,6 +17831,9 @@
               "occurrence_id": 48505,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -14798,6 +17866,9 @@
               "occurrence_id": 48506,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -14830,6 +17901,9 @@
               "occurrence_id": 48507,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -14862,6 +17936,9 @@
               "occurrence_id": 48508,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -14900,6 +17977,9 @@
               "occurrence_id": 48509,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -14928,7 +18008,77 @@
               "occurrence_id": 48510,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֣יתָ"
+        },
+        {
+          "consonantal": "פרכת",
+          "occurrence": 1,
+          "pointed": "פָרֹ֗כֶת"
+        },
+        {
+          "consonantal": "תכלת",
+          "occurrence": 1,
+          "pointed": "תְּכֵ֧לֶת"
+        },
+        {
+          "consonantal": "וארגמן",
+          "occurrence": 1,
+          "pointed": "וְאַרְגָּמָ֛ן"
+        },
+        {
+          "consonantal": "ותולעת",
+          "occurrence": 1,
+          "pointed": "וְתוֹלַ֥עַת"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שָׁנִ֖י"
+        },
+        {
+          "consonantal": "ושש",
+          "occurrence": 1,
+          "pointed": "וְשֵׁ֣שׁ"
+        },
+        {
+          "consonantal": "משזר",
+          "occurrence": 1,
+          "pointed": "מָשְׁזָ֑ר"
+        },
+        {
+          "consonantal": "מעשה",
+          "occurrence": 1,
+          "pointed": "מַעֲשֵׂ֥ה"
+        },
+        {
+          "consonantal": "חשב",
+          "occurrence": 1,
+          "pointed": "חֹשֵׁ֛ב"
+        },
+        {
+          "consonantal": "יעשה",
+          "occurrence": 1,
+          "pointed": "יַעֲשֶׂ֥ה"
+        },
+        {
+          "consonantal": "אתה",
+          "occurrence": 1,
+          "pointed": "אֹתָ֖הּ"
+        },
+        {
+          "consonantal": "כרבים",
+          "occurrence": 1,
+          "pointed": "כְּרֻבִֽים"
         }
       ]
     },
@@ -14974,6 +18124,9 @@
               "occurrence_id": 48512,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -15006,6 +18159,9 @@
               "occurrence_id": 48513,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -15038,6 +18194,9 @@
               "occurrence_id": 48514,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -15070,6 +18229,9 @@
               "occurrence_id": 48515,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -15102,6 +18264,9 @@
               "occurrence_id": 48516,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -15134,6 +18299,9 @@
               "occurrence_id": 48517,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -15180,6 +18348,9 @@
               "occurrence_id": 48518,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -15212,6 +18383,9 @@
               "occurrence_id": 48519,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -15265,6 +18439,9 @@
               "occurrence_id": 48523,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -15297,6 +18474,9 @@
               "occurrence_id": 48524,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -15388,6 +18568,10 @@
               "occurrence_id": 48529,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10,
+            11
           ]
         },
         {
@@ -15424,6 +18608,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -15456,7 +18643,82 @@
               "occurrence_id": 48530,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ונתתה",
+          "occurrence": 1,
+          "pointed": "וְנָתַתָּ֣ה"
+        },
+        {
+          "consonantal": "אתה",
+          "occurrence": 1,
+          "pointed": "אֹתָ֗הּ"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "ארבעה",
+          "occurrence": 1,
+          "pointed": "אַרְבָּעָה֙"
+        },
+        {
+          "consonantal": "עמודי",
+          "occurrence": 1,
+          "pointed": "עַמּוּדֵ֣י"
+        },
+        {
+          "consonantal": "שטים",
+          "occurrence": 1,
+          "pointed": "שִׁטִּ֔ים"
+        },
+        {
+          "consonantal": "מצפים",
+          "occurrence": 1,
+          "pointed": "מְצֻפִּ֣ים"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 1,
+          "pointed": "זָהָ֔ב"
+        },
+        {
+          "consonantal": "וויהם",
+          "occurrence": 1,
+          "pointed": "וָוֵיהֶ֖ם"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 2,
+          "pointed": "זָהָ֑ב"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 2,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "ארבעה",
+          "occurrence": 2,
+          "pointed": "אַרְבָּעָ֖ה"
+        },
+        {
+          "consonantal": "אדני",
+          "occurrence": 1,
+          "pointed": "אַדְנֵי"
+        },
+        {
+          "consonantal": "כסף",
+          "occurrence": 1,
+          "pointed": "כָֽסֶף"
         }
       ]
     },
@@ -15502,6 +18764,9 @@
               "occurrence_id": 48532,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -15543,6 +18808,10 @@
               "occurrence_id": 48534,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -15579,6 +18848,9 @@
               "occurrence_id": 48535,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -15625,6 +18897,9 @@
               "occurrence_id": 48537,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -15664,6 +18939,9 @@
               "occurrence_id": 48539,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -15696,6 +18974,9 @@
               "occurrence_id": 48540,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -15728,6 +19009,9 @@
               "occurrence_id": 48541,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -15767,6 +19051,9 @@
               "occurrence_id": 48543,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -15808,6 +19095,10 @@
               "occurrence_id": 48545,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9,
+            10
           ]
         },
         {
@@ -15847,6 +19138,9 @@
               "occurrence_id": 48547,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -15886,6 +19180,9 @@
               "occurrence_id": 48549,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -15925,6 +19222,9 @@
               "occurrence_id": 48551,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -15957,6 +19257,9 @@
               "occurrence_id": 48552,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -15996,6 +19299,9 @@
               "occurrence_id": 48554,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
         },
         {
@@ -16035,6 +19341,9 @@
               "occurrence_id": 48556,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16
           ]
         },
         {
@@ -16081,6 +19390,9 @@
               "occurrence_id": 48559,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            17
           ]
         },
         {
@@ -16120,6 +19432,9 @@
               "occurrence_id": 48561,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            18
           ]
         },
         {
@@ -16159,7 +19474,112 @@
               "occurrence_id": 48563,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            19
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ונתתה",
+          "occurrence": 1,
+          "pointed": "וְנָתַתָּ֣ה"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הפרכת",
+          "occurrence": 1,
+          "pointed": "הַפָּרֹכֶת֮"
+        },
+        {
+          "consonantal": "תחת",
+          "occurrence": 1,
+          "pointed": "תַּ֣חַת"
+        },
+        {
+          "consonantal": "הקרסים",
+          "occurrence": 1,
+          "pointed": "הַקְּרָסִים֒"
+        },
+        {
+          "consonantal": "והבאת",
+          "occurrence": 1,
+          "pointed": "וְהֵבֵאתָ֥"
+        },
+        {
+          "consonantal": "שמה",
+          "occurrence": 1,
+          "pointed": "שָׁ֙מָּה֙"
+        },
+        {
+          "consonantal": "מבית",
+          "occurrence": 1,
+          "pointed": "מִבֵּ֣ית"
+        },
+        {
+          "consonantal": "לפרכת",
+          "occurrence": 1,
+          "pointed": "לַפָּרֹ֔כֶת"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 2,
+          "pointed": "אֵ֖ת"
+        },
+        {
+          "consonantal": "ארון",
+          "occurrence": 1,
+          "pointed": "אֲר֣וֹן"
+        },
+        {
+          "consonantal": "העדות",
+          "occurrence": 1,
+          "pointed": "הָעֵד֑וּת"
+        },
+        {
+          "consonantal": "והבדילה",
+          "occurrence": 1,
+          "pointed": "וְהִבְדִּילָ֤ה"
+        },
+        {
+          "consonantal": "הפרכת",
+          "occurrence": 2,
+          "pointed": "הַפָּרֹ֙כֶת֙"
+        },
+        {
+          "consonantal": "לכם",
+          "occurrence": 1,
+          "pointed": "לָכֶ֔ם"
+        },
+        {
+          "consonantal": "בין",
+          "occurrence": 1,
+          "pointed": "בֵּ֣ין"
+        },
+        {
+          "consonantal": "הקדש",
+          "occurrence": 1,
+          "pointed": "הַקֹּ֔דֶשׁ"
+        },
+        {
+          "consonantal": "ובין",
+          "occurrence": 1,
+          "pointed": "וּבֵ֖ין"
+        },
+        {
+          "consonantal": "קדש",
+          "occurrence": 1,
+          "pointed": "קֹ֥דֶשׁ"
+        },
+        {
+          "consonantal": "הקדשים",
+          "occurrence": 1,
+          "pointed": "הַקֳּדָשִֽׁים"
         }
       ]
     },
@@ -16205,6 +19625,9 @@
               "occurrence_id": 48565,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -16248,6 +19671,10 @@
               "occurrence_id": 48567,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -16297,6 +19724,10 @@
               "occurrence_id": 48569,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3,
+            4
           ]
         },
         {
@@ -16336,6 +19767,9 @@
               "occurrence_id": 48571,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -16382,6 +19816,9 @@
               "occurrence_id": 48574,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -16421,7 +19858,52 @@
               "occurrence_id": 48576,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ונתת",
+          "occurrence": 1,
+          "pointed": "וְנָתַתָּ֙"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "הכפרת",
+          "occurrence": 1,
+          "pointed": "הַכַּפֹּ֔רֶת"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַ֖ל"
+        },
+        {
+          "consonantal": "ארון",
+          "occurrence": 1,
+          "pointed": "אֲר֣וֹן"
+        },
+        {
+          "consonantal": "העדת",
+          "occurrence": 1,
+          "pointed": "הָעֵדֻ֑ת"
+        },
+        {
+          "consonantal": "בקדש",
+          "occurrence": 1,
+          "pointed": "בְּקֹ֖דֶשׁ"
+        },
+        {
+          "consonantal": "הקדשים",
+          "occurrence": 1,
+          "pointed": "הַקֳּדָשִֽׁים"
         }
       ]
     },
@@ -16467,6 +19949,9 @@
               "occurrence_id": 48578,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -16508,6 +19993,10 @@
               "occurrence_id": 48580,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1,
+            2
           ]
         },
         {
@@ -16540,6 +20029,9 @@
               "occurrence_id": 48581,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -16579,6 +20071,9 @@
               "occurrence_id": 48583,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -16635,6 +20130,10 @@
               "occurrence_id": 48586,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5,
+            6
           ]
         },
         {
@@ -16667,6 +20166,9 @@
               "occurrence_id": 48587,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -16706,6 +20208,9 @@
               "occurrence_id": 48589,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -16738,6 +20243,9 @@
               "occurrence_id": 48590,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -16770,6 +20278,9 @@
               "occurrence_id": 48591,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -16809,6 +20320,9 @@
               "occurrence_id": 48593,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -16855,6 +20369,9 @@
               "occurrence_id": 48596,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -16901,6 +20418,9 @@
               "occurrence_id": 48599,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -16933,6 +20453,9 @@
               "occurrence_id": 48600,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
         },
         {
@@ -16965,6 +20488,9 @@
               "occurrence_id": 48601,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            15
           ]
         },
         {
@@ -16997,6 +20523,9 @@
               "occurrence_id": 48602,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            16
           ]
         },
         {
@@ -17069,7 +20598,102 @@
               "occurrence_id": 48607,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            17
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ושמת",
+          "occurrence": 1,
+          "pointed": "וְשַׂמְתָּ֤"
+        },
+        {
+          "consonantal": "את",
+          "occurrence": 1,
+          "pointed": "אֶת"
+        },
+        {
+          "consonantal": "השלחן",
+          "occurrence": 1,
+          "pointed": "הַשֻּׁלְחָן֙"
+        },
+        {
+          "consonantal": "מחוץ",
+          "occurrence": 1,
+          "pointed": "מִח֣וּץ"
+        },
+        {
+          "consonantal": "לפרכת",
+          "occurrence": 1,
+          "pointed": "לַפָּרֹ֔כֶת"
+        },
+        {
+          "consonantal": "ואת",
+          "occurrence": 1,
+          "pointed": "וְאֶת"
+        },
+        {
+          "consonantal": "המנרה",
+          "occurrence": 1,
+          "pointed": "הַמְּנֹרָה֙"
+        },
+        {
+          "consonantal": "נכח",
+          "occurrence": 1,
+          "pointed": "נֹ֣כַח"
+        },
+        {
+          "consonantal": "השלחן",
+          "occurrence": 2,
+          "pointed": "הַשֻּׁלְחָ֔ן"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 1,
+          "pointed": "עַ֛ל"
+        },
+        {
+          "consonantal": "צלע",
+          "occurrence": 1,
+          "pointed": "צֶ֥לַע"
+        },
+        {
+          "consonantal": "המשכן",
+          "occurrence": 1,
+          "pointed": "הַמִּשְׁכָּ֖ן"
+        },
+        {
+          "consonantal": "תימנה",
+          "occurrence": 1,
+          "pointed": "תֵּימָ֑נָה"
+        },
+        {
+          "consonantal": "והשלחן",
+          "occurrence": 1,
+          "pointed": "וְהַ֨שֻּׁלְחָ֔ן"
+        },
+        {
+          "consonantal": "תתן",
+          "occurrence": 1,
+          "pointed": "תִּתֵּ֖ן"
+        },
+        {
+          "consonantal": "על",
+          "occurrence": 2,
+          "pointed": "עַל"
+        },
+        {
+          "consonantal": "צלע",
+          "occurrence": 2,
+          "pointed": "צֶ֥לַע"
+        },
+        {
+          "consonantal": "צפון",
+          "occurrence": 1,
+          "pointed": "צָפֽוֹן"
         }
       ]
     },
@@ -17115,6 +20739,9 @@
               "occurrence_id": 48609,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -17147,6 +20774,9 @@
               "occurrence_id": 48610,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -17169,6 +20799,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -17191,6 +20824,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -17253,6 +20889,9 @@
               "occurrence_id": 48612,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -17292,6 +20931,9 @@
               "occurrence_id": 48614,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -17331,6 +20973,9 @@
               "occurrence_id": 48616,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -17363,6 +21008,9 @@
               "occurrence_id": 48617,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -17402,6 +21050,9 @@
               "occurrence_id": 48619,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -17434,6 +21085,9 @@
               "occurrence_id": 48620,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -17466,6 +21120,9 @@
               "occurrence_id": 48621,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -17498,7 +21155,72 @@
               "occurrence_id": 48622,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֤יתָ"
+        },
+        {
+          "consonantal": "מסך",
+          "occurrence": 1,
+          "pointed": "מָסָךְ֙"
+        },
+        {
+          "consonantal": "לפתח",
+          "occurrence": 1,
+          "pointed": "לְפֶ֣תַח"
+        },
+        {
+          "consonantal": "האהל",
+          "occurrence": 1,
+          "pointed": "הָאֹ֔הֶל"
+        },
+        {
+          "consonantal": "תכלת",
+          "occurrence": 1,
+          "pointed": "תְּכֵ֧לֶת"
+        },
+        {
+          "consonantal": "וארגמן",
+          "occurrence": 1,
+          "pointed": "וְאַרְגָּמָ֛ן"
+        },
+        {
+          "consonantal": "ותולעת",
+          "occurrence": 1,
+          "pointed": "וְתוֹלַ֥עַת"
+        },
+        {
+          "consonantal": "שני",
+          "occurrence": 1,
+          "pointed": "שָׁנִ֖י"
+        },
+        {
+          "consonantal": "ושש",
+          "occurrence": 1,
+          "pointed": "וְשֵׁ֣שׁ"
+        },
+        {
+          "consonantal": "משזר",
+          "occurrence": 1,
+          "pointed": "מָשְׁזָ֑ר"
+        },
+        {
+          "consonantal": "מעשה",
+          "occurrence": 1,
+          "pointed": "מַעֲשֵׂ֖ה"
+        },
+        {
+          "consonantal": "רקם",
+          "occurrence": 1,
+          "pointed": "רֹקֵֽם"
         }
       ]
     },
@@ -17544,6 +21266,9 @@
               "occurrence_id": 48624,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            0
           ]
         },
         {
@@ -17583,6 +21308,9 @@
               "occurrence_id": 48626,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            1
           ]
         },
         {
@@ -17615,6 +21343,9 @@
               "occurrence_id": 48627,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            2
           ]
         },
         {
@@ -17647,6 +21378,9 @@
               "occurrence_id": 48628,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            3
           ]
         },
         {
@@ -17669,6 +21403,9 @@
               ],
               "source": "ult-v89"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            4
           ]
         },
         {
@@ -17722,6 +21459,9 @@
               "occurrence_id": 48630,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            5
           ]
         },
         {
@@ -17754,6 +21494,9 @@
               "occurrence_id": 48631,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            6
           ]
         },
         {
@@ -17786,6 +21529,9 @@
               "occurrence_id": 48632,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            7
           ]
         },
         {
@@ -17839,6 +21585,9 @@
               "occurrence_id": 48636,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            8
           ]
         },
         {
@@ -17871,6 +21620,9 @@
               "occurrence_id": 48637,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            9
           ]
         },
         {
@@ -17910,6 +21662,9 @@
               "occurrence_id": 48639,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            10
           ]
         },
         {
@@ -17942,6 +21697,9 @@
               "occurrence_id": 48640,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            11
           ]
         },
         {
@@ -17974,6 +21732,9 @@
               "occurrence_id": 48641,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            12
           ]
         },
         {
@@ -18006,6 +21767,9 @@
               "occurrence_id": 48642,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            13
           ]
         },
         {
@@ -18038,7 +21802,87 @@
               "occurrence_id": 48643,
               "source": "lxx-rahlfs-1935"
             }
+          ],
+          "hebrew_pointed_word_indices": [
+            14
           ]
+        }
+      ],
+      "hebrew_pointed_words": [
+        {
+          "consonantal": "ועשית",
+          "occurrence": 1,
+          "pointed": "וְעָשִׂ֣יתָ"
+        },
+        {
+          "consonantal": "למסך",
+          "occurrence": 1,
+          "pointed": "לַמָּסָ֗ךְ"
+        },
+        {
+          "consonantal": "חמשה",
+          "occurrence": 1,
+          "pointed": "חֲמִשָּׁה֙"
+        },
+        {
+          "consonantal": "עמודי",
+          "occurrence": 1,
+          "pointed": "עַמּוּדֵ֣י"
+        },
+        {
+          "consonantal": "שטים",
+          "occurrence": 1,
+          "pointed": "שִׁטִּ֔ים"
+        },
+        {
+          "consonantal": "וצפית",
+          "occurrence": 1,
+          "pointed": "וְצִפִּיתָ֤"
+        },
+        {
+          "consonantal": "אתם",
+          "occurrence": 1,
+          "pointed": "אֹתָם֙"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 1,
+          "pointed": "זָהָ֔ב"
+        },
+        {
+          "consonantal": "וויהם",
+          "occurrence": 1,
+          "pointed": "וָוֵיהֶ֖ם"
+        },
+        {
+          "consonantal": "זהב",
+          "occurrence": 2,
+          "pointed": "זָהָ֑ב"
+        },
+        {
+          "consonantal": "ויצקת",
+          "occurrence": 1,
+          "pointed": "וְיָצַקְתָּ֣"
+        },
+        {
+          "consonantal": "להם",
+          "occurrence": 1,
+          "pointed": "לָהֶ֔ם"
+        },
+        {
+          "consonantal": "חמשה",
+          "occurrence": 2,
+          "pointed": "חֲמִשָּׁ֖ה"
+        },
+        {
+          "consonantal": "אדני",
+          "occurrence": 1,
+          "pointed": "אַדְנֵ֥י"
+        },
+        {
+          "consonantal": "נחשת",
+          "occurrence": 1,
+          "pointed": "נְחֹֽשֶׁת"
         }
       ]
     }

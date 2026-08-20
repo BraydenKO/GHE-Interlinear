@@ -49,6 +49,17 @@ The Unicode Hebrew is consonantal because the CATSS parallel source is
 consonantal. CATSS morphological `/` separators are removed for display but
 remain in `beta_code_hebrew` and `raw.hebrew`.
 
+Add occurrence-addressable niqqud and cantillation from a downloaded UXLC book
+XML file to generated chapter data:
+
+```console
+python pointed_hebrew.py Books/Genesis.xml data/genesis/*.json
+```
+
+Each verse receives `hebrew_pointed_words`, keyed by consonantal spelling and
+occurrence number, while chunks receive indices into that list. This keeps
+repeated words deterministic and lets the reader toggle the pointed text.
+
 Source attribution and data-license details are recorded in
 [`DATA_SOURCES.md`](DATA_SOURCES.md). The generated JSON that incorporates
 Literal Text alignment data is subject to CC BY-SA 4.0, and embedded
