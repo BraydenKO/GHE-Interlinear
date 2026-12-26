@@ -116,7 +116,9 @@ def render_page(
         ],
     }
 
-    page = template
+    # Keep the book directory and worked example on the landing page.
+    page = re.sub(r'(<section class="hero"[^>]*>).*?(</section>)',
+                  r'\1\n        <p class="hero-copy">Explore the Septuagint and Masoretic Text through their aligned phrases, including additions and omissions preserved by CATSS.</p>\n      \2', template, count=1, flags=re.S)
     page = page.replace('<meta charset="UTF-8" />', f'<meta charset="UTF-8" />\n    <base href="{base}" />')
     page = re.sub(r'<meta name="description" content="[^"]*" />', f'<meta name="description" content="{html.escape(description, quote=True)}" />', page, count=1)
     page = page.replace('<meta name="app-root" content="./" />', f'<meta name="app-root" content="./" />\n    <meta name="passage-book" content="{book}" />\n    <meta name="passage-chapter" content="{chapter}" />' + (f'\n    <meta name="passage-verse" content="{verse}" />' if verse is not None else ""))
@@ -189,7 +191,7 @@ def main() -> int:
             shutil.rmtree(target)
 
     sitemap_urls: dict[str, list[str]] = {
-        "core": [site_url, f"{site_url}passages.html", f"{site_url}notes.html"],
+        "core": [site_url, f"{site_url}passages.html", f"{site_url}notes.html", f"{site_url}genesis-1-1-guide.html"],
         **{book: [] for book in BOOK_NAMES},
     }
     for book, chapter, verses in chapters:

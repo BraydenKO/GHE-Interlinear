@@ -1,5 +1,7 @@
 # GHE-Interlinear
 
+[Browse the Greek–Hebrew interlinear from Genesis through Deuteronomy](https://braydenko.github.io/GHE-Interlinear/passages.html), or start with the [Genesis 1:1 reading guide](https://braydenko.github.io/GHE-Interlinear/genesis-1-1-guide.html).
+
 ## CATSS parser
 
 `parser.py` converts CATSS Hebrew/Greek parallel (`.par`) files into JSON.

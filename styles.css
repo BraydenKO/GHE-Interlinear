@@ -233,3 +233,6 @@ footer a { color: white; }
   footer { display: block; text-align: center; }
   footer p { margin-top: 8px; }
 }
+.hero h1 { margin: 0 0 .4em; font: 400 clamp(30px, 4vw, 52px)/1.15 var(--serif); }
+.book-links, .worked-example { margin-top: 1em; }
+.book-links a, .worked-example { color: inherit; text-underline-offset: .2em; }

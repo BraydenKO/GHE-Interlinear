@@ -353,7 +353,7 @@ function renderWip(book, chapter) {
   elements.verses.innerHTML = `<div class="wip-mark">α</div><h3>This page is a WIP</h3><p>${book.name} ${chapter} has not been generated yet.</p>`;
 }
 
-async function loadPassage(requestedVerse = null) {
+async function loadPassage(requestedVerse = null, keepHomeUrl = false) {
   const request = ++passageRequest;
   const book = bookById(elements.book.value);
   const chapter = Number(elements.chapter.value);
@@ -396,7 +396,7 @@ async function loadPassage(requestedVerse = null) {
     if (request !== passageRequest) return;
     elements.status.textContent = "The chapter could not be loaded. Serve this folder through a local web server or GitHub Pages.";
   }
-  updateUrl();
+  if (!keepHomeUrl) updateUrl();
 }
 
 function updateUrl() {
@@ -718,4 +718,5 @@ const pageVerse = document.querySelector('meta[name="passage-verse"]')?.content;
 const requestedBook = pageBook || params.get("book");
 if (bookById(requestedBook)) elements.book.value = requestedBook;
 populateChapters(Number(pageChapter || params.get("chapter")) || 1);
-loadPassage(pageVerse || params.get("verse"));
+const initialHome = !STATIC_PASSAGE && !["book", "chapter", "verse"].some(key => params.has(key));
+loadPassage(pageVerse || params.get("verse"), initialHome);
