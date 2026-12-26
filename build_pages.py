@@ -144,7 +144,7 @@ def index_page(chapters: list[tuple[str, int, list[dict]]], site_url: str) -> st
     for book, book_name in BOOK_NAMES.items():
         rows = [(chapter, verses) for current, chapter, verses in chapters if current == book]
         links = "".join(
-            f'<li><a href="{book}/{chapter}/">{book_name} {chapter}</a>'
+            f'<li><a data-verses="{",".join(str(v["verse"]) for v in verses)}" href="{book}/{chapter}/">{book_name} {chapter}</a>'
             f'<span class="passage-stats"><b>{len(verses)} verses</b><b>{alignment_percentage(verses)}% Alignment</b></span></li>'
             for chapter, verses in rows
         )
@@ -157,7 +157,10 @@ def index_page(chapters: list[tuple[str, int, list[dict]]], site_url: str) -> st
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&amp;display=swap" rel="stylesheet" /><link rel="stylesheet" href="styles.css" /></head>
 <body><header class="site-header"><a class="brand" href="./"><span class="brand-mark">G·H</span><span><strong>GHE Interlinear</strong><small>Septuagint · Masoretic Text</small></span></a>
 <nav class="header-links"><a class="source-badge" href="notes.html">Notes guide</a></nav></header>
-<main class="guide-main"><section class="guide-intro"><p class="guide-eyebrow">Passage index</p><h1>Browse the Pentateuch</h1><p class="guide-lede">Open an indexable chapter, then select an individual verse for its permanent passage page.</p></section>{''.join(sections)}</main>
+<main class="guide-main"><section class="guide-intro"><p class="guide-eyebrow">Passage index</p><h1>Browse the Pentateuch</h1><p class="guide-lede">Browse by chapter or enter a chapter or verse reference.</p>
+<form id="reference-search" hidden><label for="reference">Passage reference</label>
+<input id="reference" required placeholder="Genesis 1:3" /><button type="submit">Open passage</button>
+<p id="reference-error" role="status"></p></form><script src="reference-search.js" defer></script></section>{''.join(sections)}</main>
 <footer><span>GHE Interlinear</span><p>Greek–Hebrew alignment data prepared from the CATSS Parallel Aligned Text.</p></footer></body></html>'''
 
 
@@ -215,21 +218,15 @@ def main() -> int:
             sitemap_urls[book].append(verse_url)
 
     (output_root / "passages.html").write_text(index_page(chapters, site_url), encoding="utf-8")
-    sitemap_directory = output_root / "sitemaps"
-    if sitemap_directory.exists():
-        shutil.rmtree(sitemap_directory)
-    sitemap_directory.mkdir()
-    for name, urls in sitemap_urls.items():
-        urlset = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{html.escape(url)}</loc></url>\n" for url in urls) + "</urlset>\n"
-        (sitemap_directory / f"{name}.xml").write_text(urlset, encoding="utf-8")
-    sitemap_index = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"  <sitemap><loc>{site_url}sitemaps/{name}.xml</loc></sitemap>\n" for name in sitemap_urls
-    ) + "</sitemapindex>\n"
-    (output_root / "sitemap.xml").write_text(sitemap_index, encoding="utf-8")
+    urls = [url for group in sitemap_urls.values() for url in group]
+    urlset = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+        f"  <url><loc>{html.escape(url)}</loc></url>\n" for url in urls
+    ) + "</urlset>\n"
+    (output_root / "sitemap.xml").write_text(urlset, encoding="utf-8")
     (output_root / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
     (output_root / ".nojekyll").touch()
     total_urls = sum(len(urls) for urls in sitemap_urls.values())
-    print(f"Generated {len(chapters)} chapter pages and {len(verse_refs)} verse pages ({total_urls} URLs in {len(sitemap_urls)} child sitemaps).")
+    print(f"Generated {len(chapters)} chapter pages and {len(verse_refs)} verse pages ({total_urls} URLs in sitemap.xml).")
     return 0
 
 

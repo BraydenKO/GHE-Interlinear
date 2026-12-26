@@ -75,7 +75,7 @@ python build_pages.py
 ```
 
 This creates permanent paths such as `/genesis/1/` and `/genesis/1/1/`, along
-with `passages.html`, a `sitemap.xml` index with per-book child sitemaps,
+with `passages.html`, a single `sitemap.xml` listing every passage,
 `robots.txt`, and `.nojekyll`. The generated HTML includes the passage text,
 unique metadata, canonical links, structured breadcrumbs, and crawlable
 neighboring-passage links. To publish under another domain, pass its absolute
@@ -84,3 +84,6 @@ base URL:
 ```console
 python build_pages.py --site-url https://example.org/
 ```
+
+For the GitHub Pages project URL-prefix property in Search Console, enter
+`sitemap.xml` after the prefilled project URL.

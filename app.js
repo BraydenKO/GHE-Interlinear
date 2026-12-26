@@ -41,6 +41,7 @@ const elements = {
 };
 
 let chapterData = null;
+let passageRequest = 0;
 const noteVerses = new Set();
 const greekEnglishVerses = new Set();
 const hebrewEnglishVerses = new Set();
@@ -147,7 +148,7 @@ function populateChapters(selected = 1) {
   for (let chapter = 1; chapter <= book.chapters; chapter += 1) {
     elements.chapter.add(option(String(chapter), `Chapter ${chapter}`));
   }
-  elements.chapter.value = String(Math.min(selected, book.chapters));
+  elements.chapter.value = String(Number.isInteger(selected) ? Math.max(1, Math.min(selected, book.chapters)) : 1);
 }
 
 function populateVerses(verses = []) {
@@ -347,29 +348,30 @@ function renderVerses() {
 }
 
 function renderWip(book, chapter) {
-  chapterData = null;
-  noteVerses.clear();
-  greekEnglishVerses.clear();
-  hebrewEnglishVerses.clear();
-  populateVerses();
   elements.status.textContent = "";
   elements.verses.className = "wip";
   elements.verses.innerHTML = `<div class="wip-mark">α</div><h3>This page is a WIP</h3><p>${book.name} ${chapter} has not been generated yet.</p>`;
-  updateNoteControls();
-  updateGreekEnglishControls();
-  updateHebrewEnglishControls();
-  updateNavigationControls();
 }
 
-async function loadPassage() {
+async function loadPassage(requestedVerse = null) {
+  const request = ++passageRequest;
   const book = bookById(elements.book.value);
   const chapter = Number(elements.chapter.value);
   elements.title.textContent = `${book.name} ${chapter}`;
   elements.kicker.textContent = "THE BOOK OF";
   elements.verses.innerHTML = "";
+  chapterData = null;
+  clearLanguageSelection();
+  populateVerses();
   noteVerses.clear();
   greekEnglishVerses.clear();
   hebrewEnglishVerses.clear();
+  pointedHebrewVerses.clear();
+  updateNoteControls();
+  updateGreekEnglishControls();
+  updateHebrewEnglishControls();
+  updatePointedHebrewControls();
+  updateNavigationControls();
 
   if (!AVAILABLE.has(`${book.id}/${chapter}`)) {
     renderWip(book, chapter);
@@ -381,11 +383,17 @@ async function loadPassage() {
   try {
     const response = await fetch(new URL(`data/${book.id}/${chapter}.json`, APP_ROOT));
     if (!response.ok) throw new Error("Chapter data unavailable");
-    chapterData = await response.json();
+    const data = await response.json();
+    if (request !== passageRequest) return;
+    chapterData = data;
     elements.status.textContent = "";
     populateVerses(chapterData.verses);
+    if (chapterData.verses.some(({ verse }) => String(verse) === requestedVerse)) {
+      elements.verse.value = requestedVerse;
+    }
     renderVerses();
   } catch (error) {
+    if (request !== passageRequest) return;
     elements.status.textContent = "The chapter could not be loaded. Serve this folder through a local web server or GitHub Pages.";
   }
   updateUrl();
@@ -394,8 +402,11 @@ async function loadPassage() {
 function updateUrl() {
   const params = new URLSearchParams({ book: elements.book.value, chapter: elements.chapter.value });
   if (elements.verse.value !== "all") params.set("verse", elements.verse.value);
-  if (location.protocol === "file:" && !STATIC_PASSAGE) {
-    history.replaceState(null, "", `?${params}`);
+  if (location.protocol === "file:" || !AVAILABLE.has(`${elements.book.value}/${elements.chapter.value}`)) {
+    if (location.protocol === "file:" && STATIC_PASSAGE) return;
+    const url = location.protocol === "file:" ? new URL(location.href) : new URL("./", APP_ROOT);
+    url.search = params;
+    history.replaceState(null, "", url);
     return;
   }
   history.replaceState(null, "", passageUrl(elements.book.value, elements.chapter.value, elements.verse.value));
@@ -452,7 +463,7 @@ function navigate(direction) {
 }
 
 elements.book.addEventListener("change", () => { populateChapters(); loadPassage(); });
-elements.chapter.addEventListener("change", loadPassage);
+elements.chapter.addEventListener("change", () => loadPassage());
 elements.verse.addEventListener("change", () => { renderVerses(); updateUrl(); });
 elements.display.addEventListener("change", renderVerses);
 elements.previous.addEventListener("click", () => navigate(-1));
@@ -707,11 +718,4 @@ const pageVerse = document.querySelector('meta[name="passage-verse"]')?.content;
 const requestedBook = pageBook || params.get("book");
 if (bookById(requestedBook)) elements.book.value = requestedBook;
 populateChapters(Number(pageChapter || params.get("chapter")) || 1);
-loadPassage().then(() => {
-  const requestedVerse = pageVerse || params.get("verse");
-  if (requestedVerse && [...elements.verse.options].some((item) => item.value === requestedVerse)) {
-    elements.verse.value = requestedVerse;
-    renderVerses();
-    updateUrl();
-  }
-});
+loadPassage(pageVerse || params.get("verse"));
